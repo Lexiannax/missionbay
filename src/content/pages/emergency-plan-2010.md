@@ -7,7 +7,9 @@ description: The Mission Bay Mobilehome Community Emergency Preparedness and Eva
 
 *Mission Bay Mobilehome Community, 15333 Wicks Boulevard, San Leandro, CA 94579. Adopted August 25, 2010. This is the copy kept in the clubhouse. The names, numbers and addresses below are as printed in 2010 and may be out of date.*
 
-<p><a class="button dark" href="/uploads/mission-bay-emergency-plan-2010.pdf" target="_blank" rel="noopener">Open the original PDF</a></p>
+<p><a class="button dark" href="/uploads/mission-bay-emergency-plan-2010.pdf" target="_blank" rel="noopener">Open the formatted PDF</a> <a class="button dark" href="/uploads/mission-bay-emergency-plan-2010-original-photos.pdf" target="_blank" rel="noopener">See the original photos (PDF)</a></p>
+
+*Source: the clubhouse copy of the plan. The original pages and the evacuation map were photographed by Deborah Acosta, Mission Bay Residents Association (MBRA).*
 
 **Jump to:**
 
@@ -31,7 +33,7 @@ description: The Mission Bay Mobilehome Community Emergency Preparedness and Eva
 
 <figure>
 <a href="/uploads/emergency-evacuation-routes.jpg" target="_blank" rel="noopener"><img src="/uploads/emergency-evacuation-routes.jpg" alt="Map of Mission Bay with every space number. Arrows show the one-way evacuation routes along each street toward Wicks Boulevard, which is the auto evacuation route and pedestrian walkway. The clubhouse and recreation area is in the center, the pedestrian gate is at the east end, and the Southern Pacific Railroad runs along the south side." /></a>
-<figcaption>Emergency Evacuation Routes, from the 2010 plan. Tap the map to open it full size.</figcaption>
+<figcaption>Emergency Evacuation Routes, from the 2010 plan. Photo by Deborah Acosta. Tap the map to open it full size.</figcaption>
 </figure>
 
 <p><a class="button dark" href="/uploads/emergency-evacuation-routes.jpg" target="_blank" rel="noopener">Open the evacuation map full size</a></p>

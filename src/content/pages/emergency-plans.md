@@ -19,6 +19,7 @@ In an emergency, call 9-1-1. These are copies of printed documents. The brochure
 <li>
 <strong>Emergency Preparedness and Evacuation Plan (adopted 2010)</strong>
 <p>The Mission Bay Mobilehome Community plan: contacts, checklist, earthquake, fire, flood, tornado, first aid, supply kit, pets and agencies.</p>
-<p><a href="/emergency-plans/emergency-plan-2010/">Read it online</a> · <a href="/uploads/mission-bay-emergency-plan-2010.pdf" target="_blank" rel="noopener">Open the PDF</a></p>
+<p><a href="/emergency-plans/emergency-plan-2010/">Read it online</a> · <a href="/uploads/mission-bay-emergency-plan-2010.pdf" target="_blank" rel="noopener">Open the PDF</a> · <a href="/uploads/mission-bay-emergency-plan-2010-original-photos.pdf" target="_blank" rel="noopener">See the original photos</a></p>
+<p>Source: clubhouse copy, photographed by Deborah Acosta, Mission Bay Residents Association.</p>
 </li>
 </ul>
