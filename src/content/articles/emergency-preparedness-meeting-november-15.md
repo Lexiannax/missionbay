@@ -1,5 +1,5 @@
 ---
-title: "Emergency preparedness meeting: what we heard and what comes next"
+title: "Emergency preparedness meeting: what we heard"
 date: 2026-11-15
 summary: Neighbors met on Sunday, November 15 to start a park-wide emergency plan. The message was clear. Agencies will help, but Mission Bay has to prepare itself, and it takes the whole park.
 category: Health & Safety
@@ -23,7 +23,7 @@ The City, the Alameda County Fire Department and the park owner can each help, a
 
 Some things said at the meeting were one person's account and have not been checked, for example reports about flooding and water service in nearby neighborhoods. We will share what we can confirm.
 
-## Questions we are taking to the agencies and the park owner
+## Questions neighbors raised for the agencies and the park owner
 
 1. Who leads an evacuation, and who leads rescue?
 2. Who owns the gates, and how do they open in an emergency?
@@ -32,13 +32,9 @@ Some things said at the meeting were one person's account and have not been chec
 5. Where is the park's current emergency plan, and when is the next drill? California law has required parks to have a plan since 2010.
 6. How much water can our pump move, and does it have backup power?
 
-## Next steps
+## After the meeting
 
-- **A planning meeting with outside officials, including the City's emergency services office,** is set for **Tuesday, November 17, from about 12:30 to 2:30 PM** (it may run to 3:00). **Place: Mission Bay Community Center, Main Room.** Times are approximate. We will post updates on the [Events page](/events/). If you have concerns you want raised, send them in before Tuesday.
-- **A written request** to park management and the park owner for the current emergency plan and drill schedule.
-- **A count of households**, so we know who may need help. This will be voluntary and private.
-- **Street captains** for each street. No one has signed up yet, so this is where you come in.
-- **Questions to AC Transit and the regional transit agency** about buses and paratransit in an evacuation.
+A planning meeting with outside officials, including the City's emergency services office, was held on Tuesday, November 17, at the Mission Bay Community Center.
 
 ## About the park's emergency plan
 
