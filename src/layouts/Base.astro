@@ -23,6 +23,7 @@ const nav = [
   { href: '/newsletter/', label: 'Newsletter' },
   { href: '/residents/', label: 'Residents' },
   { href: '/resources/', label: 'Resources' },
+  { href: '/emergency-plans/', label: 'Emergency Plans' },
 ];
 const isCurrent = (href: string) => (href === '/' ? path === '/' : path.startsWith(href));
 const canonical = new URL(path, Astro.site);
