@@ -5,6 +5,8 @@ description: "Mission Bay emergency plans and guides, including the evacuation r
 
 In an emergency, call 9-1-1. These are copies of printed documents. The brochure was prepared in 2023 and the park plan was adopted in 2010, so confirm names, phone numbers and addresses before you rely on them.
 
+**Questions about emergency preparedness? Contact Peter Cleaveland, VIEU: <a href="tel:5103511742">510-351-1742</a>.**
+
 <ul class="resource-list">
 <li>
 <strong>Emergency Evacuation Routes map</strong>

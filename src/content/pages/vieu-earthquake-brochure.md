@@ -7,6 +7,8 @@ description: The Mission Bay Volunteer In-Park Emergency Unit (VIEU) Earthquake 
 
 *Second Edition. Provided by the Mission Bay Volunteer In-Park Emergency Unit (VIEU). Prepared 2023 by Mission Bay VIEU, 15333 Wicks Blvd, San Leandro, CA 94579.*
 
+**Questions about emergency preparedness? Contact Peter Cleaveland, VIEU: <a href="tel:5103511742">510-351-1742</a>.**
+
 <p><a class="button dark" href="/uploads/vieu-earthquake-brochure.pdf" target="_blank" rel="noopener">Open the original PDF</a></p>
 
 **Jump to:**
