@@ -25,3 +25,30 @@ In an emergency, call 9-1-1. These are copies of printed documents. The brochure
 <p>Source: clubhouse copy, photographed by Deborah Acosta, Mission Bay Residents Association.</p>
 </li>
 </ul>
+
+## Get-ready plans for Mission Bay
+
+Plain-language plans adapted from Listos California and the state Office of Emergency Services (Cal OES). Each one has checklists you can follow at your own pace.
+
+<ul class="resource-list">
+<li>
+<strong>Your Household Plan: Go Bag, Stay Box and Contacts</strong>
+<p>The five safety steps, your contact list, what to pack to leave and what to keep to stay home, and a four-week checklist.</p>
+<p><a href="/emergency-plans/household-plan/">Read the plan</a> · <a href="/uploads/plans/mission-bay-household-plan-large-print.pdf" target="_blank" rel="noopener">Large-print PDF</a></p>
+</li>
+<li>
+<strong>Flood and Storm Plan</strong>
+<p>What to do before, during and after a flood or storm, with a note about where water collects first in our park.</p>
+<p><a href="/emergency-plans/flood-and-storm-plan/">Read the plan</a> · <a href="/uploads/plans/mission-bay-flood-and-storm-plan-large-print.pdf" target="_blank" rel="noopener">Large-print PDF</a></p>
+</li>
+<li>
+<strong>Power Outage Plan</strong>
+<p>How to prepare for a shutoff, stay safe during an outage, and protect people who use medical equipment.</p>
+<p><a href="/emergency-plans/power-outage-plan/">Read the plan</a> · <a href="/uploads/plans/mission-bay-power-outage-plan-large-print.pdf" target="_blank" rel="noopener">Large-print PDF</a></p>
+</li>
+<li>
+<strong>Extreme Heat Plan</strong>
+<p>The signs of heat illness, how to stay cool, and a twice-a-day check-in plan for older neighbors.</p>
+<p><a href="/emergency-plans/extreme-heat-plan/">Read the plan</a> · <a href="/uploads/plans/mission-bay-extreme-heat-plan-large-print.pdf" target="_blank" rel="noopener">Large-print PDF</a></p>
+</li>
+</ul>
