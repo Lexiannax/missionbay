@@ -1,0 +1,136 @@
+[
+  {
+    "group": "Alerts and Emergency Information",
+    "note": "Sign up and bookmark these before an emergency, not during one.",
+    "items": [
+      {
+        "name": "AC Alert: Alameda County emergency alerts",
+        "note": "Free alerts by text, phone or email. Help a neighbor sign up too.",
+        "url": "https://www.acalert.org"
+      },
+      {
+        "name": "Alameda County Emergency Site",
+        "note": "Official county information during an emergency.",
+        "url": "https://www.acgov.org/emergencysite/"
+      },
+      {
+        "name": "Ready.gov",
+        "note": "National step-by-step guides for building a kit and making a plan.",
+        "url": "https://www.ready.gov"
+      },
+      {
+        "name": "PG&E Public Safety Power Shutoffs",
+        "note": "What a planned shutoff is and how to get ready. To report or ask about a power outage, call PG&E.",
+        "phone": "1-800-743-5000",
+        "url": "https://www.pge.com/en/outages-and-safety/safety/community-wildfire-safety-program/public-safety-power-shutoffs.html"
+      }
+    ]
+  },
+  {
+    "group": "Plan and Prepare",
+    "note": "Guides for your household and for our park.",
+    "items": [
+      {
+        "name": "Mission Bay emergency plans and guides",
+        "note": "Household plan with a go bag, flood and storm plan, power outage plan, extreme heat plan, and the street buddy system.",
+        "url": "/emergency-plans/",
+        "label": "Open the Emergency Plans page"
+      },
+      {
+        "name": "Listos California",
+        "note": "Plain-language disaster readiness guides in many languages.",
+        "url": "https://www.listoscalifornia.org/disaster-readiness/"
+      },
+      {
+        "name": "Earthquake Country Alliance",
+        "note": "Earthquake safety steps and information about the ShakeOut drill.",
+        "url": "https://www.earthquakecountry.org"
+      },
+      {
+        "name": "California Office of Emergency Services (Cal OES)",
+        "note": "The state's emergency services agency.",
+        "url": "https://www.caloes.ca.gov"
+      }
+    ]
+  },
+  {
+    "group": "Warming, Cooling and Winter Shelter",
+    "note": "Shelter openings change every year. The county's winter shelter list we have is for winter 2025 to 2026, so call 211 to find out what is open now.",
+    "items": [
+      {
+        "name": "211 Alameda County (Eden Information and Referral)",
+        "note": "Call for shelters, transitional housing and other emergency housing anywhere in the county.",
+        "phone": "211"
+      },
+      {
+        "name": "Open warming and cooling centers (county list)",
+        "note": "The county's live list of public warming and cooling centers.",
+        "url": "https://veoci.com/v/p/dashboard/m847khukm3"
+      },
+      {
+        "name": "San Leandro Drop-In Center",
+        "note": "555 Lewelling Blvd. Open Monday to Friday, 9 am to 4 pm, closed on holidays. Showers and laundry Tuesday to Thursday, 9:30 am to 2 pm. Run by Building Futures. These hours were listed in October 2025, so call to confirm.",
+        "phone": "(510) 722-2555"
+      },
+      {
+        "name": "Building Futures: San Leandro winter warming",
+        "note": "Winter warming and hotel shelter during bad weather, with priority for adults over 65 or with chronic health conditions. Last winter it ran December 1 to March 31. Call to ask about this winter.",
+        "phone": "(510) 686-2332"
+      },
+      {
+        "name": "St. Mary's Center senior housing helpline",
+        "note": "Extension 297, Monday to Friday, 9:30 am to 4:30 pm. Case management and a limited number of hotel vouchers for vulnerable homeless seniors 55 and older. Listed for last winter, so call to confirm.",
+        "phone": "(510) 923-9600"
+      }
+    ]
+  },
+  {
+    "group": "Learning and Training",
+    "note": "Free information for residents and volunteers.",
+    "items": [
+      {
+        "name": "Online Shelter Fundamentals Modules",
+        "note": "Alameda County training modules on the basics of emergency shelters.",
+        "url": "https://acgov.org/emergencysite/response/"
+      },
+      {
+        "name": "Alameda County Public Health Department: emergency preparedness",
+        "note": "Public health emergency preparedness information.",
+        "url": "https://acphd.org/phep/"
+      },
+      {
+        "name": "California Department of Social Services: Disaster Services Branch",
+        "note": "Information about the state's disaster services.",
+        "url": "https://www.cdss.ca.gov/inforesources/disaster-services-branch"
+      }
+    ]
+  },
+  {
+    "group": "In-Home Supportive Services (IHSS)",
+    "note": "IHSS pays a caregiver to help eligible older, blind or disabled people stay safely in their own homes. It is a state program run by Alameda County.",
+    "items": [
+      {
+        "name": "Apply for IHSS",
+        "note": "For seniors and people with disabilities who need help at home.",
+        "phone": "(510) 577-1800"
+      },
+      {
+        "name": "Find your IHSS social worker, or ask a question",
+        "note": "You can also use the county's web portal at ihssclient.acgov.org.",
+        "phone": "(510) 577-1900"
+      },
+      {
+        "name": "Caregivers: provider enrollment, orientation and payroll",
+        "note": "New providers attend a 1.5 hour orientation in person (online sessions are not available) at 6955 Foothill Blvd., Suite 143, Oakland. Bring your original photo ID and Social Security card. It is first come, first served, with no guests or children. Call to ask about one-on-one sessions in other languages. The same number handles payroll questions, Monday to Friday, 8:30 am to 5:00 pm.",
+        "phone": "(510) 577-1877",
+        "url": "https://ihsspe.acgov.org"
+      },
+      {
+        "name": "Free training for active IHSS providers and recipients",
+        "note": "Free online classes from the Public Authority for IHSS. Email PAtraining@acgov.org to ask about the schedule and to register.",
+        "phone": "(510) 577-3554",
+        "url": "https://ac-pa4ihss.org/consumers/IHSS-programs/"
+      }
+    ]
+  }
+]

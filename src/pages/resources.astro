@@ -2,12 +2,15 @@
 import Base from '../layouts/Base.astro';
 import resources from '../data/resources.json';
 import seniors from '../data/senior-resources.json';
+import disaster from '../data/disaster-resources.json';
 const tel = (r) => r.tel ?? r.phone.replace(/\D/g, '');
+const isExternal = (u) => /^https?:/.test(u);
 ---
 
-<Base title="Resources" description="Phone numbers, agencies and information for Mission Bay residents.">
+<Base title="Resources" description="Phone numbers, agencies, emergency preparedness and disaster resources for Mission Bay residents.">
   <h1>Resources &amp; Contacts</h1>
-  <p class="lede">Who to call for help with rent, repairs, legal questions and park issues.</p>
+  <p class="lede">Who to call for help with rent, repairs, legal questions and park issues, plus emergency preparedness and disaster resources.</p>
+  <p><a href="#disaster"><strong>Jump to Disaster and Emergency Resources:</strong> alerts, plans, warming centers, winter shelter and in-home care (IHSS)</a></p>
   <p><a href="#seniors"><strong>Jump to the Senior Resource Guide:</strong> emergency, health, food, rides and more phone numbers</a></p>
 
   <div class="callout">
@@ -25,6 +28,33 @@ const tel = (r) => r.tel ?? r.phone.replace(/\D/g, '');
       </li>
     ))}
   </ul>
+
+  <section id="disaster" class="senior-guide">
+    <h2>Disaster and Emergency Resources</h2>
+    <p class="lede">Official alerts, preparedness guides, warming and winter shelter, and in-home care. In an emergency, call 9-1-1. Tap a number to call it from your phone.</p>
+    <nav class="senior-jump" aria-label="Disaster resource sections">
+      {disaster.map((g, i) => <a href={`#disaster-${i}`}>{g.group}</a>)}
+    </nav>
+    {disaster.map((g, i) => (
+      <div class="senior-group" id={`disaster-${i}`}>
+        <h3>{g.group}</h3>
+        {g.note && <p class="senior-note">{g.note}</p>}
+        <ul class="senior-list">
+          {g.items.map((r) => (
+            <li>
+              <span class="senior-name">{r.name}</span>
+              {r.phone && <a class="phone" href={`tel:${tel(r)}`}>{r.phone}</a>}
+              {r.note && <span class="senior-sub">{r.note}</span>}
+              {r.url && (isExternal(r.url)
+                ? <a class="senior-sub" href={r.url} rel="noopener noreferrer" target="_blank">{r.label ?? r.url.replace(/^https?:\/\/(www\.)?/, '')}</a>
+                : <a class="senior-sub" href={r.url}>{r.label ?? r.url}</a>)}
+            </li>
+          ))}
+        </ul>
+      </div>
+    ))}
+    <p class="senior-note">Sources: Alameda County Social Services Agency (Disaster Preparedness and Emergency Management page, IHSS provider enrollment and orientation pages, and the December 2026 Public Authority for IHSS training schedule), the Alameda County Winter Emergency Shelter Resources list for 2025 to 2026 (revised October 23, 2025), and the Public Authority for IHSS. Checked December 4, 2026. Hours, dates and openings change, so call before you go. This is general information.</p>
+  </section>
 
   <section id="seniors" class="senior-guide">
     <h2>Senior Resource Guide and Important Phone Numbers</h2>

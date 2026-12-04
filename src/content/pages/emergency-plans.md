@@ -7,6 +7,8 @@ In an emergency, call 9-1-1. These are copies of printed documents. The brochure
 
 **Questions about emergency preparedness? Contact Peter Cleaveland, VIEU: <a href="tel:5103511742">510-351-1742</a>.**
 
+For official alerts, shelters, warming and cooling centers, and training, see the [Disaster and Emergency Resources](/resources/#disaster) on the Resources page.
+
 <ul class="resource-list">
 <li>
 <strong>Emergency Evacuation Routes map</strong>
