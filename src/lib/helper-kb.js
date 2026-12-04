@@ -15,12 +15,6 @@ export const UI = {
   open: T('Ask Bay Buddy', 'Pregunte a Bay Buddy', '詢問 Bay Buddy', '询问 Bay Buddy'),
   close: T('Close', 'Cerrar', '關閉', '关闭'),
   subtitle: T('Your Mission Bay News helper', 'Su ayudante de Mission Bay News', 'Mission Bay News 小幫手', 'Mission Bay News 小帮手'),
-  greeting: T(
-    `Hi, I'm Bay Buddy, a helper program (not a person). I can help you find pages and answer common questions about Mission Bay News. What would you like to know?`,
-    `Hola, soy Bay Buddy, un programa de ayuda (no una persona). Puedo ayudarle a encontrar páginas y responder preguntas comunes sobre Mission Bay News. ¿Qué desea saber?`,
-    `您好，我是 Bay Buddy，一個小幫手程式（不是真人）。我可以幫您找網頁，並回答有關 Mission Bay News 的常見問題。您想知道什麼？`,
-    `您好，我是 Bay Buddy，一个小帮手程序（不是真人）。我可以帮您找网页，并回答有关 Mission Bay News 的常见问题。您想知道什么？`
-  ),
   placeholder: T('Type your question here', 'Escriba su pregunta aquí', '請在這裡輸入問題', '请在这里输入问题'),
   send: T('Ask', 'Preguntar', '詢問', '询问'),
   privacy: T(
@@ -80,6 +74,58 @@ export const EMERGENCY_WORDS = [
   '緊急', '紧急', '火災', '火灾', '著火', '着火', '瓦斯外洩', '煤氣', '煤气', '流血', '胸痛', '心臟病', '心脏病',
   '無法呼吸', '无法呼吸', '昏迷', '小偷', '被困',
 ];
+
+// ---- The mascot. Change MASCOT to 'dog', 'cat' or 'horse' to switch the whole helper. ----
+export const MASCOT = 'dog';
+export const MASCOT_NAMES = ['dog', 'cat', 'horse'];
+const BLINK = (cx1, cx2, cy, r) =>
+  `<g class="bb-blink"><circle cx="${cx1}" cy="${cy}" r="${r}" fill="#1a1a1a"/><circle cx="${cx2}" cy="${cy}" r="${r}" fill="#1a1a1a"/>` +
+  `<circle cx="${cx1 + 0.7}" cy="${cy - 0.8}" r="0.65" fill="#fff"/><circle cx="${cx2 + 0.7}" cy="${cy - 0.8}" r="0.65" fill="#fff"/></g>`;
+export const MASCOTS = {
+  dog:
+    `<ellipse cx="12.5" cy="23" rx="5.2" ry="10.5" transform="rotate(14 12.5 23)" fill="#8a5a1f"/>` +
+    `<ellipse cx="35.5" cy="23" rx="5.2" ry="10.5" transform="rotate(-14 35.5 23)" fill="#8a5a1f"/>` +
+    `<ellipse cx="24" cy="25" rx="12.5" ry="12" fill="#d9a24a"/>` +
+    `<ellipse cx="24" cy="31" rx="7.2" ry="5.6" fill="#f6dfb0"/>` +
+    `<circle cx="19" cy="18.3" r="1" fill="#b9812f"/><circle cx="29" cy="18.3" r="1" fill="#b9812f"/>` +
+    BLINK(19, 29, 22.2, 2) +
+    `<ellipse cx="24" cy="28.2" rx="2.7" ry="1.9" fill="#1a1a1a"/>` +
+    `<path d="M24 30v2.3M24 32.3q-2.5 2-4.3.2M24 32.3q2.5 2 4.3.2" stroke="#1a1a1a" stroke-width="1.1" fill="none" stroke-linecap="round"/>` +
+    `<path d="M22.5 33.4q1.5 3.6 3 0z" fill="#e8798f"/>`,
+  cat:
+    `<path d="M10 23L11.5 8L22 16z" fill="#e59a47"/><path d="M38 23L36.5 8L26 16z" fill="#e59a47"/>` +
+    `<path d="M13 19.5L14 12.5L19 16z" fill="#f2a7b3"/><path d="M35 19.5L34 12.5L29 16z" fill="#f2a7b3"/>` +
+    `<ellipse cx="24" cy="26" rx="14" ry="12" fill="#e59a47"/>` +
+    `<path d="M24 15v4M20 16.2v3M28 16.2v3" stroke="#b5651d" stroke-width="1.4" stroke-linecap="round"/>` +
+    `<ellipse cx="24" cy="31.5" rx="6.2" ry="4.6" fill="#fbe3c4"/>` +
+    BLINK(18.3, 29.7, 24, 2.1) +
+    `<path d="M22.2 28.6h3.6L24 30.8z" fill="#e87f95"/>` +
+    `<path d="M24 30.8q-2 2.7-4 1M24 30.8q2 2.7 4 1" stroke="#6b3b12" stroke-width="1" fill="none" stroke-linecap="round"/>` +
+    `<path d="M14 31.5L5.5 29.8M14 33.2L5.5 34.6M34 31.5l8.5-1.7M34 33.2l8.5 1.4" stroke="#f5ead0" stroke-width="0.9" stroke-linecap="round"/>`,
+  horse:
+    `<g transform="translate(24 24) scale(0.9) translate(-24 -24)">` +
+    `<path d="M16 13L13.5 3.5L21 10z" fill="#9a6a3f"/><path d="M32 13L34.5 3.5L27 10z" fill="#9a6a3f"/>` +
+    `<path d="M16.6 11L15.4 6.5L19.2 9.6z" fill="#f2a7b3"/><path d="M31.4 11L32.6 6.5L28.8 9.6z" fill="#f2a7b3"/>` +
+    `<path d="M16 12C14 22 16 34 20 41H28C32 34 34 22 32 12C30 9 18 9 16 12Z" fill="#9a6a3f"/>` +
+    `<path d="M18.5 8.5Q24 5 29.5 8.5Q28.5 15 24 16.5Q19.5 15 18.5 8.5Z" fill="#3b2a20"/>` +
+    `<path d="M22.6 17L25.4 17L26.4 33L21.6 33z" fill="#f6efe2"/>` +
+    `<ellipse cx="24" cy="38" rx="5.4" ry="3.8" fill="#c79a6a"/>` +
+    `<ellipse cx="21.9" cy="37.6" rx="0.9" ry="1.4" fill="#2a1a10"/><ellipse cx="26.1" cy="37.6" rx="0.9" ry="1.4" fill="#2a1a10"/>` +
+    BLINK(18.4, 29.6, 23, 1.9) +
+    `</g>`,
+};
+// "a friendly pup" in each language, for the greeting
+const PET = {
+  dog: T('a friendly pup', 'un perrito amigable', '一隻友善的小狗', '一只友善的小狗'),
+  cat: T('a friendly kitty', 'un gatito amigable', '一隻友善的小貓', '一只友善的小猫'),
+  horse: T('a friendly pony', 'un poni amigable', '一匹友善的小馬', '一匹友善的小马'),
+};
+export const greeting = (mascot, lang) => ({
+  en: `Hi, I'm Bay Buddy, ${PET[mascot].en}! I'm really a helper program, not a person. I can help you find pages and answer common questions about Mission Bay News. What would you like to know?`,
+  es: `Hola, soy Bay Buddy, ${PET[mascot].es}. En realidad soy un programa de ayuda, no una persona. Puedo ayudarle a encontrar páginas y responder preguntas comunes sobre Mission Bay News. ¿Qué desea saber?`,
+  tw: `您好，我是 Bay Buddy，${PET[mascot].tw}！其實我是一個小幫手程式，不是真人。我可以幫您找網頁，並回答有關 Mission Bay News 的常見問題。您想知道什麼？`,
+  cn: `您好，我是 Bay Buddy，${PET[mascot].cn}！其实我是一个小帮手程序，不是真人。我可以帮您找网页，并回答有关 Mission Bay News 的常见问题。您想知道什么？`,
+}[lang]);
 
 const L = (href, en, es, tw, cn) => ({ href, label: T(en, es, tw, cn) });
 
