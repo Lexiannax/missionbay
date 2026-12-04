@@ -37,5 +37,9 @@ const embed = form && form.includes('docs.google.com/forms')
 )}
 
 <style>
-  .contact-form { width: 100%; min-height: 900px; border: 0; margin-top: 1rem; }
+  .contact-form { display: block; width: 100%; max-width: 100%; height: 1100px; border: 0; margin-top: 1rem; }
+  @media (max-width: 700px) {
+    .contact-form { height: 1250px; }
+    .framed { padding: 0.75rem; }
+  }
 </style>
