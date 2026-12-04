@@ -1,0 +1,224 @@
+---
+// Bay Buddy: a friendly helper that answers common questions and points to pages.
+// It runs entirely in the visitor's browser. Nothing they type is saved or sent anywhere.
+---
+
+<div id="bb-root" class="bb-root" hidden>
+  <button id="bb-launch" class="bb-launch" type="button" aria-expanded="false" aria-controls="bb-panel">
+    <svg class="bb-icon" viewBox="0 0 48 48" width="34" height="34" aria-hidden="true">
+      <circle cx="24" cy="24" r="23" fill="#0f3d5c" stroke="#d4af37" stroke-width="2"></circle>
+      <circle cx="24" cy="15" r="4" fill="none" stroke="#d4af37" stroke-width="2"></circle>
+      <path d="M24 6v2M14 10l1.5 1.5M34 10l-1.5 1.5M10 17h2M36 17h2" stroke="#d4af37" stroke-width="2" stroke-linecap="round"></path>
+      <path d="M12 33l12-9 12 9v8H12z" fill="none" stroke="#d4af37" stroke-width="2" stroke-linejoin="round"></path>
+      <path d="M20 41v-6h8v6" fill="none" stroke="#d4af37" stroke-width="2"></path>
+    </svg>
+    <span id="bb-launch-text" class="bb-launch-text">Ask Bay Buddy</span>
+  </button>
+
+  <section id="bb-panel" class="bb-panel" role="dialog" aria-modal="false" aria-labelledby="bb-title" hidden>
+    <header class="bb-head">
+      <div>
+        <h2 id="bb-title" class="bb-title">Bay Buddy</h2>
+        <p id="bb-sub" class="bb-sub"></p>
+      </div>
+      <button id="bb-close" class="bb-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div id="bb-langs" class="bb-langs" role="group" aria-label="Language"></div>
+    <div id="bb-log" class="bb-log" role="log" aria-live="polite" tabindex="0"></div>
+    <div id="bb-quick" class="bb-quick"></div>
+    <form id="bb-form" class="bb-form" autocomplete="off">
+      <label for="bb-input" class="bb-sr" id="bb-label">Question</label>
+      <input id="bb-input" class="bb-input" type="text" maxlength="200" enterkeyhint="send" />
+      <button id="bb-send" class="bb-send" type="submit">Ask</button>
+    </form>
+    <p id="bb-privacy" class="bb-privacy"></p>
+  </section>
+</div>
+
+<style is:global>
+  .bb-root { position: fixed; right: 1rem; bottom: 1rem; z-index: 50; font-family: var(--label, system-ui, sans-serif); }
+  .bb-launch {
+    display: flex; align-items: center; gap: 0.5rem; cursor: pointer;
+    background: var(--navy, #13203a); color: #fff; border: 2px solid var(--gold, #d4af37); border-radius: 999px;
+    padding: 0.35rem 1.1rem 0.35rem 0.4rem; font: inherit; font-size: 1.05rem; font-weight: 700; min-height: 48px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+  }
+  .bb-launch:hover, .bb-launch:focus-visible { background: #0d172c; outline: 3px solid var(--gold, #d4af37); outline-offset: 2px; }
+  .bb-icon { flex: none; }
+  .bb-panel {
+    position: absolute; right: 0; bottom: 4rem; width: min(26rem, calc(100vw - 2rem)); max-height: min(38rem, calc(100vh - 7rem));
+    display: flex; flex-direction: column; background: var(--paper, #fffdf8); color: var(--ink, #1b2133);
+    border: 2px solid var(--navy, #13203a); border-radius: 12px; box-shadow: 0 8px 28px rgba(0, 0, 0, 0.35); overflow: hidden;
+  }
+  .bb-panel[hidden] { display: none; }
+  .bb-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 0.5rem; background: var(--navy, #13203a); color: #fff; padding: 0.6rem 0.9rem; }
+  .bb-title { font-family: var(--display, Georgia, serif); font-size: 1.35rem; margin: 0; padding: 0; border: 0; color: #fff; }
+  .bb-sub { margin: 0; font-size: 0.95rem; color: #e8dcae; }
+  .bb-close { background: transparent; border: 1px solid var(--gold, #d4af37); color: #fff; font-size: 1.6rem; line-height: 1; width: 44px; height: 44px; border-radius: 6px; cursor: pointer; }
+  .bb-close:focus-visible, .bb-chip:focus-visible, .bb-lang:focus-visible, .bb-send:focus-visible, .bb-input:focus-visible, .bb-linkbtn:focus-visible { outline: 3px solid var(--gold, #d4af37); outline-offset: 2px; }
+  .bb-langs { display: flex; gap: 0.4rem; padding: 0.5rem 0.9rem 0; flex-wrap: wrap; }
+  .bb-lang { background: #fff; border: 1px solid var(--navy, #13203a); color: var(--navy, #13203a); border-radius: 6px; padding: 0.3rem 0.7rem; font-size: 1rem; cursor: pointer; min-height: 40px; }
+  .bb-lang[aria-pressed="true"] { background: var(--navy, #13203a); color: #fff; }
+  .bb-log { flex: 1 1 auto; overflow-y: auto; padding: 0.75rem 0.9rem; display: flex; flex-direction: column; gap: 0.7rem; min-height: 8rem; }
+  .bb-msg { max-width: 92%; padding: 0.6rem 0.8rem; border-radius: 10px; font-size: 1.05rem; line-height: 1.45; overflow-wrap: anywhere; }
+  .bb-msg p { margin: 0 0 0.5rem; }
+  .bb-msg p:last-child { margin-bottom: 0; }
+  .bb-bot { background: #fff; border: 1px solid #d9d3c0; align-self: flex-start; }
+  .bb-user { background: var(--navy, #13203a); color: #fff; align-self: flex-end; }
+  .bb-alert { background: #fff3cd; border: 2px solid #b8862b; font-weight: 700; }
+  .bb-links { display: flex; flex-direction: column; gap: 0.4rem; margin-top: 0.6rem; }
+  .bb-linkbtn { display: block; text-align: center; background: var(--gold, #d4af37); color: var(--navy, #13203a) !important; font-weight: 700; text-decoration: none !important; border-radius: 6px; padding: 0.55rem 0.7rem; min-height: 44px; }
+  .bb-linkbtn:hover { background: #c19f2e; }
+  .bb-quick { display: flex; flex-wrap: wrap; gap: 0.4rem; padding: 0 0.9rem 0.5rem; }
+  .bb-chip { background: #fff; border: 1px solid var(--navy, #13203a); color: var(--navy, #13203a); border-radius: 999px; padding: 0.35rem 0.8rem; font-size: 1rem; cursor: pointer; min-height: 40px; }
+  .bb-chip:hover { background: #f1ead2; }
+  .bb-form { display: flex; gap: 0.4rem; padding: 0.5rem 0.9rem; border-top: 1px solid #d9d3c0; }
+  .bb-input { flex: 1; min-width: 0; font: inherit; font-size: 1.1rem; padding: 0.55rem 0.7rem; border: 2px solid var(--navy, #13203a); border-radius: 6px; background: #fff; color: var(--ink, #1b2133); }
+  .bb-send { font: inherit; font-weight: 700; font-size: 1.05rem; background: var(--navy, #13203a); color: #fff; border: 0; border-radius: 6px; padding: 0 1rem; cursor: pointer; min-height: 44px; }
+  .bb-privacy { margin: 0; padding: 0 0.9rem 0.6rem; font-size: 0.9rem; color: var(--muted, #4d5366); }
+  .bb-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  @media (max-width: 520px) {
+    .bb-root { right: 0.5rem; bottom: 0.5rem; }
+    .bb-launch-text { display: none; }
+    .bb-launch { padding: 0.35rem; }
+    .bb-panel { position: fixed; right: 0.5rem; left: 0.5rem; bottom: 4rem; width: auto; max-height: calc(100vh - 5rem); }
+  }
+  @media print { .bb-root { display: none !important; } }
+  @media (prefers-reduced-motion: no-preference) { .bb-panel { animation: bb-pop 0.15s ease-out; } }
+  @keyframes bb-pop { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+</style>
+
+<script>
+  import { LANGS, UI, QUICK, TOPICS } from '../lib/helper-kb.js';
+  import { bestTopics, hasEmergency, detectLang } from '../lib/helper-match.js';
+
+  const $ = (id: string) => document.getElementById(id)!;
+  const root = $('bb-root');
+  const launch = $('bb-launch') as HTMLButtonElement;
+  const panel = $('bb-panel');
+  const log = $('bb-log');
+  const input = $('bb-input') as HTMLInputElement;
+
+  type Lang = 'en' | 'es' | 'tw' | 'cn';
+  // start in Chinese if the visitor already switched the site to Chinese
+  const gt = /(?:^|;\s*)googtrans=\/en\/(zh-(?:TW|CN))/.exec(document.cookie);
+  let lang: Lang = gt ? (gt[1] === 'zh-CN' ? 'cn' : 'tw') : 'en';
+  let started = false;
+
+  const tr = (o: Record<string, string>) => o[lang];
+
+  function add(who: 'bot' | 'user', build: (el: HTMLElement) => void, alert = false) {
+    const el = document.createElement('div');
+    el.className = 'bb-msg ' + (who === 'bot' ? 'bb-bot' : 'bb-user') + (alert ? ' bb-alert' : '');
+    build(el);
+    log.append(el);
+    log.scrollTop = log.scrollHeight;
+  }
+  const para = (el: HTMLElement, text: string) => { const p = document.createElement('p'); p.textContent = text; el.append(p); };
+
+  function linkButtons(el: HTMLElement, links: { href: string; label: Record<string, string> }[]) {
+    if (!links.length) return;
+    const box = document.createElement('div'); box.className = 'bb-links';
+    for (const l of links) {
+      const a = document.createElement('a'); a.className = 'bb-linkbtn'; a.href = l.href; a.textContent = tr(l.label) + ' →';
+      if (/^https?:/.test(l.href)) { a.target = '_blank'; a.rel = 'noopener noreferrer'; }
+      box.append(a);
+    }
+    el.append(box);
+  }
+
+  function renderChrome() {
+    $('bb-launch-text').textContent = tr(UI.open);
+    $('bb-sub').textContent = tr(UI.subtitle);
+    $('bb-close').setAttribute('aria-label', tr(UI.close));
+    $('bb-label').textContent = tr(UI.placeholder);
+    input.placeholder = tr(UI.placeholder);
+    $('bb-send').textContent = tr(UI.send);
+    $('bb-privacy').textContent = tr(UI.privacy);
+    $('bb-langs').setAttribute('aria-label', tr(UI.langLabel));
+    const langs = $('bb-langs'); langs.innerHTML = '';
+    for (const l of LANGS) {
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'bb-lang'; b.textContent = l.label;
+      b.setAttribute('aria-pressed', String(l.id === lang));
+      b.addEventListener('click', () => { lang = l.id as Lang; renderChrome(); renderQuick(); });
+      langs.append(b);
+    }
+  }
+  function renderQuick() {
+    const q = $('bb-quick'); q.innerHTML = '';
+    for (const item of QUICK) {
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'bb-chip'; b.textContent = tr(item.label);
+      b.addEventListener('click', () => {
+        add('user', (el) => (el.textContent = tr(item.label)));
+        const t = TOPICS.find((x) => x.id === item.topic)!;
+        answerTopics([t], item.topic === 'emergency');
+      });
+      q.append(b);
+    }
+  }
+
+  function answerTopics(topics: typeof TOPICS, emergency: boolean) {
+    if (emergency) add('bot', (el) => para(el, tr(UI.emergency)), true);
+    add('bot', (el) => {
+      topics.forEach((t) => { para(el, tr(t.answer)); });
+      const links = topics.flatMap((t) => t.links);
+      const seen = new Set<string>();
+      linkButtons(el, links.filter((l) => (seen.has(l.href) ? false : (seen.add(l.href), true))));
+    });
+  }
+
+  async function searchSite(text: string) {
+    try {
+      const url = '/pagefind/pagefind.js';
+      const pf = await import(/* @vite-ignore */ url);
+      await pf.options?.({ baseUrl: '/' });
+      const res = await pf.search(text);
+      const top = await Promise.all(res.results.slice(0, 3).map((r: any) => r.data()));
+      return top.map((d: any) => ({ href: d.url as string, title: (d.meta?.title as string) || d.url }));
+    } catch {
+      return [];
+    }
+  }
+
+  async function ask(text: string) {
+    const clean = text.trim();
+    if (!clean) return;
+    add('user', (el) => (el.textContent = clean));
+    // follow the language the person typed
+    const typed = detectLang(clean);
+    if (typed === 'zh' && lang !== 'tw' && lang !== 'cn') { lang = 'tw'; renderChrome(); renderQuick(); }
+    else if (typed === 'es' && lang === 'en') { lang = 'es'; renderChrome(); renderQuick(); }
+    const emergency = hasEmergency(clean);
+    const topics = bestTopics(clean);
+    if (topics.length) { answerTopics(topics, emergency); return; }
+    if (emergency) add('bot', (el) => para(el, tr(UI.emergency)), true);
+    const thinking = document.createElement('div'); thinking.className = 'bb-msg bb-bot'; thinking.textContent = tr(UI.searching); log.append(thinking);
+    const found = await searchSite(clean);
+    thinking.remove();
+    if (found.length) {
+      add('bot', (el) => {
+        para(el, tr(UI.fallback));
+        const box = document.createElement('div'); box.className = 'bb-links';
+        for (const f of found) { const a = document.createElement('a'); a.className = 'bb-linkbtn'; a.href = f.href; a.textContent = f.title + ' →'; box.append(a); }
+        el.append(box);
+      });
+    } else {
+      add('bot', (el) => { para(el, tr(UI.nothing)); linkButtons(el, [{ href: '/search/', label: { en: 'Search the site', es: 'Buscar en el sitio', tw: '搜尋網站', cn: '搜索网站' } }, { href: '/contact/', label: { en: 'Contact the editor', es: 'Contactar a la editora', tw: '聯絡編輯', cn: '联络编辑' } }]); });
+    }
+  }
+
+  function open() {
+    panel.hidden = false; launch.setAttribute('aria-expanded', 'true');
+    if (!started) { started = true; renderChrome(); renderQuick(); add('bot', (el) => para(el, tr(UI.greeting))); }
+    input.focus();
+  }
+  function close() { panel.hidden = true; launch.setAttribute('aria-expanded', 'false'); launch.focus(); }
+
+  launch.addEventListener('click', () => (panel.hidden ? open() : close()));
+  $('bb-close').addEventListener('click', close);
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !panel.hidden) close(); });
+  $('bb-form').addEventListener('submit', (e) => { e.preventDefault(); const v = input.value; input.value = ''; ask(v); input.focus(); });
+
+  renderChrome();
+  root.hidden = false;
+</script>

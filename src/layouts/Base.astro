@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import ads from '../data/ads.json';
 import hold from '../data/review-hold.json';
+import ChatHelper from '../components/ChatHelper.astro';
 
 interface Props {
   title: string;
@@ -123,6 +124,8 @@ const ogImage = image ? new URL(image, Astro.site).href : undefined;
         <a href="/search/">Search</a> &middot; <a href="/about/">About</a> &middot; <a href="/privacy/">Privacy</a> &middot; <a href="/rss.xml">RSS feed</a> &middot; <a href="/photos/">Photos</a> &middot; <a href="/flood-map/">Flood map</a> {showLink('/civic-watch/') && <Fragment>&middot; <a href="/civic-watch/">Civic Watch</a> </Fragment>}{showLink('/crime-corridor-map/') && <Fragment>&middot; <a href="/crime-corridor-map/">Crime Corridor</a> </Fragment>}
       </p>
     </footer>
+
+    {!path.startsWith('/residents/library') && <ChatHelper />}
 
     <script is:inline>
       (function () {
