@@ -7,19 +7,24 @@ import { getUpcomingEvents } from '../../lib/content';
 const events = await getUpcomingEvents();
 ---
 
-<Base title="Events" description="Upcoming events and activities for Mission Bay residents.">
-  <h1>Upcoming Events</h1>
-  <p class="lede">What's happening at Mission Bay. Use "Add to my calendar" to save an event on your phone or computer.</p>
+<Base title="Events" description="Special events and the monthly clubhouse activity calendar for Mission Bay residents.">
+  <h1>Events and Activities</h1>
+  <p class="lede">What's happening at Mission Bay: special events, and the regular weekly activities at the clubhouse.</p>
+  <p><a href="#calendar"><strong>Jump to the Monthly Activity Calendar</strong></a></p>
 
+  <h2 id="special">Special events</h2>
   {events.length === 0 ? (
     <div class="callout">
-      <p><strong>No events are posted right now.</strong></p>
+      <p><strong>No special events are posted right now.</strong> The regular weekly activities, such as exercise, tai chi and card games, are in the <a href="#calendar">calendar below</a>.</p>
       <p>Have an event to share? <a href="/contact/">Contact the editor</a>.</p>
     </div>
   ) : (
-    <ul class="event-list">
-      {events.map((e) => <EventItem event={e} />)}
-    </ul>
+    <>
+      <p>Use "Add to my calendar" to save an event on your phone or computer.</p>
+      <ul class="event-list">
+        {events.map((e) => <EventItem event={e} />)}
+      </ul>
+    </>
   )}
 
   <h2 id="calendar">Monthly Activity Calendar</h2>
