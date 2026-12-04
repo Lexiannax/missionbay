@@ -29,6 +29,14 @@ export const UI = {
     `我不會儲存您的問題。請不要輸入姓名、地址或健康資料。`,
     `我不会保存您的问题。请不要输入姓名、地址或健康资料。`
   ),
+  disclaimer: T(
+    `Answers, especially translations, may contain mistakes. Any error is unintentional. If you spot one, please tell us at missionbaynews@gmail.com so we can fix it.`,
+    `Las respuestas, especialmente las traducciones, pueden tener errores. Cualquier error no es intencional. Si nota alguno, avísenos en missionbaynews@gmail.com para corregirlo.`,
+    `答案，尤其是翻譯，可能有錯誤。任何錯誤都不是故意的。如果您發現錯誤，請寄信至 missionbaynews@gmail.com 告訴我們，我們會更正。`,
+    `答案，尤其是翻译，可能有错误。任何错误都不是故意的。如果您发现错误，请寄信至 missionbaynews@gmail.com 告诉我们，我们会更正。`
+  ),
+  report: T('Report a mistake', 'Informar de un error', '回報錯誤', '回报错误'),
+  reportSubject: T('Bay Buddy mistake', 'Error en Bay Buddy', 'Bay Buddy 錯誤', 'Bay Buddy 错误'),
   emergency: T(
     `If anyone is hurt or in danger, call 9-1-1 now.`,
     `Si alguien está herido o en peligro, llame al 9-1-1 ahora.`,

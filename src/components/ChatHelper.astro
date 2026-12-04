@@ -32,6 +32,7 @@
       <button id="bb-send" class="bb-send" type="submit">Ask</button>
     </form>
     <p id="bb-privacy" class="bb-privacy"></p>
+    <p class="bb-privacy bb-disclaimer"><span id="bb-disclaimer"></span> <a id="bb-report" href="mailto:missionbaynews@gmail.com">Report a mistake</a></p>
   </section>
 </div>
 
@@ -76,6 +77,8 @@
   .bb-input { flex: 1; min-width: 0; font: inherit; font-size: 1.1rem; padding: 0.55rem 0.7rem; border: 2px solid var(--navy, #13203a); border-radius: 6px; background: #fff; color: var(--ink, #1b2133); }
   .bb-send { font: inherit; font-weight: 700; font-size: 1.05rem; background: var(--navy, #13203a); color: #fff; border: 0; border-radius: 6px; padding: 0 1rem; cursor: pointer; min-height: 44px; }
   .bb-privacy { margin: 0; padding: 0 0.9rem 0.6rem; font-size: 0.9rem; color: var(--muted, #4d5366); }
+  .bb-disclaimer { padding-top: 0; border-top: 1px solid #e6e0cc; padding-top: 0.5rem; }
+  .bb-disclaimer a { font-weight: 700; white-space: nowrap; }
   .bb-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   @media (max-width: 520px) {
     .bb-root { right: 0.5rem; bottom: 0.5rem; }
@@ -135,6 +138,10 @@
     input.placeholder = tr(UI.placeholder);
     $('bb-send').textContent = tr(UI.send);
     $('bb-privacy').textContent = tr(UI.privacy);
+    $('bb-disclaimer').textContent = tr(UI.disclaimer);
+    const rep = $('bb-report') as HTMLAnchorElement;
+    rep.textContent = tr(UI.report);
+    rep.href = 'mailto:missionbaynews@gmail.com?subject=' + encodeURIComponent(tr(UI.reportSubject));
     $('bb-langs').setAttribute('aria-label', tr(UI.langLabel));
     const langs = $('bb-langs'); langs.innerHTML = '';
     for (const l of LANGS) {
