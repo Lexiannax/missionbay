@@ -9,9 +9,11 @@ interface Props {
   image?: string;
   /** Pages that should not appear in site search (search results, the aggregator). */
   searchable?: boolean;
+  /** Set false on private or utility pages so no ad code loads there. */
+  showAds?: boolean;
 }
 
-const { title, description = 'Reliable local news for the residents of Mission Bay, San Leandro, California.', image, searchable = true } = Astro.props;
+const { title, description = 'Reliable local news for the residents of Mission Bay, San Leandro, California.', image, searchable = true, showAds = true } = Astro.props;
 const pageTitle = title === 'Home' ? 'Mission Bay Community News — San Leandro, CA' : `${title} — Mission Bay News`;
 const path = Astro.url.pathname;
 
@@ -54,7 +56,7 @@ const ogImage = image ? new URL(image, Astro.site).href : undefined;
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Josefin+Sans:wght@400;600&family=Lora:ital,wght@0,400;0,700;1,400&display=swap"
     />
-    {ads.publisherId && (
+    {ads.publisherId && showAds && (
       <script is:inline async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ads.publisherId}`} crossorigin="anonymous"></script>
     )}
     <script is:inline>
