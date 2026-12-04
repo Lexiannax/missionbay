@@ -13,9 +13,10 @@ import links from '../data/resident-links.json';
       <p>Every issue of Mission Bay News, from October 2022 on.</p>
       <p>
         {links.libraryUrl
-          ? <a class="button dark" href={links.libraryUrl} rel="noopener">Open the library</a>
+          ? <a class="button dark" href={links.libraryUrl} rel="noopener" target="_blank">Open the library</a>
           : <span class="meta">Available once you are approved.</span>}
       </p>
+      {links.libraryUrl && <p class="meta">It opens only for approved residents. Sign up first, and a volunteer will add your email address. Then sign in to Google with that email.</p>}
     </div>
     <div class="card">
       <h3>{links.groupName}</h3>
