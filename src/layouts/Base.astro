@@ -60,6 +60,8 @@ const ogImage = image ? new URL(image, Astro.site).href : undefined;
     {ads.publisherId && showAds && (
       <script is:inline async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ads.publisherId}`} crossorigin="anonymous"></script>
     )}
+    <!-- Cloudflare Web Analytics: cookie-free count of page visits -->
+    <script is:inline type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "ee85dbab2a0e427bad1ab956f20e5cda"}'></script>
     <script is:inline>
       try {
         var s = localStorage.getItem('mb-text-size');
