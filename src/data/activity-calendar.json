@@ -1,0 +1,138 @@
+{
+  "months": [
+    {
+      "month": "2026-12",
+      "label": "December 2026",
+      "days": {
+        "1": [
+          "Card Game 12:30-4"
+        ],
+        "2": [
+          "Exercise Class 9:30-10:30",
+          "Tai Chi 10:30-11",
+          "Mex Train 1:30-3:30",
+          "Poker 12-3:30"
+        ],
+        "3": [
+          "Tai Chi 10:30-11",
+          "Card Game 12-4:30",
+          "Card Game 12:30-4"
+        ],
+        "4": [
+          "Exercise Class 9:30-10:30",
+          "Pokeeno 5-7:00",
+          "Recycle"
+        ],
+        "5": [
+          "Tai Chi 10-11"
+        ],
+        "6": [],
+        "7": [
+          "Exercise Class 9:30-10:30",
+          "Line Dancing 5:30-6:30"
+        ],
+        "8": [
+          "Card Game 12:30-4"
+        ],
+        "9": [
+          "Exercise Class 9:30-10:30",
+          "Tai Chi 10:30-11",
+          "Mex Train 1:30-3:30",
+          "Poker 12-3:30"
+        ],
+        "10": [
+          "Tai Chi 10:30-11",
+          "Card Game 12:30-4",
+          "Book Club 1 pm (Crafts Rm)"
+        ],
+        "11": [
+          "Exercise Class 9:30-10:30",
+          "Pokeeno 5-7:00"
+        ],
+        "12": [
+          "Tai Chi 10-11",
+          "MBRA Mtg 10-11",
+          "Private Event All Day"
+        ],
+        "13": [
+          "Private Event All Day"
+        ],
+        "14": [
+          "Exercise Class 9:30-10:30",
+          "Line Dancing 5:30-6:30"
+        ],
+        "15": [
+          "Card Game 12:30-4"
+        ],
+        "16": [
+          "Exercise Class 9:30-10:30",
+          "Tai Chi 10:30-11",
+          "Mex Train 1:30-3:30",
+          "Poker 12-3:30"
+        ],
+        "17": [
+          "Tai Chi 10:30-11",
+          "Card Game 12-4:30",
+          "Card Game 12:30-4"
+        ],
+        "18": [
+          "Exercise Class 9:30-10:30",
+          "Pokeeno 5-7:00",
+          "Bible Study 6:30 pm (Crafts Rm)",
+          "Recycle"
+        ],
+        "19": [
+          "Tai Chi 10-11",
+          "M&W Holiday Get Together 12-3"
+        ],
+        "20": [],
+        "21": [
+          "Exercise Class 9:30-10:30",
+          "Line Dancing 5:30-6:30"
+        ],
+        "22": [
+          "Card Game 12:30-4"
+        ],
+        "23": [
+          "Exercise Class 9:30-10:30",
+          "Tai Chi 10:30-11",
+          "Mex Train 1:30-3:30",
+          "Poker 12-3:30"
+        ],
+        "24": [
+          "Tai Chi 10:30-11",
+          "Card Game 12-4:30",
+          "Card Game 12:30-4"
+        ],
+        "25": [
+          "Exercise Class 9:30-10:30",
+          "Pokeeno 5-7:00"
+        ],
+        "26": [
+          "Tai Chi 10-11",
+          "Recycle (holiday)"
+        ],
+        "27": [],
+        "28": [
+          "Exercise Class 9:30-10:30",
+          "Line Dancing 5:30-6:30"
+        ],
+        "29": [
+          "Card Game 12:30-4"
+        ],
+        "30": [
+          "Exercise Class 9:30-10:30",
+          "Tai Chi 10:30-11",
+          "Mex Train 1:30-3:30",
+          "Poker 12-3:30"
+        ],
+        "31": [
+          "Tai Chi 10:30-11",
+          "Card Game 12-4:30",
+          "Card Game 12:30-4"
+        ]
+      }
+    }
+  ],
+  "note": "Events on the same day are separate groups. Rooms are not always listed, because a group may move if its room is needed. To add an event, check with the Front Desk first, then ask to have it put on the calendar."
+}

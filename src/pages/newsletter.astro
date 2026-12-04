@@ -6,12 +6,29 @@ import links from '../data/resident-links.json';
 const issues = await getNewsletters();
 const recent = issues.filter((i) => i.data.access === 'residents');
 const open = issues.filter((i) => i.data.access !== 'residents' && i.data.pdf);
+const latest = issues[0];
 const years = [...new Set(open.map((i) => i.data.issueDate.getUTCFullYear()))].sort((a, b) => b - a);
 ---
 
 <Base title="Newsletter" description="The Mission Bay News monthly newsletter, kept in a private library for Mission Bay residents.">
   <h1>Newsletter Archive</h1>
   <p class="lede">Every monthly issue of Mission Bay News is kept in a private library for Mission Bay residents.</p>
+
+  {latest && (
+    <div class="framed">
+      <h2 style="margin-top:0">Latest issue: {formatMonth(latest.data.issueDate)}</h2>
+      {latest.data.summary && <p>{latest.data.summary}</p>}
+      {latest.data.access === 'residents' ? (
+        <p>This issue is in the private residents' library.</p>
+      ) : (
+        latest.data.pdf && <p><a class="button dark" href={latest.data.pdf}>Read the PDF</a></p>
+      )}
+      <p>
+        {latest.data.access === 'residents' && links.libraryUrl && <a class="button dark" href={links.libraryUrl} rel="noopener">Open the residents' library</a>}
+        <a class="button secondary" href="/events/#calendar">See the activity calendar</a>
+      </p>
+    </div>
+  )}
 
   {recent.length > 0 && (
     <div class="framed">
@@ -21,8 +38,8 @@ const years = [...new Set(open.map((i) => i.data.issueDate.getUTCFullYear()))].s
         are in the private residents' library.
       </p>
       <p>
-        {links.libraryUrl && <a class="button dark" href={links.libraryUrl} rel="noopener">Open the residents' library</a>}
-        <a class={links.libraryUrl ? 'button secondary' : 'button dark'} href="/residents/">How residents get access</a>
+        {links.libraryUrl && !(latest && latest.data.access === 'residents') && <a class="button dark" href={links.libraryUrl} rel="noopener">Open the residents' library</a>}
+        <a class={links.libraryUrl && !(latest && latest.data.access === 'residents') ? 'button secondary' : 'button dark'} href="/residents/">How residents get access</a>
       </p>
     </div>
   )}

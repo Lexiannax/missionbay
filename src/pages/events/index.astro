@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import EventItem from '../../components/EventItem.astro';
+import ActivityCalendar from '../../components/ActivityCalendar.astro';
 import { getUpcomingEvents } from '../../lib/content';
 
 const events = await getUpcomingEvents();
@@ -20,4 +21,8 @@ const events = await getUpcomingEvents();
       {events.map((e) => <EventItem event={e} />)}
     </ul>
   )}
+
+  <h2 id="calendar">Monthly Activity Calendar</h2>
+  <p>Exercise, tai chi, card games, line dancing, club events and meetings at the clubhouse.</p>
+  <ActivityCalendar />
 </Base>

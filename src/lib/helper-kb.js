@@ -341,12 +341,12 @@ export const TOPICS = [
   {
     id: 'events', kw: ['event*', 'calendar*', 'schedule*', 'activit*', 'class', 'classes', 'tai chi', 'card game*', 'potluck', 'meeting*', 'evento*', 'calendario*', 'actividad*', 'clase*', 'reunion*', '活動', '活动', '日曆', '日历', '行事曆', '行事历', '聚會', '聚会', '太極', '太极'],
     answer: T(
-      `See the Events page for what is coming up. The newsletter also has the full monthly activity calendar from the clubhouse.`,
-      `Vea la página de Eventos para ver lo que viene. El boletín también incluye el calendario mensual completo de actividades del clubhouse.`,
-      `請看「活動」頁面，了解近期活動。通訊中也有會所的完整每月活動日曆。`,
-      `请看“活动”页面，了解近期活动。通讯中也有会所的完整每月活动日历。`
+      `See the Events page for what is coming up, and the Monthly Activity Calendar there for exercise, tai chi, card games, line dancing, club events and meetings. You can print it.`,
+      `Vea la página de Eventos para ver lo que viene, y el Calendario Mensual de Actividades allí: ejercicio, tai chi, juegos de cartas, baile en línea, eventos de clubes y reuniones. Puede imprimirlo.`,
+      `請看「活動」頁面了解近期活動，頁面上的「每月活動日曆」列出運動、太極、紙牌、排舞、俱樂部活動和會議，也可以列印。`,
+      `请看“活动”页面了解近期活动，页面上的“每月活动日历”列出运动、太极、纸牌、排舞、俱乐部活动和会议，也可以打印。`
     ),
-    links: [L('/events/', 'Events', 'Eventos', '活動', '活动'), L('/newsletter/', 'Newsletter', 'Boletín', '通訊', '通讯')],
+    links: [L('/events/#calendar', 'Monthly Activity Calendar', 'Calendario Mensual de Actividades', '每月活動日曆', '每月活动日历'), L('/events/', 'Events', 'Eventos', '活動', '活动'), L('/newsletter/', 'Newsletter', 'Boletín', '通訊', '通讯')],
   },
   {
     id: 'puzzles', kw: ['puzzle*', 'crossword*', 'sudoku*', 'word search*', 'game*', 'rompecabezas', 'crucigrama*', 'sopa de letras', 'juego*', '拼圖', '拼图', '填字', '數獨', '数独', '找字', '遊戲', '游戏'],

@@ -1,0 +1,100 @@
+---
+// Monthly clubhouse activity calendar. Data lives in src/data/activity-calendar.json (one entry per month).
+// The page shows the current month and any later months. If every month is in the past, it shows the latest one with a note.
+import cal from '../data/activity-calendar.json';
+
+const today = new Date();
+const monthEnd = (m: string) => { const [y, mo] = m.split('-').map(Number); return new Date(Date.UTC(y, mo, 0, 23, 59)); };
+const sorted = [...cal.months].sort((a, b) => a.month.localeCompare(b.month));
+let shown = sorted.filter((m) => monthEnd(m.month) >= today);
+const old = shown.length === 0;
+if (old) shown = sorted.slice(-1);
+
+const WEEKDAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+const SHORT = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+const build = (m: { month: string; days: Record<string, string[]> }) => {
+  const [y, mo] = m.month.split('-').map(Number);
+  const first = new Date(Date.UTC(y, mo - 1, 1)).getUTCDay();
+  const total = new Date(Date.UTC(y, mo, 0)).getUTCDate();
+  const cells: (number | null)[] = [...Array(first).fill(null), ...Array.from({ length: total }, (_, i) => i + 1)];
+  while (cells.length % 7) cells.push(null);
+  const weeks = Array.from({ length: cells.length / 7 }, (_, w) => cells.slice(w * 7, w * 7 + 7));
+  const agenda = Array.from({ length: total }, (_, i) => i + 1)
+    .filter((d) => (m.days[String(d)] || []).length)
+    .map((d) => ({ d, wd: SHORT[new Date(Date.UTC(y, mo - 1, d)).getUTCDay()], list: m.days[String(d)] }));
+  return { weeks, agenda, y, mo };
+};
+const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+---
+
+<div class="cal">
+  {old && <p class="callout">This is the most recent calendar we have. A new one will be posted soon.</p>}
+  {shown.map((m) => {
+    const g = build(m);
+    return (
+      <section class="cal-month" aria-labelledby={`cal-${m.month}`}>
+        <h3 id={`cal-${m.month}`}>{m.label}</h3>
+        <table class="cal-table">
+          <thead>
+            <tr>{WEEKDAYS.map((w, i) => <th scope="col"><span aria-hidden="true">{SHORT[i]}</span><span class="cal-sr">{w}</span></th>)}</tr>
+          </thead>
+          <tbody>
+            {g.weeks.map((week) => (
+              <tr>
+                {week.map((d) => (
+                  <td class={d ? '' : 'cal-empty'}>
+                    {d && <span class="cal-day">{d}</span>}
+                    {d && (m.days[String(d)] || []).length > 0 && (
+                      <ul>{m.days[String(d)].map((e) => <li>{e}</li>)}</ul>
+                    )}
+                  </td>
+                ))}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        <ul class="cal-agenda">
+          {g.agenda.map((a) => (
+            <li>
+              <strong>{a.wd}, {MONTHS[g.mo - 1].slice(0, 3)} {a.d}</strong>
+              <ul>{a.list.map((e) => <li>{e}</li>)}</ul>
+            </li>
+          ))}
+        </ul>
+      </section>
+    );
+  })}
+  <p class="cal-note">{cal.note}</p>
+  <p class="cal-note">Calendar from the clubhouse activity calendar, as printed in the monthly newsletter. Times and rooms can change, so check with the Front Desk.</p>
+  <p><button type="button" class="button secondary" id="cal-print">Print this calendar</button></p>
+</div>
+
+<style>
+  .cal-month { margin: 1rem 0 2rem; }
+  .cal-month h3 { font-size: 1.6rem; margin: 0 0 0.6rem; }
+  .cal-table { width: 100%; border-collapse: collapse; table-layout: fixed; background: #fff; }
+  .cal-table th { background: var(--gold, #d4af37); color: var(--navy, #13203a); font-size: 0.9rem; padding: 0.4rem 0.2rem; text-align: center; border: 1px solid #c9bd8f; letter-spacing: 0.08em; text-transform: uppercase; }
+  .cal-table td { vertical-align: top; border: 1px solid #d9d3c0; padding: 0.3rem 0.35rem; height: 6.5rem; font-size: 0.85rem; line-height: 1.3; }
+  .cal-empty { background: #f6f3ea; }
+  .cal-day { display: block; font-weight: 700; font-size: 1rem; margin-bottom: 0.2rem; color: var(--navy, #13203a); }
+  .cal-table ul { list-style: none; margin: 0; padding: 0; }
+  .cal-table li { margin: 0 0 0.25rem; overflow-wrap: anywhere; }
+  .cal-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .cal-agenda { display: none; list-style: none; margin: 0; padding: 0; }
+  .cal-agenda > li { padding: 0.7rem 0; border-bottom: 1px solid rgba(19, 32, 58, 0.15); font-size: 1.1rem; }
+  .cal-agenda ul { margin: 0.3rem 0 0 1.1rem; padding: 0; }
+  .cal-note { color: var(--muted, #4d5366); font-size: 0.95rem; margin: 0.4rem 0; }
+  @media (max-width: 760px) {
+    .cal-table { display: none; }
+    .cal-agenda { display: block; }
+  }
+  @media print {
+    #cal-print { display: none; }
+    .cal-table { display: table; }
+    .cal-agenda { display: none; }
+  }
+</style>
+
+<script>
+  document.getElementById('cal-print')?.addEventListener('click', () => window.print());
+</script>
