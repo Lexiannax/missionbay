@@ -76,8 +76,10 @@ export const EMERGENCY_WORDS = [
 ];
 
 // ---- The mascot. Change MASCOT to 'dog', 'cat' or 'horse' to switch the whole helper. ----
-export const MASCOT = 'dog';
-export const MASCOT_NAMES = ['dog', 'cat', 'horse'];
+export const MASCOT = 'honey';
+export const MASCOT_NAMES = ['honey', 'dog', 'cat', 'horse'];
+// 'honey' is a real photo-style picture (Honey Bee, the editor's dog). The others are drawings below.
+export const MASCOT_PHOTOS = { honey: '/bay-buddy/honey-bee.jpg' };
 const BLINK = (cx1, cx2, cy, r) =>
   `<g class="bb-blink"><circle cx="${cx1}" cy="${cy}" r="${r}" fill="#1a1a1a"/><circle cx="${cx2}" cy="${cy}" r="${r}" fill="#1a1a1a"/>` +
   `<circle cx="${cx1 + 0.7}" cy="${cy - 0.8}" r="0.65" fill="#fff"/><circle cx="${cx2 + 0.7}" cy="${cy - 0.8}" r="0.65" fill="#fff"/></g>`;
@@ -120,12 +122,20 @@ const PET = {
   cat: T('a friendly kitty', 'un gatito amigable', '一隻友善的小貓', '一只友善的小猫'),
   horse: T('a friendly pony', 'un poni amigable', '一匹友善的小馬', '一匹友善的小马'),
 };
-export const greeting = (mascot, lang) => ({
-  en: `Hi, I'm Bay Buddy, ${PET[mascot].en}! I'm really a helper program, not a person. I can help you find pages and answer common questions about Mission Bay News. What would you like to know?`,
-  es: `Hola, soy Bay Buddy, ${PET[mascot].es}. En realidad soy un programa de ayuda, no una persona. Puedo ayudarle a encontrar páginas y responder preguntas comunes sobre Mission Bay News. ¿Qué desea saber?`,
-  tw: `您好，我是 Bay Buddy，${PET[mascot].tw}！其實我是一個小幫手程式，不是真人。我可以幫您找網頁，並回答有關 Mission Bay News 的常見問題。您想知道什麼？`,
-  cn: `您好，我是 Bay Buddy，${PET[mascot].cn}！其实我是一个小帮手程序，不是真人。我可以帮您找网页，并回答有关 Mission Bay News 的常见问题。您想知道什么？`,
-}[lang]);
+export const greeting = (mascot, lang) =>
+  mascot === 'honey'
+    ? {
+        en: `Hi, I'm Bay Buddy! I look like Honey Bee, the editor's dog, but I'm really a helper program, not a person or a real dog. I can help you find pages and answer common questions about Mission Bay News. What would you like to know?`,
+        es: `Hola, soy Bay Buddy. Me parezco a Honey Bee, el perro de la editora, pero en realidad soy un programa de ayuda, no una persona ni un perro de verdad. Puedo ayudarle a encontrar páginas y responder preguntas comunes sobre Mission Bay News. ¿Qué desea saber?`,
+        tw: `您好，我是 Bay Buddy！我的樣子像編輯的小狗 Honey Bee，但其實我是一個小幫手程式，不是真人，也不是真的小狗。我可以幫您找網頁，並回答有關 Mission Bay News 的常見問題。您想知道什麼？`,
+        cn: `您好，我是 Bay Buddy！我的样子像编辑的小狗 Honey Bee，但其实我是一个小帮手程序，不是真人，也不是真的小狗。我可以帮您找网页，并回答有关 Mission Bay News 的常见问题。您想知道什么？`,
+      }[lang]
+    : {
+        en: `Hi, I'm Bay Buddy, ${PET[mascot].en}! I'm really a helper program, not a person. I can help you find pages and answer common questions about Mission Bay News. What would you like to know?`,
+        es: `Hola, soy Bay Buddy, ${PET[mascot].es}. En realidad soy un programa de ayuda, no una persona. Puedo ayudarle a encontrar páginas y responder preguntas comunes sobre Mission Bay News. ¿Qué desea saber?`,
+        tw: `您好，我是 Bay Buddy，${PET[mascot].tw}！其實我是一個小幫手程式，不是真人。我可以幫您找網頁，並回答有關 Mission Bay News 的常見問題。您想知道什麼？`,
+        cn: `您好，我是 Bay Buddy，${PET[mascot].cn}！其实我是一个小帮手程序，不是真人。我可以帮您找网页，并回答有关 Mission Bay News 的常见问题。您想知道什么？`,
+      }[lang];
 
 const L = (href, en, es, tw, cn) => ({ href, label: T(en, es, tw, cn) });
 

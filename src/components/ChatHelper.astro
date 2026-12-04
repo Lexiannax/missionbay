@@ -42,6 +42,7 @@
   .bb-launch:hover, .bb-launch:focus-visible { background: #0d172c; outline: 3px solid var(--gold, #d4af37); outline-offset: 2px; }
   .bb-icon { flex: none; display: inline-flex; width: 42px; height: 42px; }
   .bb-icon svg, .bb-head-icon svg, .bb-ava svg { display: block; width: 100%; height: 100%; }
+  .bb-icon img, .bb-head-icon img, .bb-ava img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 50%; border: 2px solid var(--gold, #d4af37); box-sizing: border-box; background: #fff; }
   .bb-head-icon { flex: none; width: 46px; height: 46px; }
   .bb-head-text { flex: 1; min-width: 0; }
   .bb-row { display: flex; align-items: flex-end; gap: 0.45rem; align-self: flex-start; max-width: 100%; }
@@ -100,7 +101,7 @@
 </style>
 
 <script>
-  import { LANGS, UI, QUICK, TOPICS, MASCOT, MASCOT_NAMES, MASCOTS, greeting } from '../lib/helper-kb.js';
+  import { LANGS, UI, QUICK, TOPICS, MASCOT, MASCOT_NAMES, MASCOT_PHOTOS, MASCOTS, greeting } from '../lib/helper-kb.js';
   import { bestTopics, hasEmergency, detectLang } from '../lib/helper-match.js';
 
   const $ = (id: string) => document.getElementById(id)!;
@@ -119,8 +120,11 @@
   // Which animal? The default is set in helper-kb.js. Add ?buddy=cat (or dog, horse) to any page address to preview another.
   const wanted = new URLSearchParams(location.search).get('buddy') || '';
   const mascot = MASCOT_NAMES.includes(wanted) ? wanted : MASCOT;
+  const photo = (MASCOT_PHOTOS as Record<string, string>)[mascot];
   const face = () =>
-    `<svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle cx="24" cy="24" r="23" fill="#0f3d5c" stroke="#d4af37" stroke-width="2"/>${(MASCOTS as Record<string, string>)[mascot]}</svg>`;
+    photo
+      ? `<img src="${photo}" alt="" width="96" height="96" decoding="async">`
+      : `<svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle cx="24" cy="24" r="23" fill="#0f3d5c" stroke="#d4af37" stroke-width="2"/>${(MASCOTS as Record<string, string>)[mascot]}</svg>`;
 
   const tr = (o: Record<string, string>) => o[lang];
 
