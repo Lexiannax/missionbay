@@ -8,7 +8,8 @@
     "/accountability-records/",
     "/council-records/",
     "/birthdays/",
-    "/residents/library/"
+    "/residents/library/",
+    "/search/"
   ],
   "hideFooterLinks": [
     "/civic-watch/",

@@ -2,15 +2,30 @@
 import Base from '../layouts/Base.astro';
 ---
 
-<Base title="Puzzles" description="Weekly word searches, crosswords and Sudoku puzzles for Mission Bay residents.">
+<Base title="Puzzles" description="Printable word searches, crosswords and Sudoku puzzles for Mission Bay residents, with tips and answer keys.">
   <h1>Puzzles</h1>
-  <p>New puzzles are added each week. Each one has an answer key on its last printed page, so you can print it and check your work.</p>
+  <p class="lede">Printable word searches and Sudoku for a quiet afternoon. Each puzzle has an answer key, so you can print it and check your work.</p>
+
+  <h2>Play now</h2>
   <ul>
-    <li><a href="/puzzles/word-search.html">California Word Search</a></li>
-    <li><a href="/puzzles/sudoku.html">Sudoku</a></li>
+    <li><a href="/puzzles/word-search.html">California Word Search</a>: find the hidden words. They can run across, down, diagonally or backward.</li>
+    <li><a href="/puzzles/sudoku.html">Sudoku</a>: fill the grid so every row, column and box has the numbers 1 to 9.</li>
   </ul>
+
   <h2>Answers to the November 11 puzzles</h2>
   <ul>
     <li><a href="/puzzles/answers-2026-11-11.html">Answer key for the November 11 puzzle set</a></li>
   </ul>
+
+  <h2>How to print</h2>
+  <p>Open a puzzle, then choose Print in your browser (on a computer, press Ctrl and P). For larger print, use "Scale" in the print box, or zoom the page in before you print. Printing in black and white is fine and saves ink.</p>
+
+  <h2>Tips</h2>
+  <ul>
+    <li><strong>Word search:</strong> look for the first letter of a long word first, then check every direction around it, including backward.</li>
+    <li><strong>Sudoku:</strong> start with the row, column or box that already has the most numbers. If only one number is missing, you know what goes in.</li>
+    <li><strong>Crosswords:</strong> fill in the answers you are sure of first. The crossing letters will help with the rest.</li>
+  </ul>
+
+  <p>Have a theme for a puzzle, or a list of words for the next word search? <a href="/contact/">Tell the editor</a>.</p>
 </Base>
