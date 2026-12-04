@@ -16,7 +16,7 @@ Mission Bay Community News is a resident-run newsletter and information site for
 
 ## Contributing
 
-Birthdays, anniversaries, club news, letters and corrections are welcome. The deadline is the **10th of the month** before publication.
+[Birthdays and anniversaries](/birthdays/), club news, letters and corrections are welcome. The deadline is the **10th of the month** before publication.
 
 [Contact the editor, Alexandra McKeever](/contact/).
 

@@ -1,0 +1,10 @@
+{
+  "_how_to_add": "Add one entry per month. Birthdays: {\"name\": \"First name\", \"day\": 14}. Anniversaries: {\"names\": \"Tom and Joan\", \"day\": 3, \"years\": 50}. Only add people who agreed. First names and the day only. No ages, no addresses.",
+  "months": [
+    {
+      "month": "2026-12",
+      "birthdays": [],
+      "anniversaries": []
+    }
+  ]
+}

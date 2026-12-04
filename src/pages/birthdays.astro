@@ -1,0 +1,57 @@
+---
+import Base from '../layouts/Base.astro';
+import data from '../data/birthdays.json';
+
+const MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+const nowKey = new Date().toISOString().slice(0, 7);
+const all = [...data.months].sort((a, b) => (a.month < b.month ? 1 : -1));
+// show this month if it exists, otherwise the most recent month we have
+const entry = all.find((m) => m.month === nowKey) ?? all.find((m) => m.month <= nowKey) ?? all[0];
+const [yy, mm] = entry.month.split('-').map(Number);
+const label = `${MONTHS[mm - 1]} ${yy}`;
+const short = MONTHS[mm - 1].slice(0, 3);
+const byDay = (a, b) => a.day - b.day;
+const birthdays = [...entry.birthdays].sort(byDay);
+const anniversaries = [...entry.anniversaries].sort(byDay);
+const empty = birthdays.length === 0 && anniversaries.length === 0;
+---
+
+<Base title="Birthdays and Anniversaries" description="Happy birthday and happy anniversary to our Mission Bay neighbors this month." searchable={false}>
+  <h1>Birthdays and Anniversaries</h1>
+  <p class="lede">Happy birthday and happy anniversary to our Mission Bay neighbors. {label}.</p>
+
+  {empty ? (
+    <div class="framed">
+      <p><strong>No birthdays or anniversaries have been sent in for {label} yet.</strong></p>
+      <p>Would you like to be on the list? It only takes a minute. See how below.</p>
+    </div>
+  ) : (
+    <div class="grid">
+      {birthdays.length > 0 && (
+        <div class="card">
+          <h2 style="margin-top:0">Birthdays</h2>
+          <ul>
+            {birthdays.map((b) => <li><strong>{b.name}</strong>, {short} {b.day}</li>)}
+          </ul>
+        </div>
+      )}
+      {anniversaries.length > 0 && (
+        <div class="card">
+          <h2 style="margin-top:0">Anniversaries</h2>
+          <ul>
+            {anniversaries.map((a) => <li><strong>{a.names}</strong>, {short} {a.day}{a.years ? ` (${a.years} years)` : ''}</li>)}
+          </ul>
+        </div>
+      )}
+    </div>
+  )}
+
+  <h2>Want to be listed?</h2>
+  <p>It is your choice. Send us your <strong>first name</strong> and the <strong>day</strong> of your birthday, or the names and day of your anniversary. You can also ask a family member to send it for you.</p>
+  <p><a class="button dark" href="/contact/">Tell the editor</a></p>
+  <p>In the Topic box on the form, choose <strong>Birthday or anniversary</strong>. The deadline is the <strong>10th of the month</strong> before.</p>
+
+  <div class="callout">
+    <p><strong>Your privacy.</strong> We list first names and the day only. We never print ages, street addresses or phone numbers. We add only people who have said yes, and we remove anyone who asks.</p>
+  </div>
+</Base>
