@@ -25,13 +25,38 @@ import Base from '../../layouts/Base.astro';
         <a class="button dark" id="viewer-open" href="#" target="_blank" rel="noopener">Open in a new tab</a>
         <a class="button secondary" id="viewer-download" href="#">Save to my device</a>
       </p>
-      <iframe id="viewer-frame" title="Newsletter issue" style="width:100%; height:80vh; border:1px solid #ccc;"></iframe>
-      <p class="meta">If the issue does not show here on your phone, tap <strong>Open in a new tab</strong>.</p>
+      <div class="pv-bar" role="toolbar" aria-label="Reader controls">
+        <button type="button" class="button secondary" id="pv-prev" aria-label="Previous page">&larr; Back</button>
+        <span id="pv-page" class="pv-page" aria-live="polite">Page 1 of 1</span>
+        <button type="button" class="button secondary" id="pv-next" aria-label="Next page">Next &rarr;</button>
+        <span class="pv-sep"></span>
+        <button type="button" class="button secondary" id="pv-out" aria-label="Make smaller">A&minus;</button>
+        <button type="button" class="button secondary" id="pv-in" aria-label="Make bigger">A+</button>
+        <button type="button" class="button secondary" id="pv-fit" aria-label="Fit to screen width">Fit</button>
+      </div>
+      <div id="pv-pages" class="pv-pages" tabindex="0" aria-label="Newsletter pages"></div>
+      <p id="pv-status" class="meta" role="status"></p>
+      <p class="meta">Scroll to read. Use <strong>A+</strong> to make it bigger. If anything looks wrong, tap <strong>Open in a new tab</strong>.</p>
     </div>
     <div id="issues"></div>
   </div>
 
-  <noscript><p class="framed">This page needs JavaScript. Please turn it on in your browser.</p></noscript>
+  <style>
+  .pv-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin: 0 0 0.75rem; }
+  .pv-bar .button { margin: 0; min-width: 3.25rem; padding: 0.6rem 0.9rem; font-size: 1.1rem; }
+  .pv-page { font-weight: bold; font-size: 1.1rem; padding: 0 0.25rem; }
+  .pv-sep { flex: 1 1 1rem; }
+  @media (max-width: 520px) {
+    .pv-bar { gap: 0.35rem; }
+    .pv-bar .button { padding: 0.5rem 0.55rem; min-width: 0; font-size: 0.95rem; letter-spacing: 0.02em; }
+    .pv-sep { display: none; }
+    .pv-page { font-size: 1rem; }
+  }
+  .pv-pages { position: relative; height: 80vh; overflow-y: scroll; overflow-x: auto; background: #6b6b6b; border: 1px solid #ccc; padding: 0.75rem; -webkit-overflow-scrolling: touch; }
+  .pv-page-box { background: #fff; margin: 0 auto 0.75rem; box-shadow: 0 1px 4px rgba(0,0,0,.4); }
+</style>
+
+<noscript><p class="framed">This page needs JavaScript. Please turn it on in your browser.</p></noscript>
 
   <p class="meta">This library is private. Please do not share the password. If you think it has gotten out, tell the editor.</p>
 </Base>
@@ -51,10 +76,109 @@ import Base from '../../layouts/Base.astro';
     pw.type = (e.target as HTMLInputElement).checked ? 'text' : 'password';
   });
 
+  // ---- In-page PDF reader (PDF.js, loaded only when an issue is opened) ----
+  let pdfjs: any = null;
+  let doc: any = null;
+  let task: any = null;
+  let zoom = 1;
+  let layoutToken = 0;
+  let observer: IntersectionObserver | null = null;
+  const pagesBox = $('pv-pages');
+
+  async function loadPdfjs() {
+    if (!pdfjs) {
+      const url = '/pdfjs/pdf.min.mjs';
+      pdfjs = await import(/* @vite-ignore */ url);
+      pdfjs.GlobalWorkerOptions.workerSrc = '/pdfjs/pdf.worker.min.mjs';
+    }
+    return pdfjs;
+  }
+
+  async function layoutPages() {
+    if (!doc) return;
+    const token = ++layoutToken;
+    observer?.disconnect();
+    pagesBox.innerHTML = '';
+    const first = await doc.getPage(1);
+    const base = first.getViewport({ scale: 1 });
+    const fit = Math.max(0.3, (pagesBox.clientWidth - 24) / base.width);
+    const scale = fit * zoom;
+    const ratio = window.devicePixelRatio || 1;
+    observer = new IntersectionObserver(
+      (entries) => {
+        for (const en of entries) {
+          const box = en.target as HTMLElement;
+          if (!en.isIntersecting || box.dataset.done) continue;
+          box.dataset.done = '1';
+          renderPage(Number(box.dataset.n), box, scale, ratio, token);
+        }
+      },
+      { root: pagesBox, rootMargin: '800px 0px' }
+    );
+    for (let n = 1; n <= doc.numPages; n++) {
+      const box = document.createElement('div');
+      box.className = 'pv-page-box';
+      box.dataset.n = String(n);
+      box.style.width = Math.floor(base.width * scale) + 'px';
+      box.style.height = Math.floor(base.height * scale) + 'px';
+      pagesBox.append(box);
+      observer.observe(box);
+    }
+    updatePageLabel();
+  }
+
+  async function renderPage(n: number, box: HTMLElement, scale: number, ratio: number, token: number) {
+    try {
+      const page = await doc.getPage(n);
+      if (token !== layoutToken) return;
+      const vp = page.getViewport({ scale: scale * ratio });
+      const canvas = document.createElement('canvas');
+      canvas.width = Math.floor(vp.width);
+      canvas.height = Math.floor(vp.height);
+      canvas.style.width = '100%';
+      canvas.style.height = '100%';
+      await page.render({ canvasContext: canvas.getContext('2d')!, viewport: vp, canvas }).promise;
+      if (token === layoutToken) box.append(canvas);
+    } catch {
+      /* page will show blank; Open in a new tab is the fallback */
+    }
+  }
+
+  function currentPage() {
+    const boxes = [...pagesBox.children] as HTMLElement[];
+    const mid = pagesBox.scrollTop + pagesBox.clientHeight / 3;
+    let cur = 1;
+    boxes.forEach((b, i) => { if (b.offsetTop <= mid) cur = i + 1; });
+    return cur;
+  }
+  function updatePageLabel() {
+    if (doc) $('pv-page').textContent = `Page ${currentPage()} of ${doc.numPages}`;
+  }
+  function goToPage(n: number) {
+    const b = pagesBox.children[Math.min(Math.max(n, 1), doc?.numPages || 1) - 1] as HTMLElement | undefined;
+    if (b) pagesBox.scrollTo({ top: b.offsetTop - 8, behavior: 'smooth' });
+  }
+  pagesBox.addEventListener('scroll', updatePageLabel, { passive: true });
+  $('pv-prev').addEventListener('click', () => goToPage(currentPage() - 1));
+  $('pv-next').addEventListener('click', () => goToPage(currentPage() + 1));
+  $('pv-in').addEventListener('click', () => { zoom = Math.min(zoom * 1.25, 4); layoutPages(); });
+  $('pv-out').addEventListener('click', () => { zoom = Math.max(zoom / 1.25, 0.5); layoutPages(); });
+  $('pv-fit').addEventListener('click', () => { zoom = 1; layoutPages(); });
+  let lastW = 0;
+  window.addEventListener('resize', () => {
+    if (!doc || pagesBox.clientWidth === lastW) return;
+    lastW = pagesBox.clientWidth;
+    layoutPages();
+  });
+
   function closeViewer() {
     if (blobUrl) URL.revokeObjectURL(blobUrl);
     blobUrl = '';
-    ($('viewer-frame') as HTMLIFrameElement).src = 'about:blank';
+    layoutToken++;
+    observer?.disconnect();
+    pagesBox.innerHTML = '';
+    if (task) { task.destroy(); task = null; }
+    doc = null;
     $('viewer').hidden = true;
   }
 
@@ -86,9 +210,20 @@ import Base from '../../layouts/Base.astro';
       const dl = $('viewer-download') as HTMLAnchorElement;
       dl.href = blobUrl;
       dl.download = `mission-bay-news-${issue.id}.pdf`;
-      ($('viewer-frame') as HTMLIFrameElement).src = blobUrl;
       $('viewer').hidden = false;
       $('viewer').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      zoom = 1;
+      lastW = pagesBox.clientWidth;
+      $('pv-status').textContent = 'Loading the pages…';
+      try {
+        const lib = await loadPdfjs();
+        task = lib.getDocument({ data: pdf.slice() });
+        doc = await task.promise;
+        await layoutPages();
+        $('pv-status').textContent = '';
+      } catch {
+        $('pv-status').textContent = 'The reader could not start. Please tap "Open in a new tab" above.';
+      }
     } catch {
       alert('Sorry, that issue would not open. Please try again, or tell the editor.');
     } finally {
