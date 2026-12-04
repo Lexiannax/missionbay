@@ -5,14 +5,15 @@ import links from '../data/resident-links.json';
 
 <Base title="Join" description="Ask to join the Mission Bay residents' area." searchable={false}>
   <h1>Join the Residents Area</h1>
-  <p class="lede">For people who live in Mission Bay. It takes about a minute.</p>
+  <p class="lede">For people who live in Mission Bay. It is voluntary, and it takes about a minute.</p>
 
   <div class="framed">
-    <p><strong>We ask for:</strong> your name, your space number, your email and (if you like) a phone number. Nothing else.</p>
+    <p><strong>Joining is your choice.</strong> You do not have to join to read this site.</p>
+    <p><strong>We ask for:</strong> your name and your street address inside the park, such as your street name and your house or space number. You can also give an email address or phone number so we can reach you. Please give at least one of them.</p>
     <p><strong>We use it only</strong> to confirm that you live here and to send you access. We never sell or share it. Details are in the <a href="/privacy/">privacy notice</a>.</p>
     <p>
       {links.joinFormUrl
-        ? <a class="button dark" href={links.joinFormUrl} rel="noopener">Open the sign-up form</a>
+        ? <a class="button dark" href={links.joinFormUrl} rel="noopener">Please complete the Google Form</a>
         : <span><strong>The sign-up form is not open yet.</strong> <a href="/contact/">Contact the editor</a> and a volunteer will add you.</span>}
     </p>
   </div>
