@@ -54,20 +54,3 @@ Plain-language plans adapted from Listos California and the state Office of Emer
 <p><a href="/emergency-plans/extreme-heat-plan/">Read the plan</a> · <a href="/uploads/plans/mission-bay-extreme-heat-plan-large-print.pdf" target="_blank" rel="noopener">Large-print PDF</a></p>
 </li>
 </ul>
-
-## Get organized on your street
-
-Free, printable packets for neighbors. Mission Bay News does not collect names or lists. You keep them on your street.
-
-<ul class="resource-list">
-<li>
-<strong>Street Buddy System</strong>
-<p>A street captain, a buddy for every neighbor who wants one, a private help list, and window cards that show OK or HELP.</p>
-<p><a href="/emergency-plans/street-buddy-system/">Read how it works</a> · <a href="/uploads/plans/mission-bay-street-buddy-system-packet-large-print.pdf" target="_blank" rel="noopener">Large-print packet (PDF)</a></p>
-</li>
-<li>
-<strong>Walking the Gates Safely</strong>
-<p>How neighbors can safely find, photograph and record every gate and lock in the park, with a recording sheet.</p>
-<p><a href="/emergency-plans/walking-the-gates-safely/">Read the safety rules</a> · <a href="/uploads/plans/mission-bay-walking-the-gates-packet-large-print.pdf" target="_blank" rel="noopener">Large-print packet (PDF)</a></p>
-</li>
-</ul>

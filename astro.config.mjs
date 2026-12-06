@@ -9,6 +9,6 @@ export default defineConfig({
   site: 'https://missionbaynews.us',
   output: 'static',
   trailingSlash: 'always',
-  redirects: { '/register/': '/join/', '/articles/where-water-goes-when-mission-bay-floods/': '/flood-map/' },
+  redirects: { '/register/': '/join/', '/articles/where-water-goes-when-mission-bay-floods/': '/flood-map/', '/emergency-plans/street-buddy-system/': '/emergency-plans/', '/emergency-plans/walking-the-gates-safely/': '/emergency-plans/' },
   integrations: [sitemap({ filter: (page) => !leftOut.some((p) => page.includes(p)) })],
 });

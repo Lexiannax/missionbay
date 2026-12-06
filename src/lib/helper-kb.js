@@ -162,10 +162,10 @@ export const TOPICS = [
   {
     id: 'plans', kw: ['plan*', 'prepar*', 'disaster*', 'ready', 'checklist*', 'kit', 'planes', 'desastre*', 'listo', '計畫', '计划', '準備', '准备', '災難', '灾难', '防災', '防灾'],
     answer: T(
-      `We have get-ready plans for Mission Bay: your household plan and go bag, flood and storm, power outage, extreme heat, a street buddy system, and the evacuation routes map. Most have a large-print PDF.`,
-      `Tenemos planes para Mission Bay: su plan del hogar y mochila de emergencia, inundaciones y tormentas, cortes de luz, calor extremo, un sistema de compañeros de calle y el mapa de rutas de evacuación. La mayoría tiene un PDF en letra grande.`,
-      `我們有適合 Mission Bay 的應急計畫：家庭計畫與應急包、水災與風暴、停電、極端高溫、街坊互助夥伴制度，以及疏散路線圖。大多數都有大字版 PDF。`,
-      `我们有适合 Mission Bay 的应急计划：家庭计划与应急包、水灾与风暴、停电、极端高温、街坊互助伙伴制度，以及疏散路线图。大多数都有大字版 PDF。`
+      `We have get-ready plans for Mission Bay: your household plan and go bag, flood and storm, power outage, extreme heat, and the evacuation routes map. Most have a large-print PDF.`,
+      `Tenemos planes para Mission Bay: su plan del hogar y mochila de emergencia, inundaciones y tormentas, cortes de luz, calor extremo y el mapa de rutas de evacuación. La mayoría tiene un PDF en letra grande.`,
+      `我們有適合 Mission Bay 的應急計畫：家庭計畫與應急包、水災與風暴、停電、極端高溫，以及疏散路線圖。大多數都有大字版 PDF。`,
+      `我们有适合 Mission Bay 的应急计划：家庭计划与应急包、水灾与风暴、停电、极端高温，以及疏散路线图。大多数都有大字版 PDF。`
     ),
     links: [
       L('/emergency-plans/', 'Emergency Plans', 'Planes de Emergencia', '緊急計畫', '紧急计划'),
@@ -229,26 +229,15 @@ export const TOPICS = [
     ],
   },
   {
-    id: 'buddy', kw: ['buddy', 'buddies', 'block captain*', 'captain*', 'check on neighbors', 'window sign*', 'ok sign*', 'help sign*', 'companero*', 'capitan*', 'vecino*', '夥伴', '伙伴', '區隊長', '区队长', '街坊', '鄰居', '邻居'],
-    answer: T(
-      `The Street Buddy System gives each neighbor who wants one a buddy, with a street captain, a private help list, and window cards that show OK or HELP. To become a block captain, contact MBRA at mbhoasl@gmail.com or VIEU's Peter Cleaveland at 510-351-1742.`,
-      `El Sistema de Compañeros de Calle da un compañero a cada vecino que lo desee, con un capitán de calle, una lista privada de ayuda y tarjetas de ventana OK o AYUDA. Para ser capitán de cuadra, contacte a MBRA en mbhoasl@gmail.com o a Peter Cleaveland de VIEU al 510-351-1742.`,
-      `「街坊互助夥伴制度」為想要的鄰居配對一位夥伴，並設有街道隊長、私人求助名單，以及顯示 OK 或求助的窗卡。想當區隊長，請聯絡 MBRA（mbhoasl@gmail.com）或 VIEU 的 Peter Cleaveland（510-351-1742）。`,
-      `“街坊互助伙伴制度”为想要的邻居配对一位伙伴，并设有街道队长、私人求助名单，以及显示 OK 或求助的窗卡。想当区队长，请联络 MBRA（mbhoasl@gmail.com）或 VIEU 的 Peter Cleaveland（510-351-1742）。`
-    ),
-    links: [L('/emergency-plans/street-buddy-system/', 'Street Buddy System', 'Sistema de Compañeros de Calle', '街坊互助夥伴制度', '街坊互助伙伴制度')],
-  },
-  {
     id: 'gates', kw: ['gate*', 'exit*', 'evacuat*', 'knox', 'route*', 'lock*', 'puerta*', 'salida*', 'evacuacion', 'ruta*', '大門', '大门', '出口', '撤離', '撤离', '逃生', '疏散'],
     answer: T(
-      `The Emergency Evacuation Routes map shows which way to go out of the park, and Wicks Boulevard is the main route. A separate guide explains how neighbors can safely find, photograph and record every gate and lock.`,
-      `El mapa de Rutas de Evacuación muestra por dónde salir del parque; Wicks Boulevard es la ruta principal. Otra guía explica cómo los vecinos pueden encontrar, fotografiar y registrar con seguridad cada puerta y candado.`,
-      `「緊急疏散路線圖」顯示離開園區的方向，Wicks Boulevard 是主要路線。另有指南說明鄰居如何安全地找出、拍照並記錄每一道門和鎖。`,
-      `“紧急疏散路线图”显示离开园区的方向，Wicks Boulevard 是主要路线。另有指南说明邻居如何安全地找出、拍照并记录每一道门和锁。`
+      `The Emergency Evacuation Routes map shows which way to go out of the park, and Wicks Boulevard is the main route.`,
+      `El mapa de Rutas de Evacuación muestra por dónde salir del parque; Wicks Boulevard es la ruta principal.`,
+      `「緊急疏散路線圖」顯示離開園區的方向，Wicks Boulevard 是主要路線。`,
+      `“紧急疏散路线图”显示离开园区的方向，Wicks Boulevard 是主要路线。`
     ),
     links: [
       L('/emergency-plans/', 'Emergency Plans (evacuation map)', 'Planes de Emergencia (mapa de evacuación)', '緊急計畫（疏散路線圖）', '紧急计划（疏散路线图）'),
-      L('/emergency-plans/walking-the-gates-safely/', 'Walking the Gates Safely', 'Cómo revisar las puertas con seguridad', '安全巡查大門', '安全巡查大门'),
     ],
   },
   {

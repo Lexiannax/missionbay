@@ -3,7 +3,7 @@ import { getEntry, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 
 export function getStaticPaths() {
-  return ['vieu-earthquake-brochure', 'emergency-plan-2010', 'household-plan', 'flood-and-storm-plan', 'power-outage-plan', 'extreme-heat-plan', 'street-buddy-system', 'walking-the-gates-safely'].map((slug) => ({ params: { slug } }));
+  return ['vieu-earthquake-brochure', 'emergency-plan-2010', 'household-plan', 'flood-and-storm-plan', 'power-outage-plan', 'extreme-heat-plan'].map((slug) => ({ params: { slug } }));
 }
 
 const { slug } = Astro.params;
