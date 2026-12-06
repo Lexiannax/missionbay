@@ -69,7 +69,7 @@ import Base from '../../layouts/Base.astro';
   const pw = $('pw') as HTMLInputElement;
   const msg = $('msg');
   const go = $('go') as HTMLButtonElement;
-  let state: { key: CryptoKey; issues: { id: string; label: string; file: string }[] } | null = null;
+  let state: { key: CryptoKey; issues: { id: string; label: string; file: string; kind?: string }[] } | null = null;
   let blobUrl = '';
 
   ($('show') as HTMLInputElement).addEventListener('change', (e) => {
@@ -194,7 +194,7 @@ import Base from '../../layouts/Base.astro';
   }
   $('lockagain').addEventListener('click', lockAgain);
 
-  async function openIssue(issue: { id: string; label: string; file: string }, btn: HTMLButtonElement) {
+  async function openIssue(issue: { id: string; label: string; file: string; kind?: string }, btn: HTMLButtonElement) {
     if (!state) return;
     const old = btn.textContent;
     btn.textContent = 'Opening…';
@@ -209,7 +209,7 @@ import Base from '../../layouts/Base.astro';
       ($('viewer-open') as HTMLAnchorElement).href = blobUrl;
       const dl = $('viewer-download') as HTMLAnchorElement;
       dl.href = blobUrl;
-      dl.download = `mission-bay-news-${issue.id}.pdf`;
+      dl.download = issue.kind === 'doc' ? `${issue.id}.pdf` : `mission-bay-news-${issue.id}.pdf`;
       $('viewer').hidden = false;
       $('viewer').scrollIntoView({ behavior: 'smooth', block: 'start' });
       zoom = 1;
@@ -235,13 +235,19 @@ import Base from '../../layouts/Base.astro';
   function showIssues() {
     const box = $('issues');
     box.innerHTML = '';
-    const years = [...new Set(state!.issues.map((i) => i.id.slice(0, 4)))];
-    for (const y of years) {
+    const issues = state!.issues.filter((i) => i.kind !== 'doc');
+    const docs = state!.issues.filter((i) => i.kind === 'doc');
+    const groups: { title: string; list: typeof issues }[] = [...new Set(issues.map((i) => i.id.slice(0, 4)))].map((y) => ({
+      title: y,
+      list: issues.filter((i) => i.id.startsWith(y)),
+    }));
+    if (docs.length) groups.push({ title: 'Planning drafts', list: docs });
+    for (const { title, list } of groups) {
       const h = document.createElement('h2');
-      h.textContent = y;
+      h.textContent = title;
       const grid = document.createElement('div');
       grid.className = 'grid';
-      for (const issue of state!.issues.filter((i) => i.id.startsWith(y))) {
+      for (const issue of list) {
         const card = document.createElement('div');
         card.className = 'card';
         const h3 = document.createElement('h3');
