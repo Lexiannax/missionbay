@@ -26,6 +26,11 @@ For official alerts, shelters, warming and cooling centers, and training, see th
 <p><a href="/emergency-plans/emergency-plan-2010/">Read it online</a> · <a href="/uploads/mission-bay-emergency-plan-2010.pdf" target="_blank" rel="noopener">Open the PDF</a> · <a href="/uploads/mission-bay-emergency-plan-2010-original-photos.pdf" target="_blank" rel="noopener">See the original photos</a></p>
 <p>Source: clubhouse copy, photographed by Deborah Acosta, Mission Bay Residents Association.</p>
 </li>
+<li>
+<strong>Cal OES: Emergency Plans for Mobilehome and Special Occupancy Parks (October 2026)</strong>
+<p>The state Governor’s Office of Emergency Services guide for park owners and operators on preparing an emergency plan. 73 pages. It is a guide, not a finished plan for our park. Have ideas or questions? <a href="/contact/">Send them to the editor</a>.</p>
+<p><a href="/uploads/cal-oes-emergency-plans-for-mobilehome-parks-2026-10.pdf" target="_blank" rel="noopener">Open the PDF</a></p>
+</li>
 </ul>
 
 ## Get-ready plans for Mission Bay
