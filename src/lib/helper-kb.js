@@ -192,7 +192,7 @@ export const TOPICS = [
     ),
     links: [
       L('/emergency-plans/flood-and-storm-plan/', 'Flood and Storm Plan', 'Plan de Inundaciones y Tormentas', '水災與風暴計畫', '水灾与风暴计划'),
-      L('/flood-map/', 'Flood map', 'Mapa de inundaciones', '洪水地圖', '洪水地图'),
+      L('/flood-map/', 'Flood info', 'Información de inundaciones', '洪水資訊', '洪水资讯'),
     ],
   },
   {

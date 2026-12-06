@@ -82,7 +82,7 @@ collections:
           - { name: description, label: Short description, widget: string, required: false }
           - { name: body, label: Page text, widget: markdown }
       - name: flood-map
-        label: Where the Water Might Go
+        label: Flood and Rain Information
         file: src/content/pages/flood-map.md
         format: frontmatter
         fields:

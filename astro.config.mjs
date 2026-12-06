@@ -9,6 +9,6 @@ export default defineConfig({
   site: 'https://missionbaynews.us',
   output: 'static',
   trailingSlash: 'always',
-  redirects: { '/register/': '/join/' },
+  redirects: { '/register/': '/join/', '/articles/where-water-goes-when-mission-bay-floods/': '/flood-map/' },
   integrations: [sitemap({ filter: (page) => !leftOut.some((p) => page.includes(p)) })],
 });

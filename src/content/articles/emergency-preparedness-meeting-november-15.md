@@ -18,8 +18,7 @@ The City, the Alameda County Fire Department and the park owner can each help, a
 - **Gates.** The park's north and south emergency vehicle gates are padlocked. Who owns them and how they open in an emergency are open questions for the park owner and the fire department.
 - **Getting out.** Wicks Boulevard gets heavy traffic in both directions, and people on foot could end up walking among cars. Neighbors asked for traffic control in any evacuation plan.
 - **Gathering places.** The Marina Community Center, on higher ground, was suggested as a gathering point. The clubhouse was suggested as a first meeting and first aid spot. Neither has been confirmed, and neighbors asked what happens if the clubhouse floods.
-- **Low spots.** The railroad side of the park, where our one pump station sits, is where water collects first. See [Where the Water Might Go](/flood-map/) for a street-by-street estimate.
-- **Neighbors who need help.** Residents who live alone, use wheelchairs or walkers, rely on power for medical equipment, don't read English, or have pets will need a plan made with them in mind.
+- **Low spots.** The railroad side of the park, where our one pump station sits, is where water collects first.- **Neighbors who need help.** Residents who live alone, use wheelchairs or walkers, rely on power for medical equipment, don't read English, or have pets will need a plan made with them in mind.
 
 Some things said at the meeting were one person's account and have not been checked, for example reports about flooding and water service in nearby neighborhoods. We will share what we can confirm.
 

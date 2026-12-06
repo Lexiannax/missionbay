@@ -9,8 +9,6 @@ description: What to do before, during and after a flood or severe storm, adapte
 
 Storms can bring flash floods, strong winds and power outages that last several days. Planning ahead is the best way to keep everyone safe.
 
-*Mission Bay note:* neighbors reported that the railroad side of the park, where our one pump station sits, is where water collects first. See [Where the Water Might Go](/flood-map/) for a street-by-street estimate.
-
 ## Stay informed
 
 - Flooding is possible after heavy storms or steady rain. Even moderate rain can cause flash floods.
