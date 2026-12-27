@@ -2,6 +2,8 @@
 title: "Emergency preparedness meeting: what we heard"
 date: 2026-11-15
 summary: Neighbors met on Sunday, November 15 to start a park-wide emergency plan. The message was clear. Agencies will help, but Mission Bay has to prepare itself, and it takes the whole park.
+image: /photos/clubhouse-pond.jpg
+imageAlt: "The clubhouse with its tile roof, seen across the pond"
 category: Health & Safety
 pinned: false
 draft: false

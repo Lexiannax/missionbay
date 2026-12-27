@@ -1,0 +1,119 @@
+---
+import Base from '../layouts/Base.astro';
+
+// Emergency basics, written once in English and drafted in other languages.
+// The translations were drafted with AI and still need a check by a native speaker before anyone relies on them.
+const blocks = [
+  {
+    id: 'es', lang: 'es', name: 'Español',
+    title: 'Lo básico en una emergencia',
+    note: 'Esta traducción fue preparada con inteligencia artificial y todavía no la ha revisado un hablante nativo.',
+    items: [
+      'En una emergencia, llame al 911. Si no puede hablar u oír, envíe un mensaje de texto al 911.',
+      'Inscríbase en AC Alert, las alertas gratuitas del Condado de Alameda por mensaje de texto y correo electrónico.',
+      'Inundación: nunca camine ni maneje por el agua. Quince centímetros (seis pulgadas) de agua en movimiento pueden tumbarlo. Si las autoridades lo indican, váyase a un lugar más alto.',
+      'Corte de luz: use linternas, no velas. Use un generador solo afuera, lejos de puertas y ventanas.',
+      'Tenga lista una mochila de emergencia: agua, medicinas, cargador de teléfono y copias de sus documentos.',
+      'Pregunte cómo están sus vecinos, sobre todo los que viven solos.',
+      'Para ayuda con comida, vivienda y salud en su idioma, llame al 2-1-1.',
+    ],
+  },
+  {
+    id: 'zh-hans', lang: 'zh-Hans', name: '简体中文',
+    title: '紧急情况基本须知',
+    note: '本译文由人工智能起草，尚未经过母语人士审核。',
+    items: [
+      '紧急情况请拨打 911。如果您无法说话或听不见，可以发短信到 911。',
+      '登记 AC Alert，这是阿拉米达县免费的紧急短信和电子邮件提醒。',
+      '水灾：切勿步行或开车穿过积水。六英寸（约15厘米）深的流水就能把人冲倒。如果官员要求，请转移到高处。',
+      '停电：使用手电筒，不要用蜡烛。发电机只能在室外使用，远离门窗。',
+      '准备好应急包：水、药品、手机充电器和证件复印件。',
+      '关心邻居，特别是独居的邻居。',
+      '如需用您的语言寻求食物、住房和医疗帮助，请拨打 2-1-1。',
+    ],
+  },
+  {
+    id: 'zh-hant', lang: 'zh-Hant', name: '繁體中文',
+    title: '緊急情況基本須知',
+    note: '本譯文由人工智慧起草，尚未經過母語人士審核。',
+    items: [
+      '緊急情況請撥打 911。如果您無法說話或聽不見，可以傳簡訊到 911。',
+      '登記 AC Alert，這是阿拉米達縣免費的緊急簡訊和電子郵件通知。',
+      '水災：切勿步行或開車穿過積水。六英寸（約15公分）深的流水就能把人沖倒。如果官員要求，請移到高處。',
+      '停電：使用手電筒，不要用蠟燭。發電機只能在室外使用，遠離門窗。',
+      '準備好緊急包：水、藥品、手機充電器和證件影本。',
+      '關心鄰居，特別是獨居的鄰居。',
+      '如需用您的語言尋求食物、住房和醫療協助，請撥打 2-1-1。',
+    ],
+  },
+  {
+    id: 'tl', lang: 'tl', name: 'Tagalog',
+    title: 'Mga dapat gawin sa emergency',
+    note: 'Ang salin na ito ay inihanda gamit ang artificial intelligence at hindi pa nasusuri ng katutubong nagsasalita ng wika.',
+    items: [
+      'Sa emergency, tumawag sa 911. Kung hindi ka makapagsalita o makarinig, mag-text sa 911.',
+      'Mag-sign up sa AC Alert, ang libreng babala ng Alameda County sa pamamagitan ng text at email.',
+      'Baha: huwag kailanman lumakad o magmaneho sa tubig. Kayang patumbahin ng anim na pulgadang umaagos na tubig ang isang tao. Kung sabihin ng mga opisyal, lumipat sa mas mataas na lugar.',
+      'Brownout: gumamit ng flashlight, hindi kandila. Gamitin lamang ang generator sa labas, malayo sa mga pinto at bintana.',
+      'Maghanda ng Go Bag: tubig, gamot, charger ng telepono, at kopya ng mahahalagang dokumento.',
+      'Kumustahin ang inyong mga kapitbahay, lalo na ang mga nakatira nang mag-isa.',
+      'Para sa tulong sa pagkain, pabahay at kalusugan sa inyong wika, tumawag sa 2-1-1.',
+    ],
+  },
+  {
+    id: 'vi', lang: 'vi', name: 'Tiếng Việt',
+    title: 'Những điều cơ bản khi có trường hợp khẩn cấp',
+    note: 'Bản dịch này được soạn bằng trí tuệ nhân tạo và chưa được người bản ngữ kiểm tra.',
+    items: [
+      'Khi khẩn cấp, hãy gọi 911. Nếu quý vị không nói hoặc không nghe được, hãy nhắn tin đến 911.',
+      'Đăng ký AC Alert, dịch vụ cảnh báo khẩn cấp miễn phí của Quận Alameda qua tin nhắn và email.',
+      'Lũ lụt: không bao giờ đi bộ hoặc lái xe qua vùng nước. Nước chảy sâu sáu inch (khoảng 15 cm) có thể làm quý vị ngã. Nếu nhà chức trách yêu cầu, hãy di chuyển lên chỗ cao hơn.',
+      'Mất điện: dùng đèn pin, không dùng nến. Chỉ dùng máy phát điện ở ngoài trời, xa cửa ra vào và cửa sổ.',
+      'Chuẩn bị sẵn túi khẩn cấp: nước, thuốc, sạc điện thoại và bản sao giấy tờ quan trọng.',
+      'Hỏi thăm hàng xóm, nhất là những người sống một mình.',
+      'Để được giúp đỡ về thực phẩm, nhà ở và sức khỏe bằng ngôn ngữ của quý vị, hãy gọi 2-1-1.',
+    ],
+  },
+];
+---
+
+<Base title="Emergency Basics in Your Language" description="The most important emergency steps for Mission Bay residents in Spanish, Chinese, Tagalog and Vietnamese.">
+  <div class="prose">
+    <h1>Emergency basics in your language</h1>
+    <p class="lede">The most important safety steps, on one page, in five languages. Share it with a neighbor.</p>
+    <p class="draft-note"><strong>Please note:</strong> these translations were drafted with AI and have not yet been checked by native speakers. If you read one of these languages, <a href="/contact/">please help us check them</a>. In an emergency, call or text 911.</p>
+    <nav class="lang-jump" aria-label="Jump to a language">
+      {blocks.map((b) => <a href={`#${b.id}`} lang={b.lang}>{b.name}</a>)}
+    </nav>
+    {blocks.map((b) => (
+      <section id={b.id} lang={b.lang} translate="no" class="lang-block">
+        <p class="lang-name">{b.name}</p>
+        <h2>{b.title}</h2>
+        <ul>{b.items.map((t) => <li>{t}</li>)}</ul>
+        <p class="lang-draft">{b.note}</p>
+      </section>
+    ))}
+    <h2>English</h2>
+    <ul>
+      <li>In an emergency, call 911. If you can't speak or hear, text 911.</li>
+      <li>Sign up for AC Alert, Alameda County's free emergency alerts by text and email. <a href="https://www.sanleandro.org/1205/Get-Connected" rel="noopener">How to sign up</a>.</li>
+      <li>Flood: never walk or drive through water. Six inches of moving water can knock you down. Move to higher ground if officials tell you to.</li>
+      <li>Power outage: use flashlights, not candles. Use a generator outside only, away from doors and windows.</li>
+      <li>Keep a Go Bag ready: water, medicine, a phone charger and copies of your documents.</li>
+      <li>Check on your neighbors, especially those who live alone.</li>
+      <li>For help with food, housing and health in your language, call 2-1-1.</li>
+    </ul>
+    <p>More detail in English: <a href="/emergency-plans/">Emergency plans</a> · <a href="/accessibility/">Hearing and language help</a></p>
+  </div>
+</Base>
+
+<style>
+  .draft-note { background: #fff7d6; border-left: 6px solid var(--gold); padding: 0.8rem 1rem; }
+  .lang-jump { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0 0.5rem; }
+  .lang-jump a { font-family: var(--label); font-weight: 600; text-decoration: none; padding: 0.5rem 0.9rem; background: var(--navy); color: #fff; }
+  .lang-block { margin-top: 2rem; padding: 1.25rem 1.5rem; background: var(--paper); border: 1px solid var(--line); border-top: 5px solid var(--teal, #0f6e74); }
+  .lang-block h2 { margin-top: 0.2rem; }
+  .lang-name { font-family: var(--label); font-size: 0.8rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold-ink); margin: 0; }
+  .lang-block li { margin: 0.45rem 0; font-size: 1.08rem; }
+  .lang-draft { font-size: 0.92rem; font-style: italic; color: var(--muted); margin: 0.8rem 0 0; }
+</style>

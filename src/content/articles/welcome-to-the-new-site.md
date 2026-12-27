@@ -2,8 +2,10 @@
 title: Welcome to the new Mission Bay News website
 date: 2026-11-01
 summary: Our site has a new home for community articles, local headlines and every newsletter issue in one place.
+image: /photos/dahlias-yellow.jpg
+imageAlt: "Yellow and orange dahlias with pink flowers behind them"
 category: Community
-pinned: true
+pinned: false
 draft: false
 ---
 

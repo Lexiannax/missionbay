@@ -1,85 +1,217 @@
 ---
-import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
-import ArticleCard from '../components/ArticleCard.astro';
-import NewsList from '../components/NewsList.astro';
 import Sponsor from '../components/Sponsor.astro';
 import TodayStrip from '../components/TodayStrip.astro';
-import Fan from '../components/Fan.astro';
 import Maintenance from '../components/Maintenance.astro';
 import status from '../data/site-status.json';
-import street from '../assets/street.jpg';
-import { getArticles, loadNews } from '../lib/content';
+import calendar from '../data/activity-calendar.json';
+import { getCollection } from 'astro:content';
+import { getArticles, formatDay } from '../lib/content';
 
 const articles = await getArticles();
-const sorted = [...articles].sort((a, b) => Number(b.data.pinned) - Number(a.data.pinned));
-const latest = sorted.slice(0, 3);
+const sorted = [...articles].sort(
+  (a, b) => Number(b.data.pinned) - Number(a.data.pinned) || b.data.date.getTime() - a.data.date.getTime(),
+);
+const [featured, ...rest] = sorted;
+const more = rest.slice(0, 3);
+const pinned = articles.find((a) => a.data.pinned);
+const issues = (await getCollection('newsletters')).length;
 // Maintenance mode only applies to the published site, so the real home page can still be previewed with `npm run dev`.
 const maintenance = status.maintenance && !import.meta.env.DEV;
-const headlines = loadNews().items.filter((i) => i.category !== 'Weather Alerts' && i.category !== 'Getting Around').slice(0, 6);
+
+// "This week at the clubhouse": the next 7 days from the activity calendar, in Pacific time.
+// The site rebuilds every 3 hours, so this stays current.
+const dayFmt = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Los_Angeles', year: 'numeric', month: '2-digit', day: '2-digit' });
+const week: { label: string; date: string; items: string[] }[] = [];
+for (let i = 0; i < 7; i++) {
+  const d = new Date(Date.now() + i * 86400000);
+  const [m, dd, y] = dayFmt.format(d).split('/');
+  const month = calendar.months.find((mo) => mo.month === `${y}-${m}`);
+  const items: string[] = (month?.days as Record<string, string[]> | undefined)?.[String(Number(dd))] ?? [];
+  week.push({
+    label: i === 0 ? 'Today' : d.toLocaleDateString('en-US', { timeZone: 'America/Los_Angeles', weekday: 'short' }),
+    date: d.toLocaleDateString('en-US', { timeZone: 'America/Los_Angeles', month: 'short', day: 'numeric' }),
+    items: items.filter((t) => !/^recycle$/i.test(t)),
+  });
+}
+const hasActivities = week.some((d) => d.items.length > 0);
+
+const gallery = [
+  { slug: 'clubhouse-pond', alt: 'The clubhouse with its tile roof, seen across the pond', caption: 'The clubhouse across the pond', big: true },
+  { slug: 'koi-pair', alt: 'A pale koi and an orange koi swimming together in the pond', caption: 'Koi in the pond' },
+  { slug: 'dahlias-orange', alt: 'Bright orange and red dahlias in bloom', caption: 'Dahlias in a neighbor’s garden' },
+  { slug: 'pool', alt: 'The swimming pool at Mission Bay on a sunny day', caption: 'The pool on a summer day' },
+  { slug: 'tidal-creek', alt: 'A tidal creek winding through the marsh at sunset', caption: 'The marsh at sunset' },
+];
+
+const guides = [
+  { color: 'teal', icon: 'wave', href: '/emergency-plans/flood-and-storm-plan/', title: 'Flood and storm plan', text: 'Before, during and after a storm.' },
+  { color: 'gold', icon: 'bolt', href: '/emergency-plans/power-outage-plan/', title: 'Power outage plan', text: 'Food, medicine and devices.' },
+  { color: 'plum', icon: 'key', href: '/rights/', title: 'Your rent rights', text: 'The 2026 cap and notice rules.' },
+  { color: 'coral', icon: 'phone', href: '/resources/#seniors', title: 'Senior resource guide', text: '58 tap-to-call numbers.' },
+  { color: 'sage', icon: 'bag', href: '/emergency-plans/household-plan/', title: 'Household plan', text: 'Go Bag and Stay Box lists.' },
+  { color: 'sky', icon: 'paper', href: '/newsletter/', title: 'Newsletter archive', text: `${issues} issues since 2022.` },
+];
+const icons: Record<string, string> = {
+  wave: 'M2 15c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2M2 20c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2M12 3v7M8.5 6.5 12 10l3.5-3.5',
+  bolt: 'M13 2 4 14h7l-1 8 9-12h-7z',
+  key: 'M15 7a4 4 0 1 1-3.5 6L4 20.5V22h3v-2h2v-2h2l1.5-1.5A4 4 0 0 1 15 7zM16 9h.01',
+  phone: 'M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z',
+  bag: 'M5 8h14l-1 13H6zM9 8V5a3 3 0 0 1 6 0v3',
+  paper: 'M5 3h11l3 3v15H5zM8 9h8M8 13h8M8 17h5',
+};
 ---
 
 {maintenance ? <Maintenance /> : (
-<Base title="Home">
-  <section class="hero">
-    <div>
-      <p class="eyebrow">Our neighborhood · Our news</p>
+<Base title="Home" image="/photos/sunset-trail.jpg">
+  <section class="splash">
+    <img class="splash-img" src="/photos/sunset-trail.jpg" alt="Sunset over San Francisco Bay from the shoreline trail next to Mission Bay" width="1600" height="1204" loading="eager" fetchpriority="high" />
+    <div class="splash-text">
+      <p class="splash-eyebrow">San Leandro · On the bay since 1971</p>
       <h1>Welcome home to Mission Bay</h1>
-      <p>
-        The resident-run newsletter and news hub for the Mission Bay community in San Leandro. Not affiliated with park
-        management.
-      </p>
-      <a class="button" href="/newsletter/">Newsletter archive</a>
-      <a class="button secondary" href="/rights/">Know your rent rights</a>
+      <p class="splash-lede">News, guides and good neighbors for our 55+ community on the shoreline. Written by residents, for residents. Not affiliated with park management.</p>
+      <div class="splash-actions">
+        <a class="button" href="/articles/">Read the news</a>
+        <a class="button ghost" href="/newsletter/">Newsletter archive</a>
+      </div>
     </div>
-    <figure class="hero-photo">
-      <Image src={street} alt="A tree-lined Mission Bay street on an autumn afternoon, with homes and gardens on both sides" width={720} loading="eager" />
-    </figure>
+    <svg class="splash-wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 C 240 0 480 0 720 30 S 1200 60 1440 20 V60 H0Z" fill="var(--gold)" /></svg>
   </section>
+
+  {pinned && (
+    <a class="ribbon" href={`/articles/${pinned.id}/`}>
+      <span class="ribbon-label">This week</span>
+      <span class="ribbon-text">{pinned.data.title}</span>
+      <span class="ribbon-go" aria-hidden="true">→</span>
+    </a>
+  )}
+
+  <ul class="glance" aria-label="Mission Bay at a glance">
+    <li><strong>1971</strong><span>Established</span></li>
+    <li><strong>366</strong><span>Homes</span></li>
+    <li><strong>55+</strong><span>Community</span></li>
+    <li><strong>{issues}</strong><span>Newsletter issues</span></li>
+  </ul>
+
+  {featured && (
+    <section class="stories">
+      <h2>Latest from Mission Bay</h2>
+      <article class="feature">
+        {featured.data.image && (
+          <a class="feature-img" href={`/articles/${featured.id}/`} tabindex="-1" aria-hidden="true">
+            <img src={featured.data.image} alt="" loading="lazy" decoding="async" />
+          </a>
+        )}
+        <div class="feature-body">
+          <p class="meta"><span class="tag" data-cat={featured.data.category}>{featured.data.category}</span>{formatDay(featured.data.date)}</p>
+          <h3><a href={`/articles/${featured.id}/`}>{featured.data.title}</a></h3>
+          <p>{featured.data.summary}</p>
+          <a class="read-more" href={`/articles/${featured.id}/`}>Read the full story →</a>
+        </div>
+      </article>
+      <div class="story-row">
+        {more.map((a) => (
+          <article class="story">
+            {a.data.image && (
+              <a href={`/articles/${a.id}/`} tabindex="-1" aria-hidden="true"><img src={a.data.image} alt="" loading="lazy" decoding="async" /></a>
+            )}
+            <p class="meta"><span class="tag" data-cat={a.data.category}>{a.data.category}</span>{formatDay(a.data.date)}</p>
+            <h3><a href={`/articles/${a.id}/`}>{a.data.title}</a></h3>
+          </article>
+        ))}
+      </div>
+      <a class="more-link" href="/articles/">All Mission Bay news →</a>
+    </section>
+  )}
+
+  {hasActivities && (
+    <section class="week">
+      <h2>This week at the clubhouse</h2>
+      <ol class="week-days">
+        {week.map((d, i) => (
+          <li class={`${d.items.length ? `c${i % 5}` : 'quiet'}${i === 0 ? ' today-card' : ''}`}>
+            <p class="day"><strong>{d.label}</strong> {d.date}</p>
+            {d.items.length ? (
+              <ul>{d.items.map((t) => <li>{t}</li>)}</ul>
+            ) : (
+              <p class="none">No activities</p>
+            )}
+          </li>
+        ))}
+      </ol>
+      <p class="week-credit">From the monthly activity calendar, compiled by Brenda Gianni. Times can change, so check the clubhouse board.</p>
+    </section>
+  )}
 
   <TodayStrip />
 
-  <section>
-    <h2>Latest from Mission Bay</h2>
-    {latest.length === 0 ? (
-      <p class="empty">No articles yet. Check back soon.</p>
-    ) : (
-      <div class="grid">
-        {latest.map((a) => <ArticleCard article={a} />)}
-      </div>
-    )}
-    <a class="more-link" href="/articles/">All Mission Bay news →</a>
-  </section>
-
-  <Fan />
-
-  <section class="around">
-    <h2>Around Mission Bay</h2>
-    <ul class="around-strip">
-      <li><a href="/photos/"><img src="/photos/koi-edge-thumb.jpg" alt="Two koi swimming at the edge of the pond" width="720" height="430" loading="lazy" decoding="async" /></a></li>
-      <li><a href="/photos/"><img src="/photos/dahlias-orange-thumb.jpg" alt="Bright orange and red dahlias in bloom" width="720" height="430" loading="lazy" decoding="async" /></a></li>
-      <li><a href="/photos/"><img src="/photos/sunset-trail-thumb.jpg" alt="Sunset over San Francisco Bay from the shoreline trail" width="720" height="542" loading="lazy" decoding="async" /></a></li>
+  <section class="life">
+    <h2>Life at Mission Bay</h2>
+    <ul class="mosaic">
+      {gallery.map((g) => (
+        <li class={g.big ? 'big' : ''}>
+          <a href="/photos/">
+            <img src={`/photos/${g.slug}${g.big ? '' : '-thumb'}.jpg`} alt={g.alt} loading="lazy" decoding="async" />
+            <span class="cap">{g.caption}</span>
+          </a>
+        </li>
+      ))}
     </ul>
-    <p class="around-credit">Photos by Alexandra McKeever.</p>
-    <a class="more-link" href="/photos/">See all photos and watch the Plants Story video →</a>
+    <p class="around-credit">Photos by Alexandra McKeever. <a href="/photos/">See all photos and the Plants Story video →</a></p>
   </section>
 
-  <section>
-    <h2>Local news headlines</h2>
-    <NewsList items={headlines} />
-    <a class="more-link" href="/news/">More local news →</a>
+  <section class="spotlight" aria-labelledby="spotlight-h">
+    <div class="spot-art" aria-hidden="true">
+      <svg viewBox="0 0 120 120" width="120" height="120" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="60" cy="60" r="56" stroke-dasharray="4 8" />
+        <circle cx="60" cy="46" r="16" />
+        <path d="M30 92c4-16 16-24 30-24s26 8 30 24" />
+        <path d="M92 22l3 7 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z" fill="currentColor" stroke="none" />
+      </svg>
+    </div>
+    <div>
+      <p class="band-label">Coming soon</p>
+      <h2 id="spotlight-h">Neighbor Spotlight</h2>
+      <p>Every month we want to introduce one neighbor: the gardener with the best dahlias, the person who has lived here since 1971, the volunteer who checks on everyone after a storm. Know someone? Ask them first, then tell us.</p>
+      <a class="button dark" href="/contact/">Nominate a neighbor</a>
+    </div>
   </section>
 
-  <div class="callout">
-    <p><strong>Mission Bay residents: there is a private space for you.</strong></p>
-    <p>Read recent newsletter issues, join the residents' group and find park resources.</p>
-    <p><a href="/residents/">Residents area →</a></p>
+  <section class="guides">
+    <h2>Guides for residents</h2>
+    <ul class="guide-tiles">
+      {guides.map((g) => (
+        <li class={`t-${g.color}`}>
+          <a href={g.href}>
+            <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={icons[g.icon]} /></svg>
+            <strong>{g.title}</strong>
+            <span>{g.text}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+    <a class="more-link" href="/news/">Regional headlines from local news outlets →</a>
+  </section>
+
+  <div class="duo">
+    <div class="band navy">
+      <p class="band-label">Residents</p>
+      <p class="band-title">There is a private space for you.</p>
+      <p>Read recent newsletter issues, join the residents' group and find park resources.</p>
+      <a class="button" href="/residents/">Residents area</a>
+    </div>
+    <div class="band gold">
+      <p class="band-label">Your rights</p>
+      <p class="band-title">2026 rent cap: 2.2%</p>
+      <p>Management must give you 90 days' written notice. Dispute a charge: <span class="phone">510-577-6006</span>. Free counseling: <span class="phone">510-581-9380</span>.</p>
+      <a class="button dark" href="/rights/">Know your rights</a>
+    </div>
   </div>
 
-  <div class="callout">
-    <p><strong>Your rights: San Leandro's Rent Stabilization Ordinance.</strong></p>
-    <p>The 2026 rent increase cap is 2.2%, and management must give you 90 days' written notice. <a href="/rights/">Read what that means for you.</a></p>
-    <p>Dispute a charge: <span class="phone">510-577-6006</span> · Free tenant counseling: <span class="phone">510-581-9380</span></p>
+  <div class="join">
+    <p class="band-title">Have a story, a photo or a club update?</p>
+    <p>Mission Bay News is written by neighbors. Send it in by the 10th of the month.</p>
+    <a class="button dark" href="/contact/">Contact the editor</a>
   </div>
 
   <Sponsor />
@@ -87,8 +219,141 @@ const headlines = loadNews().items.filter((i) => i.category !== 'Weather Alerts'
 )}
 
 <style>
-  .around-strip { list-style: none; margin: 0.5rem 0; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); }
-  .around-strip a { display: block; border: 1px solid var(--line); background: #fff; }
-  .around-strip img { display: block; width: 100%; height: 11rem; object-fit: cover; }
-  .around-credit { margin: 0.4rem 0 0.3rem; font-size: 0.9rem; font-style: italic; color: var(--muted); }
+  /* Full-width photo splash */
+  .splash { position: relative; width: 100vw; margin: -2.25rem calc(50% - 50vw) 0; min-height: min(78vh, 40rem); display: grid; align-items: end; overflow: hidden; background: var(--navy-deep); }
+  .splash-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .splash::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(13,23,44,0.05) 20%, rgba(13,23,44,0.55) 55%, rgba(13,23,44,0.9) 100%); }
+  .splash-text { position: relative; z-index: 1; max-width: 64rem; width: 100%; margin: 0 auto; padding: 2rem 1.25rem 2.75rem; color: #fff; }
+  .splash .splash-eyebrow { text-shadow: 0 1px 6px rgba(0,0,0,0.7); font-weight: 600; font-family: var(--label); font-size: 0.8rem; letter-spacing: 0.35em; text-transform: uppercase; color: var(--gold); margin: 0 0 0.5rem; }
+  .splash h1 { color: #fff; font-size: clamp(2.4rem, 7vw, 4.2rem); max-width: 14ch; margin: 0 0 0.75rem; text-shadow: 0 2px 12px rgba(0,0,0,0.35); }
+  .splash .splash-lede { color: #fff; font-size: 1.15rem; max-width: 34rem; margin: 0 0 1.4rem; }
+  .splash-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+  .button.ghost { background: transparent; color: #fff; border-color: #fff; }
+  .button.ghost:hover { background: #fff; color: var(--navy); }
+
+  /* This-week ribbon */
+  .ribbon { display: flex; align-items: center; gap: 1rem; margin: 0 0 0; padding: 1rem 1.25rem; background: var(--gold); color: var(--navy); text-decoration: none; position: relative; z-index: 2; }
+  .ribbon-label { font-family: var(--label); font-size: 0.75rem; letter-spacing: 0.25em; text-transform: uppercase; background: var(--navy); color: var(--gold); padding: 0.3rem 0.6rem; white-space: nowrap; }
+  .ribbon-text { font-family: var(--display); font-size: 1.3rem; font-weight: 700; line-height: 1.2; flex: 1; }
+  .ribbon-go { font-size: 1.5rem; }
+  .ribbon:hover .ribbon-text { text-decoration: underline; }
+
+  /* At a glance */
+  .glance { list-style: none; margin: 0; padding: 1.5rem 0; display: grid; grid-template-columns: repeat(4, 1fr); text-align: center; border-bottom: 1px solid var(--line); }
+  .glance li { padding: 0 0.5rem; border-left: 1px solid var(--line); }
+  .glance li:first-child { border-left: 0; }
+  .glance strong { display: block; font-family: var(--display); font-size: 2.4rem; color: var(--navy); line-height: 1; }
+  .glance span { font-family: var(--label); font-size: 0.72rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold-ink); }
+
+  /* Stories */
+  .feature { display: grid; grid-template-columns: 1.15fr 1fr; background: var(--paper); border: 1px solid var(--line); }
+  .feature-img img { display: block; width: 100%; height: 100%; min-height: 16rem; object-fit: cover; }
+  .feature-body { padding: 1.75rem; }
+  .feature-body h3 { font-size: 1.9rem; }
+  .feature-body h3 a, .story h3 a { color: var(--navy); text-decoration: none; }
+  .feature-body h3 a:hover, .story h3 a:hover { text-decoration: underline; text-decoration-color: var(--gold); }
+  .read-more { font-family: var(--label); font-size: 0.85rem; letter-spacing: 0.12em; text-transform: uppercase; }
+  .story-row { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); margin: 1.25rem 0 0.5rem; }
+  .story img { display: block; width: 100%; height: 10rem; object-fit: cover; margin-bottom: 0.6rem; }
+  .story h3 { font-size: 1.3rem; }
+
+  /* Week */
+  .week-days { list-style: none; margin: 0; padding: 0 0 0.5rem; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(9.5rem, 1fr); gap: 0.6rem; overflow-x: auto; scroll-snap-type: x mandatory; }
+  .week-days > li { scroll-snap-align: start; background: var(--navy); color: #fff; padding: 0.9rem; min-height: 9rem; }
+  .week-days > li.quiet { background: #f3efe2; color: var(--muted); }
+  .week-days .day { margin: 0 0 0.4rem; font-family: var(--label); font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); }
+  .week-days .quiet .day { color: var(--gold-ink); }
+  .week-days .day strong { display: block; font-size: 1.05rem; }
+  .week-days ul { margin: 0; padding: 0; list-style: none; font-size: 0.92rem; line-height: 1.4; }
+  .week-days ul li { padding: 0.25rem 0; border-top: 1px solid rgba(212,175,55,0.35); }
+  .week-days .none { margin: 0; font-style: italic; font-size: 0.9rem; }
+  .week-credit { font-size: 0.88rem; font-style: italic; color: var(--muted); margin: 0.4rem 0 0; }
+
+  /* Photo mosaic */
+  .mosaic { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.6rem; grid-template-columns: repeat(4, 1fr); grid-auto-rows: 10rem; }
+  .mosaic li.big { grid-column: span 2; grid-row: span 2; }
+  .mosaic a { position: relative; display: block; height: 100%; overflow: hidden; }
+  .mosaic img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.6s ease; }
+  .mosaic a:hover img { transform: scale(1.05); }
+  .cap { position: absolute; left: 0; right: 0; bottom: 0; padding: 1.4rem 0.7rem 0.5rem; color: #fff; font-size: 0.9rem; background: linear-gradient(transparent, rgba(13,23,44,0.8)); }
+  .around-credit { margin: 0.6rem 0 0; font-size: 0.92rem; font-style: italic; color: var(--muted); }
+
+  /* Guide tiles */
+  .guide-tiles { list-style: none; margin: 0 0 0.5rem; padding: 0; display: grid; gap: 0.8rem; grid-template-columns: repeat(3, 1fr); }
+  .guide-tiles a { display: grid; gap: 0.15rem; height: 100%; padding: 1.1rem; background: var(--paper); border: 1px solid var(--line); border-top: 4px solid var(--gold); color: var(--ink); text-decoration: none; transition: background 0.2s; }
+  .guide-tiles a:hover { background: var(--alert-bg); }
+  .guide-tiles svg { color: var(--gold-ink); margin-bottom: 0.3rem; }
+  .guide-tiles strong { font-family: var(--display); font-size: 1.3rem; color: var(--navy); line-height: 1.2; }
+  .guide-tiles span { font-size: 0.92rem; color: var(--muted); }
+
+  /* Bands */
+  .duo { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 3rem 0 1rem; }
+  .band { padding: 1.75rem; }
+  .band.navy { background: var(--navy); color: #fff; }
+  .band.gold { background: #f6ecc9; color: var(--ink); }
+  .band p { margin: 0 0 0.7rem; }
+  .band-label { font-family: var(--label); font-size: 0.75rem; letter-spacing: 0.25em; text-transform: uppercase; color: var(--gold); }
+  .band.gold .band-label { color: var(--gold-ink); }
+  .band-title { font-family: var(--display); font-size: 1.8rem; font-weight: 700; line-height: 1.15; }
+  .band.navy .band-title { color: #fff; }
+  .band.gold .band-title { color: var(--navy); }
+  .join { text-align: center; padding: 2rem 1.25rem; margin: 1rem 0 2rem; border: 1px solid var(--line); background: var(--paper); }
+  .join .band-title { color: var(--navy); margin: 0 0 0.4rem; }
+  .join p { margin: 0 0 1rem; }
+
+  /* Color and energy */
+  .splash-wave { position: absolute; left: 0; right: 0; bottom: -1px; width: 100%; height: 2.6rem; z-index: 1; }
+  .splash-text { padding-bottom: 4rem; }
+  .ribbon { width: 100vw; margin-left: calc(50% - 50vw); padding-left: max(1.25rem, calc(50vw - 32rem + 1.25rem)); padding-right: max(1.25rem, calc(50vw - 32rem + 1.25rem)); }
+  .glance { width: 100vw; margin-left: calc(50% - 50vw); background: var(--navy); border: 0; padding: 1.75rem max(1.25rem, calc(50vw - 32rem)); }
+  .glance li { border-left-color: rgba(212,175,55,0.35); }
+  .glance strong { color: var(--gold); font-size: 2.8rem; }
+  .glance span { color: #fff; }
+  .week-days > li.c0 { background: var(--teal); } .week-days > li.c1 { background: var(--coral); } .week-days > li.c2 { background: var(--plum); } .week-days > li.c3 { background: var(--sage); } .week-days > li.c4 { background: var(--sky); }
+  .week-days > li .day, .week-days > li .day strong { color: #fff; }
+  .week-days > li.today-card { background: var(--gold); color: var(--navy); }
+  .week-days > li.today-card .day, .week-days > li.today-card .day strong { color: var(--navy); }
+  .week-days > li.today-card ul li { border-top-color: rgba(19,32,58,0.25); }
+  .week-days ul li { border-top-color: rgba(255,255,255,0.3); }
+  .week-days > li.quiet .day, .week-days > li.quiet .day strong { color: var(--gold-ink); }
+  .guide-tiles a { border: 0; color: #fff; }
+  .guide-tiles svg { color: #fff; }
+  .guide-tiles strong { color: #fff; }
+  .guide-tiles span { color: rgba(255,255,255,0.88); }
+  .guide-tiles .t-teal a { background: var(--teal); } .guide-tiles .t-plum a { background: var(--plum); } .guide-tiles .t-coral a { background: var(--coral); }
+  .guide-tiles .t-sage a { background: var(--sage); } .guide-tiles .t-sky a { background: var(--sky); }
+  .guide-tiles .t-gold a { background: var(--gold); color: var(--navy); } .guide-tiles .t-gold strong, .guide-tiles .t-gold svg, .guide-tiles .t-gold span { color: var(--navy); }
+  .guide-tiles a:hover { filter: brightness(1.1); transform: translateY(-2px); }
+  .guide-tiles a { transition: transform 0.2s, filter 0.2s; }
+  .spotlight { display: grid; grid-template-columns: auto 1fr; gap: 1.75rem; align-items: center; margin: 3rem 0 0; padding: 2rem; background: #fbe9e3; border-left: 8px solid var(--coral); }
+  .spotlight h2 { margin: 0.1rem 0 0.6rem; border: 0; padding: 0; }
+  .spotlight .band-label { color: var(--coral); margin: 0; }
+  .spot-art { color: var(--coral); }
+  .join { background: var(--teal); border: 0; color: #fff; }
+  .join .band-title { color: #fff; }
+  .join .button.dark { background: #fff; color: var(--teal); border-color: #fff; }
+  .stories h2, .week h2, .life h2, .guides h2 { border-bottom: 0; position: relative; padding-bottom: 0.6rem; }
+  .stories h2::after, .week h2::after, .life h2::after, .guides h2::after { content: ''; position: absolute; left: 0; bottom: 0; width: 5rem; height: 5px; background: linear-gradient(90deg, var(--teal) 0 25%, var(--coral) 25% 50%, var(--gold) 50% 75%, var(--plum) 75%); }
+  .feature { border: 0; box-shadow: 0 10px 30px rgba(19,32,58,0.12); }
+
+  @media (max-width: 48rem) {
+    .spotlight { grid-template-columns: 1fr; padding: 1.5rem; text-align: left; }
+    .splash { min-height: 34rem; }
+    .ribbon { flex-wrap: wrap; gap: 0.5rem 0.75rem; }
+    .ribbon-text { font-size: 1.15rem; flex-basis: calc(100% - 2.5rem); }
+    .ribbon-label { order: -1; }
+    .story { display: grid; grid-template-columns: 7rem 1fr; column-gap: 0.9rem; align-items: start; }
+    .story > a { grid-row: span 2; }
+    .story img { height: 6.5rem; margin: 0; }
+    .story h3 { font-size: 1.15rem; }
+    .glance { grid-template-columns: repeat(2, 1fr); row-gap: 1.25rem; }
+    .glance li:nth-child(3) { border-left: 0; }
+    .feature { grid-template-columns: 1fr; }
+    .feature-img img { min-height: 12rem; max-height: 15rem; }
+    .feature-body { padding: 1.25rem; }
+    .feature-body h3 { font-size: 1.6rem; }
+    .mosaic { grid-template-columns: 1fr 1fr; grid-auto-rows: 8.5rem; }
+    .guide-tiles { grid-template-columns: 1fr 1fr; }
+    .duo { grid-template-columns: 1fr; }
+  }
 </style>
