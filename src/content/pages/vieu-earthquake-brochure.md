@@ -9,7 +9,7 @@ description: The Mission Bay Volunteer In-Park Emergency Unit (VIEU) Earthquake 
 
 **Questions about emergency preparedness? Contact Peter Cleaveland, VIEU: <a href="tel:5103511742">510-351-1742</a>.**
 
-<p><a class="button dark" href="/uploads/vieu-earthquake-brochure.pdf" target="_blank" rel="noopener">Open the original PDF</a></p>
+<p><a class="button dark" href="/uploads/vieu-earthquake-brochure.pdf?v=3" target="_blank" rel="noopener">Open the original PDF</a></p>
 
 **Jump to:**
 

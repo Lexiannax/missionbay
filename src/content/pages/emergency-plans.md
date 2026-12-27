@@ -18,7 +18,7 @@ For official alerts, shelters, warming and cooling centers, and training, see th
 <li>
 <strong>VIEU Earthquake Brochure (Second Edition, 2023)</strong>
 <p>From the Mission Bay Volunteer In-Park Emergency Unit. What to do before, during and after an earthquake, what goes in your kit, and how to be pet ready.</p>
-<p><a href="/emergency-plans/vieu-earthquake-brochure/">Read it online</a> · <a href="/uploads/vieu-earthquake-brochure.pdf" target="_blank" rel="noopener">Open the PDF</a></p>
+<p><a href="/emergency-plans/vieu-earthquake-brochure/">Read it online</a> · <a href="/uploads/vieu-earthquake-brochure.pdf?v=3" target="_blank" rel="noopener">Open the PDF</a></p>
 </li>
 <li>
 <strong>Emergency Preparedness and Evacuation Plan (adopted 2010)</strong>
