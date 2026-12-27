@@ -53,6 +53,12 @@ const noDirections = ['Here at Mission Bay'];
             <p class="oa-address">{p.address}</p>
             <p>{p.text}</p>
             {p.facts.length > 0 && <ul class="oa-facts">{p.facts.map((f) => <li>{f}</li>)}</ul>}
+            {p.photo && (
+              <figure class="oa-wide">
+                <img src={p.photo.src} width="1080" height="1440" alt={p.photo.alt} loading="lazy" decoding="async" />
+                <figcaption>{p.photo.caption} Photo: Alexandra McKeever</figcaption>
+              </figure>
+            )}
             {p.note && <p class="oa-note"><strong>Good to know:</strong> {p.note}</p>}
             <p class="oa-links">
               {!noDirections.includes(p.name) && <a href={directions(p.name === 'Hayward Regional Shoreline' ? 'Hayward Regional Shoreline Grant Avenue San Lorenzo CA' : p.name === 'Lake Chabot Regional Park' ? 'Lake Chabot Marina, Castro Valley CA' : `${p.name}, ${p.address.split(', ').pop()} CA`)} rel="noopener">Directions<span class="sr-only"> to {p.name}</span></a>}
@@ -78,11 +84,6 @@ const noDirections = ['Here at Mission Bay'];
       ))}
     </ul>
   </section>
-
-  <figure class="oa-wide">
-    <img src="/photos/pond-pavilion.jpg" width="1080" height="1440" alt="A pavilion reflected in a calm pond, seen along a boardwalk railing under a cloudy sky" loading="lazy" decoding="async" />
-    <figcaption>The pond pavilion. Photo: Alexandra McKeever</figcaption>
-  </figure>
 
   <section class="oa-end">
     <h2>Know a good walk?</h2>
@@ -119,7 +120,7 @@ const noDirections = ['Here at Mission Bay'];
   .oa-maps strong { display: block; font-family: var(--display); font-size: 1.45rem; line-height: 1.2; color: var(--navy); }
   .oa-maps span { display: block; }
   .oa-maps em { font-style: normal; color: var(--link); text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 0.18em; }
-  .oa-wide { margin: 3rem 0; }
+  .oa-wide { margin: 1.25rem 0; }
   .oa-wide img { aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 48%; }
   .oa-end { max-width: 40rem; }
   @media (max-width: 48rem) {
