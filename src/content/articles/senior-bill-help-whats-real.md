@@ -19,7 +19,7 @@ A Medicare Savings Program can pay your Part B premium, which is $209.40 a month
 
 - **Monthly income:** about $1,796 or less for one person, or $2,436 for a couple. These are the 2026 limits. If you are slightly over, you can still apply.
 - **Savings and other assets:** no more than $130,000 for one person, or $195,000 for a couple.
-- **Apply:** [BenefitsCal.org](https://benefitscal.org), or call [800-541-5555](tel:8005415555) to find your county office.
+- **Apply:** [BenefitsCal.com](https://benefitscal.com), or call [800-541-5555](tel:8005415555) to find your county office.
 
 ## Gas and electric
 
@@ -63,7 +63,7 @@ Un Programa de Ahorros de Medicare puede pagar su prima de la Parte B, que es de
 
 - **Ingresos mensuales:** unos $1,796 o menos para una persona, o $2,436 para una pareja. Estos son los límites de 2026. Si los supera por poco, aún puede presentar una solicitud.
 - **Ahorros y otros bienes:** no más de $130,000 para una persona, o $195,000 para una pareja.
-- **Solicite:** [BenefitsCal.org](https://benefitscal.org), o llame al [800-541-5555](tel:8005415555) para encontrar la oficina de su condado.
+- **Solicite:** [BenefitsCal.com](https://benefitscal.com), o llame al [800-541-5555](tel:8005415555) para encontrar la oficina de su condado.
 
 ### Gas y electricidad
 
@@ -107,7 +107,7 @@ Medicare 省錢計劃（Medicare Savings Program）可以替您支付 B 部分�
 
 - **每月收入：** 單身約 $1,796 或以下，夫妻約 $2,436 或以下。這是 2026 年的標準。如果略微超過，仍然可以申請。
 - **存款和其他資產：** 單身不超過 $130,000，夫妻不超過 $195,000。
-- **申請：** [BenefitsCal.org](https://benefitscal.org)，或致電 [800-541-5555](tel:8005415555) 查詢您所在縣的辦事處。
+- **申請：** [BenefitsCal.com](https://benefitscal.com)，或致電 [800-541-5555](tel:8005415555) 查詢您所在縣的辦事處。
 
 ### 煤氣和電費
 
