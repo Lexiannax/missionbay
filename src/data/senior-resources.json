@@ -39,6 +39,19 @@
     ]
   },
   {
+    "group": "Help paying bills",
+    "id": "bills",
+    "note": "Most of these depend on income. Limits change every year, so call to confirm. Checked December 27, 2026.",
+    "article": { "href": "/articles/senior-bill-help-whats-real/", "label": "Read who qualifies, in English, Spanish and Chinese" },
+    "items": [
+      { "name": "Medicare Savings Program, help with the Part B premium", "note": "Medi-Cal Helpline. Ask for your county office, or apply online.", "phone": "(800) 541-5555", "url": "https://benefitscal.org" },
+      { "name": "PG&E CARE, monthly discount on gas and electric", "note": "If the park bills you for energy, ask for the sub-metered form.", "phone": "(866) 743-2273" },
+      { "name": "California LifeLine, home or cell phone discount", "note": "One discount per household.", "phone": "(866) 272-0357", "url": "https://www.californialifeline.com" },
+      { "name": "Property Tax Postponement, State Controller", "note": "A loan at 5 percent interest, for some homeowners 62 and over. Applications close February 10.", "phone": "(800) 952-5661", "url": "https://sco.ca.gov/ard_ptp_faq.html" },
+      { "name": "HICAP, free Medicare advice (statewide number)", "phone": "(800) 434-0222" }
+    ]
+  },
+  {
     "group": "Legal and benefits",
     "items": [
       { "name": "Legal Assistance for Seniors", "phone": "(510) 832-3040" },

@@ -60,12 +60,13 @@ const isExternal = (u) => /^https?:/.test(u);
     <h2>Senior Resource Guide and Important Phone Numbers</h2>
     <p class="lede">Keep this list, even if the big storms never come. Tap a number to call it from your phone. In an emergency, call 9-1-1.</p>
     <nav class="senior-jump" aria-label="Senior guide sections">
-      {seniors.map((g, i) => <a href={`#seniors-${i}`}>{g.group}</a>)}
+      {seniors.map((g, i) => <a href={`#${g.id ?? `seniors-${i}`}`}>{g.group}</a>)}
     </nav>
     {seniors.map((g, i) => (
-      <div class="senior-group" id={`seniors-${i}`}>
+      <div class="senior-group" id={g.id ?? `seniors-${i}`}>
         <h3>{g.group}</h3>
         {g.note && <p class="senior-note">{g.note}</p>}
+        {g.article && <p><a href={g.article.href}>{g.article.label}</a></p>}
         <ul class="senior-list">
           {g.items.map((r) => (
             <li>
