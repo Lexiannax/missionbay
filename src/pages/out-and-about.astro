@@ -1,0 +1,102 @@
+---
+import Base from '../layouts/Base.astro';
+import places from '../data/places.json';
+
+const groups = [
+  { name: 'Close to home', intro: 'No car needed.' },
+  { name: 'With your dog', intro: 'Two dog parks nearby.' },
+  { name: 'On the Bay Trail', intro: 'Flat walking by the water.' },
+  { name: 'A longer outing', intro: 'For a day in the hills.' },
+];
+const directions = (address: string) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address)}`;
+const noDirections = ['Here at Mission Bay'];
+---
+
+<Base title="Out and About" image="/photos/marsh-timbers.jpg" description="Walks, dog parks, the Bay Trail and other things to do near Mission Bay in San Leandro.">
+  <section class="oa-hero">
+    <div class="oa-words">
+      <p class="oa-eyebrow">Walks · Dogs · Bay Trail</p>
+      <h1>Out and About</h1>
+      <p class="lede">Good places to walk, sit, watch birds and take the dog, all a short trip from Mission Bay.</p>
+      <ul class="oa-jump">
+        {groups.map((g) => <li><a href={`#${g.name.toLowerCase().replaceAll(' ', '-')}`}>{g.name}</a></li>)}
+      </ul>
+    </div>
+    <figure>
+      <img src="/photos/marsh-timbers.jpg" width="1080" height="1440" alt="Weathered timbers lying in still blue water at the edge of the marsh, with the bay and hills beyond" fetchpriority="high" />
+      <figcaption>Old timbers at the edge of the marsh. Photo: Alexandra McKeever</figcaption>
+    </figure>
+  </section>
+
+  <aside class="callout" aria-label="Before you go">
+    <p><strong>Check the tide first.</strong> Low parts of the shoreline can flood during very high tides and storms. See our <a href="/articles/king-tides-coastal-flood-watch-december-2026/">king tides article</a>. Bring water, and tell someone where you are going.</p>
+  </aside>
+
+  {groups.map((g) => (
+    <section class="oa-group" aria-labelledby={g.name.toLowerCase().replaceAll(' ', '-')}>
+      <header>
+        <h2 id={g.name.toLowerCase().replaceAll(' ', '-')}>{g.name}</h2>
+        <p>{g.intro}</p>
+      </header>
+      <div class="oa-places">
+        {places.filter((p) => p.group === g.name).map((p) => (
+          <article>
+            <h3>{p.name}</h3>
+            <p class="oa-address">{p.address}</p>
+            <p>{p.text}</p>
+            {p.facts.length > 0 && <ul class="oa-facts">{p.facts.map((f) => <li>{f}</li>)}</ul>}
+            {p.note && <p class="oa-note"><strong>Good to know:</strong> {p.note}</p>}
+            <p class="oa-links">
+              {!noDirections.includes(p.name) && <a href={directions(p.name === 'Hayward Regional Shoreline' ? 'Hayward Regional Shoreline Grant Avenue San Lorenzo CA' : `${p.name}, ${p.address.endsWith('San Lorenzo') ? 'San Lorenzo' : 'San Leandro'} CA`)} rel="noopener">Directions<span class="sr-only"> to {p.name}</span></a>}
+              {p.map && <a href={p.map} rel="noopener">Trail map<span class="sr-only"> of {p.name}</span></a>}
+              <a href={p.link} rel="noopener">{p.linkText}<span class="sr-only">, {p.name}</span></a>
+            </p>
+          </article>
+        ))}
+      </div>
+    </section>
+  ))}
+
+  <figure class="oa-wide">
+    <img src="/photos/pond-pavilion.jpg" width="1080" height="1440" alt="A pavilion reflected in a calm pond, seen along a boardwalk railing under a cloudy sky" loading="lazy" decoding="async" />
+    <figcaption>The pond pavilion. Photo: Alexandra McKeever</figcaption>
+  </figure>
+
+  <section class="oa-end">
+    <h2>Know a good walk?</h2>
+    <p>Tell us about a favorite bench, a flat route or a place your dog loves, and we may add it here. Hours and rules can change, so follow the signs when you arrive.</p>
+    <a class="button dark" href="/contact/">Contact the editor</a>
+  </section>
+</Base>
+
+<style>
+  .oa-hero { display: grid; grid-template-columns: 1.1fr 1fr; gap: 3rem; align-items: end; margin-bottom: 2.5rem; }
+  .oa-hero h1 { font-size: clamp(2.8rem, 7vw, 4.6rem); line-height: 1; }
+  .oa-eyebrow { font-family: var(--label); font-size: 0.85rem; letter-spacing: 0.08em; color: var(--gold-ink); margin: 0 0 0.75rem; }
+  figure { margin: 0; }
+  figure img { display: block; width: 100%; height: auto; }
+  figcaption { font-size: 0.9rem; font-style: italic; color: var(--muted); margin-top: 0.5rem; }
+  .oa-hero img { aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 80%; }
+  .oa-jump { list-style: none; margin: 1.5rem 0 0; padding: 0; border-top: 1px solid var(--line); }
+  .oa-jump a { display: block; padding: 0.7rem 0; border-bottom: 1px solid var(--line); color: var(--navy); text-decoration: none; font-family: var(--display); font-size: 1.4rem; font-weight: 700; }
+  .oa-jump a:hover { color: var(--gold-ink); }
+  .oa-group { display: grid; grid-template-columns: 1fr 2.4fr; gap: 0.5rem 3rem; padding: 2.25rem 0 0.75rem; border-top: 1px solid var(--navy); margin-top: 1.5rem; }
+  .oa-group h2 { margin: 0; padding: 0; border: 0; scroll-margin-top: 1rem; }
+  .oa-group header p { margin: 0.4rem 0 0; color: var(--muted); }
+  .oa-places article + article { border-top: 1px solid var(--line); padding-top: 1.5rem; margin-top: 1.5rem; }
+  .oa-places p { margin: 0.5rem 0; }
+  .oa-places .oa-address { margin-top: 0; color: var(--gold-ink); font-family: var(--label); font-weight: 600; }
+  .oa-facts { margin: 0.5rem 0; padding-left: 1.2rem; }
+  .oa-note { padding-left: 1rem; border-left: 3px solid var(--gold); }
+  .oa-links { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
+  .oa-links a { padding: 0.5rem 0; }
+  .oa-wide { margin: 3rem 0; }
+  .oa-wide img { aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 48%; }
+  .oa-end { max-width: 40rem; }
+  @media (max-width: 48rem) {
+    .oa-hero, .oa-group { grid-template-columns: 1fr; }
+    .oa-hero { gap: 1.75rem; }
+    .oa-wide img { aspect-ratio: 4 / 3; }
+    .oa-group header { margin-bottom: 1rem; }
+  }
+</style>

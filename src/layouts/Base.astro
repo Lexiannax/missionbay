@@ -23,6 +23,7 @@ const nav = [
   { href: '/articles/', label: 'Mission Bay News' },
   { href: '/news/', label: 'Local News' },
   { href: '/events/', label: 'Events' },
+  { href: '/out-and-about/', label: 'Out & About' },
   { href: '/newsletter/', label: 'Newsletter' },
   { href: '/residents/', label: 'Residents' },
   { href: '/resources/', label: 'Resources' },
@@ -84,10 +85,7 @@ const ogImage = image ? new URL(image, Astro.site).href : undefined;
           <div class="lang notranslate" role="group" aria-label="Language">
             <button type="button" data-lang="" aria-pressed="true" lang="en">English</button>
             <button type="button" data-lang="es" aria-pressed="false" lang="es">Español</button>
-            <button type="button" data-lang="zh-TW" aria-pressed="false" lang="zh-Hant">繁體中文</button>
-            <button type="button" data-lang="zh-CN" aria-pressed="false" lang="zh-Hans">简体中文</button>
-            <button type="button" data-lang="tl" aria-pressed="false" lang="tl">Tagalog</button>
-            <button type="button" data-lang="vi" aria-pressed="false" lang="vi">Tiếng Việt</button>
+            <button type="button" data-lang="zh-TW" aria-pressed="false" lang="zh-Hant">中文</button>
           </div>
           <div class="text-size" role="group" aria-label="Text size">
             <span>Text size</span>
@@ -168,7 +166,8 @@ const ogImage = image ? new URL(image, Astro.site).href : undefined;
       })();
     </script>
     <script is:inline>
-      // Translation (Spanish, Chinese, Tagalog, Vietnamese). Google's translator is loaded only after a visitor picks a language.
+      // Translation: English, Spanish and Chinese buttons. The other codes stay valid for visitors who already chose them.
+      // Google's translator is loaded only after a visitor picks a language.
       (function () {
         var m = /(?:^|;\s*)googtrans=\/en\/(zh-TW|zh-CN|es|tl|vi)(?:;|$)/.exec(document.cookie);
         var current = m ? m[1] : '';

@@ -1,5 +1,21 @@
 [
   {
+    "slug": "marsh-timbers",
+    "alt": "Weathered timbers lying in still blue water at the edge of the marsh, with the bay and hills beyond",
+    "w": 540,
+    "h": 720,
+    "bw": 1080,
+    "bh": 1440
+  },
+  {
+    "slug": "pond-pavilion",
+    "alt": "A pavilion reflected in a calm pond, seen along a boardwalk railing under a cloudy sky",
+    "w": 540,
+    "h": 720,
+    "bw": 1080,
+    "bh": 1440
+  },
+  {
     "slug": "dahlias-orange",
     "alt": "Bright orange and red dahlias in bloom",
     "w": 720,

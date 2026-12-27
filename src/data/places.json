@@ -1,0 +1,68 @@
+[
+  {
+    "name": "Marina Dog Park",
+    "group": "With your dog",
+    "address": "14001 Monarch Bay Drive, San Leandro",
+    "text": "The city's dog park at the marina, inside Marina Park. Check the sign at the gate for hours and rules before you let your dog off the leash.",
+    "facts": ["Parks office: 510-577-3448"],
+    "note": "Do not use the golf course or boat launch lots. The city does not allow Marina Park visitors to park there.",
+    "link": "https://www.sanleandro.org/379/Parks",
+    "linkText": "City parks page"
+  },
+  {
+    "name": "San Lorenzo Community Park",
+    "group": "With your dog",
+    "address": "1970 Via Buena Vista, San Lorenzo",
+    "text": "A large neighborhood park with a duck pond to stroll around, sports fields and its own dog park. Run by the Hayward Area Recreation and Park District.",
+    "facts": [],
+    "link": "https://www.haywardrec.org/1966",
+    "linkText": "Park district page"
+  },
+  {
+    "name": "Hayward Regional Shoreline",
+    "group": "On the Bay Trail",
+    "address": "Grant Avenue staging area, San Lorenzo",
+    "text": "About five miles of wide gravel trail beside the marsh, good for birds and big skies. From the San Lorenzo Creek bridge it is 2.25 miles north on the Bay Trail to the San Leandro Marina.",
+    "facts": ["Open 5 am to 10 pm unless posted", "Free parking", "Benches, but no picnic tables"],
+    "note": "Dogs are not allowed south of the West Winton Avenue flood control channel, to protect wildlife. Keep dogs leashed near entrances and parking lots.",
+    "link": "https://ebparks.org/parks/hayward",
+    "linkText": "Park page",
+    "map": "https://ebparks.org/maps/hayward"
+  },
+  {
+    "name": "Oyster Bay Regional Shoreline",
+    "group": "On the Bay Trail",
+    "address": "1600 Neptune Drive, San Leandro",
+    "text": "About two miles of flat, paved trail with wide views of the bay.",
+    "facts": ["Open 5 am to 10 pm unless posted", "Free parking", "No fee for dogs, leashed in developed areas"],
+    "link": "https://ebparks.org/parks/oyster_bay/default.htm",
+    "linkText": "Park page"
+  },
+  {
+    "name": "Lake Chabot Regional Park",
+    "group": "A longer outing",
+    "address": "Lake Chabot Marina, off Lake Chabot Road",
+    "text": "Hills, trees and a lake for a day away from the shoreline. From I-580, take Fairmont Drive uphill to the marina entrance at the bottom of the hill on the other side.",
+    "facts": ["Parking fee at the marina", "Park district: 1-888-327-2757"],
+    "link": "https://www.nps.gov/juba/planyourvisit/upload/Anthony-LakeChabot-2023-06_508.pdf",
+    "linkText": "Park brochure (PDF)"
+  },
+  {
+    "name": "Stenzel Park",
+    "group": "Close to home",
+    "address": "15300 Wicks Boulevard, San Leandro",
+    "text": "A city park on our own street, for a short outing.",
+    "facts": ["Parks office: 510-577-3448"],
+    "link": "https://www.sanleandro.org/379/Parks",
+    "linkText": "City parks page"
+  },
+  {
+    "name": "Here at Mission Bay",
+    "group": "Close to home",
+    "address": "The clubhouse",
+    "text": "The pond and koi, the pool, and clubhouse activities through the month. The calendar lists what is on.",
+    "facts": [],
+    "link": "/events/",
+    "linkText": "See the calendar"
+  }
+]
