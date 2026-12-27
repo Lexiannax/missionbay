@@ -83,6 +83,7 @@
   },
   {
     "group": "Food and meals",
+    "id": "meals",
     "note": "Most programs serve seniors 60 and over. Some need registration or income qualification. Call first, because schedules change.",
     "items": [
       { "name": "Spectrum Senior Meals, hot lunch at the Senior Center", "note": "Calls Monday to Friday, 8:30 am to 5 pm. Closed Dec 24, Dec 25 and Jan 1.", "phone": "(510) 881-0300", "url": "https://spectrumcs.org" },
@@ -100,6 +101,7 @@
   },
   {
     "group": "Getting around",
+    "id": "rides",
     "note": "The free FLEX Shuttle stops at Mission Bay on Mondays, Tuesdays and Thursdays, about 43 minutes past each hour, 8:30 am to 5:30 pm. It goes to the Marina Community Center, Walmart and FoodMaxx on Hesperian, Bay Fair BART, Bayfair Center (Target) and the Senior Center.",
     "items": [
       { "name": "FLEX RIDES sign-up, City of San Leandro", "note": "Free shuttle for San Leandro residents 50 and over or paratransit certified. Bring photo ID and proof of address. On Demand low-cost Uber rides, 24 hours, for members 70 and over.", "phone": "(510) 577-7985" },
