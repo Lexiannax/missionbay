@@ -256,7 +256,7 @@ export const TOPICS = [
   {
     id: 'appeals', kw: ['appeal*', 'decision*', 'hearing*', 'capital improvement*', 'fair return', 'sound wall', 'bayshore', 'apelacion*', 'audiencia*', 'muro', '上訴', '上诉', '裁決', '裁决', '聽證', '听证'],
     answer: T(
-      `The Your Rights page summarizes two 2023 rent review decisions, one for Mission Bay (the sound wall) and one for Bayshore Commons, with links to the full decisions as PDFs.`,
+      `The Your Rights page explains which San Leandro rent program covers mobilehome owners (Chapter 4-39, not the renters' Rent Review Board) and summarizes two 2023 decisions, one for Mission Bay (the sound wall) and one for Bayshore Commons, with links to the full decisions as PDFs.`,
       `La página Sus Derechos resume dos decisiones de 2023 sobre revisión de rentas, una de Mission Bay (el muro) y una de Bayshore Commons, con enlaces a las decisiones completas en PDF.`,
       `「您的權利」頁面摘要介紹了 2023 年的兩項租金審查裁決，一項是 Mission Bay（隔音牆），一項是 Bayshore Commons，並附有完整裁決的 PDF 連結。`,
       `“您的权利”页面摘要介绍了 2023 年的两项租金审查裁决，一项是 Mission Bay（隔音墙），一项是 Bayshore Commons，并附有完整裁决的 PDF 链接。`

@@ -1,25 +1,43 @@
 ---
-title: Your Rights Under San Leandro's RSO
-description: What the Rent Stabilization Ordinance means for Mission Bay residents.
+title: Your Rights as a Mobilehome Owner in San Leandro
+description: What San Leandro's Mobilehome Space Rent Stabilization Ordinance (Chapter 4-39) means for Mission Bay homeowners, and how it differs from the programs for renters.
 ---
 
-**2026 rent increase cap: 2.2%.** The City's 2026 notice sets the allowable space rent increase at 2.2%, based on the 2025 Bay Area consumer price index. Rent can go up only once in any 12 months, and management must give you 90 days' written notice. Since January 1, 2025, long-term leases are covered too (state law AB 2782), so a lease cannot raise your rent by more than the cap. Source: [City of San Leandro 2026 Notice of Allowable Space Rent Increase](https://www.sanleandro.org/DocumentCenter/View/12041/Annual-Notice-of-Allowable-Rent-Increase--Aviso-de-Aumento-Permitido).
+## Which rent rules are yours?
 
-## Key rules every Mission Bay resident should know
+San Leandro has three different rent programs, and they are easy to mix up. Most Mission Bay residents own their home and rent the space under it. That makes you a **mobilehome owner**, and the rules on this page apply to you.
+
+| If you... | Your program | What it does |
+|---|---|---|
+| **Own your mobilehome and rent the space** (most Mission Bay residents) | **Mobilehome Space Rent Stabilization Ordinance**, City Code Chapter 4-39 | Caps space rent increases each year. Special increases need City approval by a Rent Review Officer. |
+| **Rent an apartment, or rent a mobilehome from its owner** | **Rent Review Program**, Chapter 4-32, with hearings before the Rent Review Board | Mediation and non-binding hearings for increases over 7%, or more than one increase in 12 months. **Owner-occupied mobilehomes are not eligible.** |
+| **Rent an apartment** | **Rent Stabilization**, Chapter 4-46, adopted February 2, 2026 | A separate cap for apartment renters. It does not cover mobilehome space rent. |
+
+So if a neighbor tells you "rent review is only for renters," they are right about the **Rent Review Board**. But that does not leave homeowners without protection. Your protection is Chapter 4-39, explained below. The same City Housing Division answers questions about all three at **510-577-6006** or housing@sanleandro.org, so say "mobilehome space rent" when you call.
+
+Sources: [City Rent Review Program page](https://www.sanleandro.org/317/Rent-Review-Program) (lists "owner-occupied mobile home unit" as not eligible), [City Mobilehome Rent Stabilization FAQ, 2025 update](https://www.sanleandro.org/DocumentCenter/View/12044/Mobilehome-Rent-Stabilization-FAQ-), [Chapter 4-39 text](https://ecode360.com/44071030), [City Rent Program page](https://www.sanleandro.org/1483/Rent-Program).
+
+## Your 2026 space rent cap
+
+**2026 space rent increase cap: 2.2%.** Each year the cap is 4% or the change in the consumer price index, whichever is lower. The City's 2026 notice sets the allowable space rent increase at 2.2%, based on the 2025 Bay Area consumer price index. Rent can go up only once in any 12 months, and management must give you 90 days' written notice. Since January 1, 2025, long-term leases are covered too (state law AB 2782), so a lease cannot raise your rent by more than the cap. Source: [City of San Leandro 2026 Notice of Allowable Space Rent Increase](https://www.sanleandro.org/DocumentCenter/View/12041/Annual-Notice-of-Allowable-Rent-Increase--Aviso-de-Aumento-Permitido).
+
+## Key rules every Mission Bay homeowner should know
 
 - Management must give **90 days' written notice** before any rent increase.
 - **Capital improvements** (pool repairs, wall work and the like) need city approval before they can be added to your rent.
-- If you think your rent was raised more than the rules allow, you can ask the City's rent program about filing a petition: **510-577-6006**.
+- If services are cut, homeowners can ask the Rent Review Officer for a **rent reduction**. Ask the City Housing Division how: **510-577-6006**.
+- If a Rent Review Officer decision goes against residents, homeowners have **30 days** to appeal, and **at least 25% of the affected homeowners** in the park must sign the appeal.
+- The City's FAQ says a homeowner may refuse to pay the part of a rent increase that is over the legal maximum, and the City recommends talking to a lawyer first.
 
 ## How to work out a 2.2% increase
 
 Multiply your current space rent by 0.022. For example, on a $1,000 rent the most it can rise is $22.00, to $1,022.00. On $1,200 it is $26.40, and on $1,500 it is $33.00.
 
-## How rent review works for mobile home parks in San Leandro
+## How a special rent increase works under Chapter 4-39
 
 San Leandro's Mobilehome Space Rent Stabilization Ordinance is Chapter 4-39 of the city's municipal code. When a park owner wants more than the yearly cap allows, the owner has to ask the city and prove the case. These steps come from two real decisions, linked below.
 
-1. **The park owner files a petition with the city.** A city Rent Review Officer reviews it and decides. The officer can send it back as incomplete, approve it, or deny it.
+1. **The park owner files a petition with the city.** A city Rent Review Officer (the Community Development Director or a designee, not the Rent Review Board) reviews it in writing and decides. The officer can send it back as incomplete, approve it, or deny it.
 2. **Residents can object.** In both cases below, residents filed objections and were represented by legal aid lawyers.
 3. **Either side can appeal.** A hearing officer then holds a new hearing, called "de novo," and decides the case fresh. Witnesses testify under oath, and each side can bring experts.
 4. **The park owner carries the burden of proof.** The ordinance says the owner must prove each part of the request with evidence.
@@ -40,7 +58,8 @@ In both cases the result depended on what each side put into evidence.
 
 ## Need help?
 
-- **To dispute a charge:** call the City of San Leandro at **510-577-6006** or visit [sanleandro.org](https://www.sanleandro.org).
-- **Free tenant counseling:** ECHO Housing at **510-581-9380**.
+- **To ask about or dispute a space rent charge:** City Housing Division, **510-577-6006**, housing@sanleandro.org. Say it is about mobilehome space rent under Chapter 4-39.
+- **Free counseling:** ECHO Housing, **510-581-9380**. ECHO mainly serves renters, so ask whether they can help with a mobilehome space rent question.
+- **State help for mobilehome owners:** California HCD Mobilehome Residency Law Protection Program, **800-952-8356**.
 
 More organizations are listed on the [Resources page](/resources/). This page is general information, not legal advice.
