@@ -22,6 +22,10 @@ const updated = generatedAt
     {updated && <span> Last updated {updated}.</span>}
   </p>
 
+  <aside class="callout" aria-label="Our local newspaper">
+    <p><strong>Our local paper:</strong> the <a href="http://sanleandrotimes.com/" rel="noopener">San Leandro Times</a> comes out every Thursday, and its website shows a recent front page. It is an independent newspaper and is not part of Mission Bay News.</p>
+  </aside>
+
   {categories.length > 1 && (
     <nav class="news-filters" aria-label="Jump to a topic">
       {categories.map((c) => <a href={`#${slug(c)}`}>{c}</a>)}
