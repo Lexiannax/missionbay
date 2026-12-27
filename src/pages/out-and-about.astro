@@ -6,7 +6,14 @@ const groups = [
   { name: 'Close to home', intro: 'No car needed.' },
   { name: 'With your dog', intro: 'Two dog parks nearby.' },
   { name: 'On the Bay Trail', intro: 'Flat walking by the water.' },
+  { name: 'Alameda and Oakland', intro: 'North along the bay.' },
   { name: 'A longer outing', intro: 'For a day in the hills.' },
+];
+const base = 'https://mtc.ca.gov/operations/regional-trails-parks/san-francisco-bay-trail/map-numbers/';
+const maps = [
+  { area: 'Hayward to San Leandro', text: 'The marsh trail south of us. The full map runs down to Newark.', href: `${base}map-8-newark-san-leandro`, label: 'Bay Trail Map 8' },
+  { area: 'San Leandro to Alameda', text: 'From the San Leandro Marina north past Oyster Bay to Bay Farm Island.', href: `${base}map-9-san-leandro-alameda`, label: 'Bay Trail Map 9' },
+  { area: 'Alameda and Oakland', text: 'The island and the Oakland waterfront.', href: `${base}map-10-alameda-oakland`, label: 'Bay Trail Map 10' },
 ];
 const directions = (address: string) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address)}`;
 const noDirections = ['Here at Mission Bay'];
@@ -19,6 +26,7 @@ const noDirections = ['Here at Mission Bay'];
       <h1>Out and About</h1>
       <p class="lede">Good places to walk, sit, watch birds and take the dog, all a short trip from Mission Bay.</p>
       <ul class="oa-jump">
+        <li><a href="#trail-maps">Trail maps</a></li>
         {groups.map((g) => <li><a href={`#${g.name.toLowerCase().replaceAll(' ', '-')}`}>{g.name}</a></li>)}
       </ul>
     </div>
@@ -47,7 +55,7 @@ const noDirections = ['Here at Mission Bay'];
             {p.facts.length > 0 && <ul class="oa-facts">{p.facts.map((f) => <li>{f}</li>)}</ul>}
             {p.note && <p class="oa-note"><strong>Good to know:</strong> {p.note}</p>}
             <p class="oa-links">
-              {!noDirections.includes(p.name) && <a href={directions(p.name === 'Hayward Regional Shoreline' ? 'Hayward Regional Shoreline Grant Avenue San Lorenzo CA' : `${p.name}, ${p.address.endsWith('San Lorenzo') ? 'San Lorenzo' : 'San Leandro'} CA`)} rel="noopener">Directions<span class="sr-only"> to {p.name}</span></a>}
+              {!noDirections.includes(p.name) && <a href={directions(p.name === 'Hayward Regional Shoreline' ? 'Hayward Regional Shoreline Grant Avenue San Lorenzo CA' : p.name === 'Lake Chabot Regional Park' ? 'Lake Chabot Marina, Castro Valley CA' : `${p.name}, ${p.address.split(', ').pop()} CA`)} rel="noopener">Directions<span class="sr-only"> to {p.name}</span></a>}
               {p.map && <a href={p.map} rel="noopener">Trail map<span class="sr-only"> of {p.name}</span></a>}
               <a href={p.link} rel="noopener">{p.linkText}<span class="sr-only">, {p.name}</span></a>
             </p>
@@ -56,6 +64,20 @@ const noDirections = ['Here at Mission Bay'];
       </div>
     </section>
   ))}
+
+  <section class="oa-group" aria-labelledby="trail-maps">
+    <header>
+      <h2 id="trail-maps">Trail maps</h2>
+      <p>Official Bay Trail maps, free to view.</p>
+    </header>
+    <ul class="oa-maps">
+      {maps.map((m) => (
+        <li>
+          <a href={m.href} rel="noopener"><strong>{m.area}</strong><span>{m.text}</span><em>Open {m.label} →</em></a>
+        </li>
+      ))}
+    </ul>
+  </section>
 
   <figure class="oa-wide">
     <img src="/photos/pond-pavilion.jpg" width="1080" height="1440" alt="A pavilion reflected in a calm pond, seen along a boardwalk railing under a cloudy sky" loading="lazy" decoding="async" />
@@ -90,6 +112,13 @@ const noDirections = ['Here at Mission Bay'];
   .oa-note { padding-left: 1rem; border-left: 3px solid var(--gold); }
   .oa-links { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
   .oa-links a { padding: 0.5rem 0; }
+  .oa-maps { list-style: none; margin: 0; padding: 0; }
+  .oa-maps li + li { border-top: 1px solid var(--line); }
+  .oa-maps a { display: block; padding: 1rem 0; color: var(--ink); text-decoration: none; }
+  .oa-maps li:first-child a { padding-top: 0; }
+  .oa-maps strong { display: block; font-family: var(--display); font-size: 1.45rem; line-height: 1.2; color: var(--navy); }
+  .oa-maps span { display: block; }
+  .oa-maps em { font-style: normal; color: var(--link); text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 0.18em; }
   .oa-wide { margin: 3rem 0; }
   .oa-wide img { aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 48%; }
   .oa-end { max-width: 40rem; }
