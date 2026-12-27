@@ -160,6 +160,15 @@ const icons: Record<string, string> = {
     <p class="around-credit">Photos by Alexandra McKeever. <a href="/photos/">See all photos and the Plants Story video →</a></p>
   </section>
 
+  <section class="outing">
+    <a class="outing-img" href="/out-and-about/" tabindex="-1" aria-hidden="true"><img src="/photos/marsh-timbers.jpg" alt="" width="1080" height="1440" loading="lazy" decoding="async" /></a>
+    <div>
+      <h2>Out and About</h2>
+      <p>The Bay Trail, two dog parks, a pond to stroll around and a lake in the hills. Good places to walk near Mission Bay, with parking, rules and directions.</p>
+      <a class="button dark" href="/out-and-about/">Find a walk</a>
+    </div>
+  </section>
+
   <section class="spotlight" aria-labelledby="spotlight-h">
     <div class="spot-art" aria-hidden="true">
       <svg viewBox="0 0 120 120" width="120" height="120" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
@@ -309,34 +318,25 @@ const icons: Record<string, string> = {
   .glance li { border-left-color: rgba(212,175,55,0.35); }
   .glance strong { color: var(--gold); font-size: 2.8rem; }
   .glance span { color: #fff; }
-  .week-days > li.c0 { background: var(--teal); } .week-days > li.c1 { background: var(--coral); } .week-days > li.c2 { background: var(--plum); } .week-days > li.c3 { background: var(--sage); } .week-days > li.c4 { background: var(--sky); }
-  .week-days > li .day, .week-days > li .day strong { color: #fff; }
-  .week-days > li.today-card { background: var(--gold); color: var(--navy); }
-  .week-days > li.today-card .day, .week-days > li.today-card .day strong { color: var(--navy); }
-  .week-days > li.today-card ul li { border-top-color: rgba(19,32,58,0.25); }
-  .week-days ul li { border-top-color: rgba(255,255,255,0.3); }
   .week-days > li.quiet .day, .week-days > li.quiet .day strong { color: var(--gold-ink); }
-  .guide-tiles a { border: 0; color: #fff; }
-  .guide-tiles svg { color: #fff; }
-  .guide-tiles strong { color: #fff; }
-  .guide-tiles span { color: rgba(255,255,255,0.88); }
-  .guide-tiles .t-teal a { background: var(--teal); } .guide-tiles .t-plum a { background: var(--plum); } .guide-tiles .t-coral a { background: var(--coral); }
-  .guide-tiles .t-sage a { background: var(--sage); } .guide-tiles .t-sky a { background: var(--sky); }
-  .guide-tiles .t-gold a { background: var(--gold); color: var(--navy); } .guide-tiles .t-gold strong, .guide-tiles .t-gold svg, .guide-tiles .t-gold span { color: var(--navy); }
-  .guide-tiles a:hover { filter: brightness(1.1); transform: translateY(-2px); }
-  .guide-tiles a { transition: transform 0.2s, filter 0.2s; }
-  .spotlight { display: grid; grid-template-columns: auto 1fr; gap: 1.75rem; align-items: center; margin: 3rem 0 0; padding: 2rem; background: #fbe9e3; border-left: 8px solid var(--coral); }
+  .spotlight { display: grid; grid-template-columns: auto 1fr; gap: 1.75rem; align-items: center; margin: 3rem 0 0; padding: 2rem; background: #f7f3e6; }
   .spotlight h2 { margin: 0.1rem 0 0.6rem; border: 0; padding: 0; }
-  .spotlight .band-label { color: var(--coral); margin: 0; }
-  .spot-art { color: var(--coral); }
-  .join { background: var(--teal); border: 0; color: #fff; }
+  .spotlight .band-label { color: var(--gold-ink); margin: 0; }
+  .spot-art { color: var(--gold-ink); }
+  .join { background: var(--navy); border: 0; color: #fff; }
   .join .band-title { color: #fff; }
-  .join .button.dark { background: #fff; color: var(--teal); border-color: #fff; }
+  .join .button.dark { background: #fff; color: var(--navy); border-color: #fff; }
   .stories h2, .week h2, .life h2, .guides h2 { border-bottom: 0; position: relative; padding-bottom: 0.6rem; }
-  .stories h2::after, .week h2::after, .life h2::after, .guides h2::after { content: ''; position: absolute; left: 0; bottom: 0; width: 5rem; height: 5px; background: linear-gradient(90deg, var(--teal) 0 25%, var(--coral) 25% 50%, var(--gold) 50% 75%, var(--plum) 75%); }
+  .stories h2::after, .week h2::after, .life h2::after, .guides h2::after { content: ''; position: absolute; left: 0; bottom: 0; width: 4rem; height: 3px; background: var(--gold); }
   .feature { border: 0; box-shadow: 0 10px 30px rgba(19,32,58,0.12); }
 
+  .outing { display: grid; grid-template-columns: 1.2fr 1fr; align-items: center; gap: 2.5rem; margin: 3.5rem 0 0; }
+  .outing-img img { display: block; width: 100%; height: auto; aspect-ratio: 5 / 4; object-fit: cover; object-position: 50% 62%; }
+  .outing h2 { margin: 0 0 0.75rem; padding: 0; border: 0; font-size: 2.6rem; }
+  .outing p { margin: 0 0 1.25rem; }
+
   @media (max-width: 48rem) {
+    .outing { grid-template-columns: 1fr; gap: 1.25rem; }
     .spotlight { grid-template-columns: 1fr; padding: 1.5rem; text-align: left; }
     .splash { min-height: 34rem; }
     .ribbon { flex-wrap: wrap; gap: 0.5rem 0.75rem; }

@@ -65,7 +65,7 @@ h3 { font-size: 1.45rem; margin: 0 0 0.35rem; }
 }
 .utility a { color: var(--navy); text-decoration: none; letter-spacing: 0.12em; text-transform: uppercase; padding: 0.4rem 0; display: inline-block; }
 .utility a:hover { color: var(--gold-ink); }
-.utility-links { display: flex; gap: 1.5rem; }
+.utility-links { display: flex; flex-wrap: wrap; gap: 0 1.5rem; }
 
 .text-size { display: flex; align-items: center; gap: 0.4rem; letter-spacing: 0.1em; text-transform: uppercase; }
 .text-size button {
@@ -287,7 +287,7 @@ tr.home td, tr.home th { background: var(--alert-bg); }
 }
 
 /* Category colors: one solid color per section, white text (all at least 4.5:1). */
-:root { --teal: #0f6e74; --coral: #b8432a; --sage: #4f6f40; --plum: #6b3f69; --sky: #23609f; }
+:root { --teal: #23565c; --coral: #8a4632; --sage: #50604a; --plum: #57425f; --sky: #2f5478; }
 .tag[data-cat] { color: #fff; border-color: transparent; background: var(--navy); }
 .tag[data-cat="Health & Safety"] { background: var(--teal); }
 .tag[data-cat="Community"] { background: var(--coral); }
@@ -298,7 +298,7 @@ tr.home td, tr.home th { background: var(--alert-bg); }
 
 /* Language buttons wrap into rows on small screens */
 .lang { flex-wrap: wrap; }
-@media (max-width: 48rem) { .lang button { flex: 1 1 30%; } }
+@media (max-width: 48rem) { .lang button { flex: 1; } }
 .text-size .contrast-toggle { min-width: auto; padding: 0 0.7rem; letter-spacing: 0.08em; }
 .footer-hoh { max-width: 40rem; margin-left: auto !important; margin-right: auto !important; }
 
