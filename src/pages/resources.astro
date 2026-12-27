@@ -10,6 +10,18 @@ const isExternal = (u) => /^https?:/.test(u);
 <Base title="Resources" description="Phone numbers, agencies, emergency preparedness and disaster resources for Mission Bay residents.">
   <h1>Resources &amp; Contacts</h1>
   <p class="lede">Who to call for help with rent, repairs, legal questions and park issues, plus emergency preparedness and disaster resources.</p>
+  <section class="stay-home" id="stay-home" aria-labelledby="stay-home-title">
+    <h2 id="stay-home-title">Help staying in your home</h2>
+    <p>Tap what you need.</p>
+    <ul>
+      <li><a href="#repairs"><strong>Home repairs</strong> Furnace, water heater, ramps, grab bars</a></li>
+      <li><a href="#bills"><strong>Help paying bills</strong> Medicare, PG&amp;E, phone</a></li>
+      <li><a href="#ihss"><strong>A caregiver at home</strong> In-Home Supportive Services (IHSS)</a></li>
+      <li><a href="#meals"><strong>Food and meals</strong> Delivered meals and pantries</a></li>
+      <li><a href="#rides"><strong>Rides</strong> Shuttle, paratransit, medical trips</a></li>
+    </ul>
+  </section>
+
   <p><a href="#disaster"><strong>Jump to Disaster and Emergency Resources:</strong> alerts, plans, warming centers, winter shelter and in-home care (IHSS)</a></p>
   <p><a href="#seniors"><strong>Jump to the Senior Resource Guide:</strong> emergency, health, food, rides and more phone numbers</a></p>
 
@@ -33,10 +45,10 @@ const isExternal = (u) => /^https?:/.test(u);
     <h2>Disaster and Emergency Resources</h2>
     <p class="lede">Official alerts, preparedness guides, warming and winter shelter, and in-home care. In an emergency, call 9-1-1. Tap a number to call it from your phone.</p>
     <nav class="senior-jump" aria-label="Disaster resource sections">
-      {disaster.map((g, i) => <a href={`#disaster-${i}`}>{g.group}</a>)}
+      {disaster.map((g, i) => <a href={`#${g.id ?? `disaster-${i}`}`}>{g.group}</a>)}
     </nav>
     {disaster.map((g, i) => (
-      <div class="senior-group" id={`disaster-${i}`}>
+      <div class="senior-group" id={g.id ?? `disaster-${i}`}>
         <h3>{g.group}</h3>
         {g.note && <p class="senior-note">{g.note}</p>}
         <ul class="senior-list">
@@ -84,6 +96,14 @@ const isExternal = (u) => /^https?:/.test(u);
 </Base>
 
 <style>
+  .stay-home { background: var(--alert-bg); border-left: 6px solid var(--gold); padding: 1.1rem 1.4rem 1.4rem; margin: 1.75rem 0; scroll-margin-top: 1rem; }
+  .stay-home h2 { margin: 0 0 0.25rem; }
+  .stay-home p { margin: 0 0 0.75rem; }
+  .stay-home ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.6rem; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); }
+  .stay-home li { margin: 0; }
+  .stay-home a { display: block; height: 100%; padding: 0.8rem 1rem; background: var(--navy); color: var(--ivory); text-decoration: none; }
+  .stay-home a:hover, .stay-home a:focus-visible { text-decoration: underline; }
+  .stay-home a strong { display: block; font-size: 1.2rem; }
   .senior-guide { margin-top: 2.5rem; scroll-margin-top: 1rem; }
   .senior-jump { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; margin: 1rem 0 1.5rem; font-size: 1.1rem; }
   .senior-group { margin: 1.75rem 0; scroll-margin-top: 1rem; }

@@ -107,6 +107,7 @@
   },
   {
     "group": "In-Home Supportive Services (IHSS)",
+    "id": "ihss",
     "note": "IHSS pays a caregiver to help eligible older, blind or disabled people stay safely in their own homes. It is a state program run by Alameda County.",
     "items": [
       {

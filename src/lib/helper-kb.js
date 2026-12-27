@@ -29,6 +29,7 @@ export const UI = {
     `答案，尤其是翻譯，可能有錯誤。任何錯誤都不是故意的。如果您發現錯誤，請寄信至 missionbaynews@gmail.com 告訴我們，我們會更正。`,
     `答案，尤其是翻译，可能有错误。任何错误都不是故意的。如果您发现错误，请寄信至 missionbaynews@gmail.com 告诉我们，我们会更正。`
   ),
+  short: T('Answers may contain mistakes.', 'Puede haber errores.', '答案可能有錯誤。', '答案可能有错误。'),
   report: T('Report a mistake', 'Informar de un error', '回報錯誤', '回报错误'),
   reportSubject: T('Bay Buddy mistake', 'Error en Bay Buddy', 'Bay Buddy 錯誤', 'Bay Buddy 错误'),
   emergency: T(
@@ -57,21 +58,23 @@ export const UI = {
 
 // Buttons shown at the start. Each points at a topic id below.
 export const QUICK = [
-  { topic: 'emergency', label: T('Emergency help', 'Ayuda de emergencia', '緊急求助', '紧急求助') },
-  { topic: 'plans', label: T('Emergency plans', 'Planes de emergencia', '應急計畫', '应急计划') },
-  { topic: 'rent', label: T('Rent and my rights', 'Renta y mis derechos', '租金與我的權利', '租金与我的权利') },
-  { topic: 'newsletter', label: T('Read the newsletter', 'Leer el boletín', '閱讀通訊', '阅读通讯') },
-  { topic: 'events', label: T('Events and calendar', 'Eventos y calendario', '活動與日曆', '活动与日历') },
-  { topic: 'contact', label: T('Contact the editor', 'Contactar a la editora', '聯絡編輯', '联络编辑') },
+  { topic: 'emergency', label: T('Emergency', 'Emergencia', '緊急求助', '紧急求助') },
+  { topic: 'repairs', label: T('Home repairs', 'Reparaciones', '房屋維修', '房屋维修') },
+  { topic: 'bills', label: T('Help with bills', 'Ayuda con cuentas', '帳單補助', '账单补助') },
+  { topic: 'meals', label: T('Meals', 'Comidas', '餐食', '餐食') },
+  { topic: 'rides', label: T('Rides', 'Transporte', '接送', '接送') },
+  { topic: 'ihss', label: T('Caregiver', 'Cuidador', '居家照顧', '居家照顾') },
+  { topic: 'rent', label: T('Rent', 'Renta', '租金', '租金') },
+  { topic: 'events', label: T('Events', 'Eventos', '活動', '活动') },
 ];
 
 // Words that mean "this might be an emergency". The helper shows the 9-1-1 reminder first.
 export const EMERGENCY_WORDS = [
-  '911', '9-1-1', 'emergency', 'fire', 'smoke', 'gas leak', 'bleeding', 'chest pain', 'heart attack', 'cant breathe',
+  '911', '9-1-1', 'emergency', 'fire', 'smoke', 'gas leak', 'smell gas', 'gas smell', 'smells like gas', 'fell', 'fallen', 'stroke', 'suicide', 'suicidal', 'kill myself', 'want to die', 'bleeding', 'chest pain', 'heart attack', 'cant breathe',
   'cannot breathe', 'not breathing', 'unconscious', 'intruder', 'break in', 'trapped', 'flooding now',
-  'emergencia', 'incendio', 'fuego', 'humo', 'fuga de gas', 'sangrando', 'dolor de pecho', 'ataque al corazon',
+  'emergencia', 'incendio', 'fuego', 'humo', 'fuga de gas', 'huele a gas', 'olor a gas', 'se cayo', 'me cai', 'derrame cerebral', 'suicidio', 'suicidarme', 'sangrando', 'dolor de pecho', 'ataque al corazon',
   'no puedo respirar', 'inconsciente', 'ladron', 'atrapado',
-  '緊急', '紧急', '火災', '火灾', '著火', '着火', '瓦斯外洩', '煤氣', '煤气', '流血', '胸痛', '心臟病', '心脏病',
+  '緊急', '紧急', '火災', '火灾', '著火', '着火', '瓦斯外洩', '煤氣味', '煤气味', '聞到煤氣', '闻到煤气', '煤氣洩漏', '煤气泄漏', '跌倒', '中風', '中风', '自殺', '自杀', '流血', '胸痛', '心臟病', '心脏病',
   '無法呼吸', '无法呼吸', '昏迷', '小偷', '被困',
 ];
 
@@ -125,10 +128,10 @@ const PET = {
 export const greeting = (mascot, lang) =>
   mascot === 'honey'
     ? {
-        en: `Hi, I'm Bay Buddy! I look like Honey Bee, the editor's dog, but I'm really a helper program, not a person or a real dog. I can help you find pages and answer common questions about Mission Bay News. What would you like to know?`,
-        es: `Hola, soy Bay Buddy. Me parezco a Honey Bee, el perro de la editora, pero en realidad soy un programa de ayuda, no una persona ni un perro de verdad. Puedo ayudarle a encontrar páginas y responder preguntas comunes sobre Mission Bay News. ¿Qué desea saber?`,
-        tw: `您好，我是 Bay Buddy！我的樣子像編輯的小狗 Honey Bee，但其實我是一個小幫手程式，不是真人，也不是真的小狗。我可以幫您找網頁，並回答有關 Mission Bay News 的常見問題。您想知道什麼？`,
-        cn: `您好，我是 Bay Buddy！我的样子像编辑的小狗 Honey Bee，但其实我是一个小帮手程序，不是真人，也不是真的小狗。我可以帮您找网页，并回答有关 Mission Bay News 的常见问题。您想知道什么？`,
+        en: `Hi, I'm Bay Buddy! I'm a helper program that looks like Honey Bee, the editor's dog. Tap a button below, or type a few words, like "broken heater" or "ride to the doctor".`,
+        es: `Hola, soy Bay Buddy. Soy un programa de ayuda con la cara de Honey Bee, la mascota de la editora. Toque un botón o escriba unas palabras, como "calefacción rota" o "transporte al médico".`,
+        tw: `您好，我是 Bay Buddy！我是一個小幫手程式，樣子像編輯的小狗 Honey Bee。請點下面的按鈕，或輸入幾個字，例如「暖氣壞了」或「看醫生接送」。`,
+        cn: `您好，我是 Bay Buddy！我是一个小帮手程序，样子像编辑的小狗 Honey Bee。请点下面的按钮，或输入几个字，例如“暖气坏了”或“看医生接送”。`,
       }[lang]
     : {
         en: `Hi, I'm Bay Buddy, ${PET[mascot].en}! I'm really a helper program, not a person. I can help you find pages and answer common questions about Mission Bay News. What would you like to know?`,
@@ -216,7 +219,7 @@ export const TOPICS = [
     links: [L('/emergency-plans/power-outage-plan/', 'Power Outage Plan', 'Plan de Cortes de Luz', '停電計畫', '停电计划')],
   },
   {
-    id: 'heat', kw: ['heat*', 'hot', 'cooling', 'heatstroke', 'calor', 'calurosa', '高溫', '高温', '炎熱', '炎热', '中暑', '酷暑'],
+    id: 'heat', kw: ['heat', 'heatwave*', 'heat wave*', 'too hot', 'hot weather', 'hot day*', 'cooling', 'heatstroke', 'calor', 'calurosa', '高溫', '高温', '炎熱', '炎热', '中暑', '酷暑'],
     answer: T(
       `The Extreme Heat Plan shows the signs of heat illness, how to stay cool, and a twice-a-day check-in plan for older neighbors. The county also lists open cooling centers.`,
       `El Plan de Calor Extremo muestra las señales de enfermedad por calor, cómo mantenerse fresco y un plan de revisión dos veces al día para vecinos mayores. El condado también publica los centros de enfriamiento abiertos.`,
@@ -348,7 +351,128 @@ export const TOPICS = [
     links: [L('/puzzles/', 'Puzzles', 'Rompecabezas', '遊戲', '游戏')],
   },
   {
-    id: 'seniors', kw: ['senior*', 'elder*', 'food', 'pantry', 'meal*', 'hungry', 'groceries', 'ride*', 'bus', 'shuttle*', 'transport*', 'bart', 'paratransit', 'personas mayores', 'adulto mayor', 'adultos mayores', 'anciano*', 'comida*', 'despensa', 'transporte', 'autobus', 'viaje*', '長者', '长者', '老人', '食物', '食品', '交通', '巴士', '接送'],
+    id: 'gas', kw: ['smell gas', 'gas smell', 'gas leak*', 'smells like gas', 'huele a gas', 'olor a gas', 'fuga de gas', '煤氣味', '煤气味', '聞到煤氣', '闻到煤气', '煤氣洩漏', '煤气泄漏', '瓦斯外洩'],
+    answer: T(
+      `If you smell gas, leave right away. Don't touch light switches or use your phone inside. From a safe place outside, call 9-1-1, then PG&E at 1-800-743-5000.`,
+      `Si huele a gas, salga de inmediato. No toque interruptores ni use el teléfono adentro. Desde un lugar seguro afuera, llame al 9-1-1 y luego a PG&E al 1-800-743-5000.`,
+      `如果聞到煤氣味，請立刻離開。不要碰電燈開關，也不要在屋內使用電話。到屋外安全的地方後，先撥打 9-1-1，再致電 PG&E：1-800-743-5000。`,
+      `如果闻到煤气味，请立刻离开。不要碰电灯开关，也不要在屋内使用电话。到屋外安全的地方后，先拨打 9-1-1，再致电 PG&E：1-800-743-5000。`
+    ), links: [],
+  },
+  {
+    id: 'crisis', kw: ['lonely', 'alone', 'depress*', 'sad', 'anxious', 'suicid*', 'kill myself', 'want to die', 'someone to talk to', 'crisis', 'triste', 'deprimid*', 'solo', 'sola', 'suicid*', '孤單', '孤单', '憂鬱', '忧郁', '自殺', '自杀', '難過', '难过'],
+    answer: T(
+      `You don't have to handle this alone. To talk to someone any time, day or night, call or text 988, or call Crisis Support Services at 800-309-2131.`,
+      `No tiene que enfrentar esto en soledad. Para hablar con alguien a cualquier hora, llame o envíe un mensaje al 988, o llame a Crisis Support Services al 800-309-2131.`,
+      `您不必獨自面對。無論白天或夜晚，都可以致電或傳簡訊到 988，或致電 Crisis Support Services：800-309-2131，找人談談。`,
+      `您不必独自面对。无论白天或夜晚，都可以致电或发短信到 988，或致电 Crisis Support Services：800-309-2131，找人谈谈。`
+    ), links: [L('/events/#calendar', 'Clubhouse activities', 'Actividades en el club', '會所活動', '会所活动')],
+  },
+  {
+    id: 'stayhome', kw: ['staying in my home', 'stay in my home', 'staying home', 'stay at home', 'living at home', 'age in place', 'quedarme en mi casa', 'vivir en casa', '留在家', '住在家'],
+    answer: T(
+      `There is help with home repairs, bills, a caregiver at home, meals and rides. This page has a button for each one.`,
+      `Hay ayuda con reparaciones, cuentas, un cuidador en casa, comidas y transporte. Esta página tiene un botón para cada una.`,
+      `您可以獲得房屋維修、帳單、居家照顧、餐食和接送方面的協助。這個頁面為每一項都設有按鈕。`,
+      `您可以获得房屋维修、账单、居家照顾、餐食和接送方面的协助。这个页面为每一项都设有按钮。`
+    ), links: [L('/resources/#stay-home', 'Help staying in your home', 'Ayuda para seguir en su casa', '居家生活協助', '居家生活协助')],
+  },
+  {
+    id: 'repairs', kw: ['repair*', 'fix', 'fixed', 'fixing', 'broken', 'furnace*', 'heater*', 'heating', 'water heater*', 'leak', 'leaks', 'leaking', 'roof*', 'plumb*', 'ramp*', 'grab bar*', 'handrail*', 'railing*', 'steps', 'stairs', 'handyman', 'weatheriz*', 'reparar', 'reparacion*', 'arreglar', 'calefaccion', 'calentador*', 'techo', 'gotera*', 'rampa*', 'escalones', 'roto', 'rota', '維修', '维修', '修理', '壞了', '坏了', '暖氣', '暖气', '熱水器', '热水器', '漏水', '屋頂', '屋顶', '坡道', '扶手'],
+    answer: T(
+      `For a gas furnace or water heater that is broken or unsafe, start with PG&E Energy Savings Assistance: 800-933-9555. It is free if you qualify by income, and it takes mobile homes. For grab bars, rails and ramps, call Rebuilding Together at 510-644-8979 and ask if San Leandro is covered. For bigger repairs, Habitat for Humanity has no-interest mobile home loans: 866-450-4432.`,
+      `Si su calefactor o calentador de agua de gas está roto o no es seguro, empiece con Energy Savings Assistance de PG&E: 800-933-9555. Es gratis si califica por ingresos y acepta casas móviles. Para barras de apoyo, pasamanos y rampas, llame a Rebuilding Together al 510-644-8979 y pregunte si cubren San Leandro. Para reparaciones mayores, Habitat for Humanity tiene préstamos sin interés para casas móviles: 866-450-4432.`,
+      `如果煤氣暖爐或熱水器壞了或不安全，請先致電 PG&E 節能協助計劃：800-933-9555。符合收入條件即可免費，活動房屋也可以申請。如需安裝扶手或坡道，請致電 Rebuilding Together：510-644-8979，並詢問是否服務 San Leandro。較大的維修可向 Habitat for Humanity 申請活動房屋免息貸款：866-450-4432。`,
+      `如果煤气暖炉或热水器坏了或不安全，请先致电 PG&E 节能协助计划：800-933-9555。符合收入条件即可免费，活动房屋也可以申请。如需安装扶手或坡道，请致电 Rebuilding Together：510-644-8979，并询问是否服务 San Leandro。较大的维修可向 Habitat for Humanity 申请活动房屋免息贷款：866-450-4432。`
+    ), links: [L('/resources/#repairs', 'All home repair programs', 'Todos los programas de reparación', '所有房屋維修計劃', '所有房屋维修计划')],
+  },
+  {
+    id: 'bills', kw: ['bill', 'bills', 'pay my', 'cant pay', 'cannot pay', 'afford*', 'discount*', 'electric bill*', 'gas bill*', 'pg&e bill*', 'pge bill*', 'phone bill*', 'lifeline', 'liheap', 'care program', 'property tax*', 'taxes', 'low income', 'save money', 'cuenta*', 'pagar', 'factura*', 'descuento*', 'impuesto*', '帳單', '账单', '電費', '电费', '煤氣費', '煤气费', '電話費', '电话费', '房產稅', '房产税', '折扣', '補助', '补助'],
+    answer: T(
+      `If your income qualifies: PG&E's CARE discount is 866-743-2273. For help paying a PG&E bill, call Spectrum at 510-881-0300. For a phone discount, call California LifeLine at 866-272-0357. For Medicare costs, call 800-541-5555. Keep paying your bills until you are approved.`,
+      `Si sus ingresos califican: el descuento CARE de PG&E es el 866-743-2273. Para ayuda con el pago de PG&E, llame a Spectrum al 510-881-0300. Para un descuento de teléfono, llame a California LifeLine al 866-272-0357. Para costos de Medicare, llame al 800-541-5555. Siga pagando sus cuentas hasta que le aprueben.`,
+      `如果您的收入符合條件：PG&E CARE 折扣請致電 866-743-2273。如需協助支付 PG&E 帳單，請致電 Spectrum：510-881-0300。電話費折扣請致電 California LifeLine：866-272-0357。Medicare 費用請致電 800-541-5555。在獲得批准之前，請繼續支付帳單。`,
+      `如果您的收入符合条件：PG&E CARE 折扣请致电 866-743-2273。如需协助支付 PG&E 账单，请致电 Spectrum：510-881-0300。电话费折扣请致电 California LifeLine：866-272-0357。Medicare 费用请致电 800-541-5555。在获得批准之前，请继续支付账单。`
+    ), links: [
+      L('/articles/senior-bill-help-whats-real/', 'See if you qualify', 'Vea si califica', '查看您是否符合資格', '查看您是否符合资格'),
+      L('/resources/#bills', 'Help paying bills', 'Ayuda con las cuentas', '帳單補助', '账单补助')],
+  },
+  {
+    id: 'medicare', kw: ['medicare', 'medi cal', 'medical insurance', 'health insurance', 'hicap', 'part b', 'seguro medico', '醫療保險', '医疗保险', '醫保', '医保', '白卡', '紅藍卡', '红蓝卡'],
+    answer: T(
+      `For free Medicare advice, call HICAP at 800-434-0222. To ask about help with the Medicare premium, or about Medi-Cal, call 800-541-5555. Never give your Medicare number to someone who calls you out of the blue.`,
+      `Para orientación gratuita sobre Medicare, llame a HICAP al 800-434-0222. Para ayuda con la prima de Medicare, o sobre Medi-Cal, llame al 800-541-5555. Nunca dé su número de Medicare a alguien que le llame sin que usted lo haya pedido.`,
+      `如需免費的 Medicare 諮詢，請致電 HICAP：800-434-0222。如需 Medicare 保費補助或 Medi-Cal 的資訊，請致電 800-541-5555。切勿把 Medicare 號碼告訴主動打電話來的陌生人。`,
+      `如需免费的 Medicare 咨询，请致电 HICAP：800-434-0222。如需 Medicare 保费补助或 Medi-Cal 的信息，请致电 800-541-5555。切勿把 Medicare 号码告诉主动打电话来的陌生人。`
+    ), links: [L('/articles/senior-bill-help-whats-real/', 'Who qualifies for help', 'Quién califica para recibir ayuda', '誰符合補助資格', '谁符合补助资格')],
+  },
+  {
+    id: 'meals', kw: ['food', 'pantry', 'meal*', 'hungry', 'groceries', 'lunch', 'dinner', 'eat', 'cook*', 'comida*', 'despensa', 'almuerzo', 'hambre', '食物', '食品', '餐', '送餐', '午餐'],
+    answer: T(
+      `For hot meals brought to your home, call S.O.S. Meals on Wheels at 510-582-1263. For lunch at the San Leandro Senior Center, reserve at 510-825-9793. For groceries, call the Davis Street food pantry at 510-347-4620.`,
+      `Para comidas calientes a domicilio, llame a S.O.S. Meals on Wheels al 510-582-1263. Para almorzar en el Centro para Personas Mayores de San Leandro, reserve al 510-825-9793. Para alimentos, llame a la despensa de Davis Street al 510-347-4620.`,
+      `如需熱餐送到家，請致電 S.O.S. Meals on Wheels：510-582-1263。San Leandro 長者中心午餐請致電預約：510-825-9793。如需食品雜貨，請致電 Davis Street 食物銀行：510-347-4620。`,
+      `如需热餐送到家，请致电 S.O.S. Meals on Wheels：510-582-1263。San Leandro 长者中心午餐请致电预约：510-825-9793。如需食品杂货，请致电 Davis Street 食物银行：510-347-4620。`
+    ), links: [L('/resources/#meals', 'All food and meal programs', 'Todos los programas de comida', '所有餐食計劃', '所有餐食计划')],
+  },
+  {
+    id: 'rides', kw: ['ride*', 'bus', 'buses', 'shuttle*', 'transport*', 'bart', 'paratransit', 'taxi', 'uber', 'doctor*', 'appointment*', 'flex', 'driv*', 'transporte', 'autobus', 'viaje*', 'medico', 'cita*', '交通', '巴士', '公車', '公车', '接送', '看醫生', '看医生'],
+    answer: T(
+      `For medical appointments, RideCare volunteer drivers take people 50 and over: 925-222-2273, option 1. The free FLEX Shuttle stops at Mission Bay on Mondays, Tuesdays and Thursdays; sign up at 510-577-7985. For door-to-door rides, call East Bay Paratransit at 510-287-5000.`,
+      `Para citas médicas, los conductores voluntarios de RideCare llevan a personas de 50 años o más: 925-222-2273, opción 1. El autobús gratuito FLEX para en Mission Bay los lunes, martes y jueves; inscríbase al 510-577-7985. Para transporte de puerta a puerta, llame a East Bay Paratransit al 510-287-5000.`,
+      `看醫生時，RideCare 志工司機可接送 50 歲以上人士：925-222-2273，按 1。免費 FLEX 接駁車每週一、二、四停靠 Mission Bay，請致電 510-577-7985 登記。如需門到門接送，請致電 East Bay Paratransit：510-287-5000。`,
+      `看医生时，RideCare 志工司机可接送 50 岁以上人士：925-222-2273，按 1。免费 FLEX 接驳车每周一、二、四停靠 Mission Bay，请致电 510-577-7985 登记。如需门到门接送，请致电 East Bay Paratransit：510-287-5000。`
+    ), links: [L('/resources/#rides', 'All rides and times', 'Todo el transporte y horarios', '所有接送與時間', '所有接送与时间')],
+  },
+  {
+    id: 'office', kw: ['park office', 'office', 'manager', 'bsm', 'pool', 'swim*', 'clubhouse', 'trash', 'garbage', 'recycl*', 'street light*', 'parking', 'oficina', 'gerente', 'piscina', 'basura', 'estacionamiento', '辦公室', '办公室', '經理', '经理', '泳池', '游泳', '垃圾', '停車', '停车'],
+    answer: T(
+      `The park office can answer questions about the pool, clubhouse, trash, parking and common areas: 510-352-4433 or missionbay@bsm-group.com. This website is separate from park management.`,
+      `La oficina del parque puede responder preguntas sobre la piscina, el club, la basura, el estacionamiento y las áreas comunes: 510-352-4433 o missionbay@bsm-group.com. Este sitio es independiente de la administración.`,
+      `有關泳池、會所、垃圾、停車和公共區域的問題，請聯絡園區辦公室：510-352-4433 或 missionbay@bsm-group.com。本網站與園區管理處無關。`,
+      `有关泳池、会所、垃圾、停车和公共区域的问题，请联络园区办公室：510-352-4433 或 missionbay@bsm-group.com。本网站与园区管理处无关。`
+    ), links: [L('/resources/', 'Resources and Contacts', 'Recursos y Contactos', '資源與聯絡', '资源与联络')],
+  },
+  {
+    id: 'crime', kw: ['crime*', 'police', 'scam*', 'fraud*', 'stolen', 'theft', 'steal*', 'robbed', 'vandal*', 'suspicious', 'noise', 'noisy', 'loud', 'abuse', 'policia', 'estafa*', 'fraude', 'robo', 'robaron', 'ruido', 'abuso', '警察', '詐騙', '诈骗', '偷', '噪音', '虐待'],
+    answer: T(
+      `If it is happening now, call 9-1-1. For San Leandro police when it is not an emergency, including noise, call 510-577-2740. To report consumer fraud, call 415-553-7400. If you are worried an older adult is being hurt or cheated, call Adult Protective Services at 866-225-5277.`,
+      `Si está ocurriendo ahora, llame al 9-1-1. Para la policía de San Leandro cuando no es una emergencia, incluido el ruido, llame al 510-577-2740. Para denunciar fraude, llame al 415-553-7400. Si le preocupa que lastimen o engañen a una persona mayor, llame a Protección de Adultos al 866-225-5277.`,
+      `如果正在發生，請撥打 9-1-1。非緊急情況（包括噪音）請致電 San Leandro 警察局：510-577-2740。舉報消費詐騙請致電 415-553-7400。如果擔心有長者受到傷害或欺騙，請致電成人保護服務：866-225-5277。`,
+      `如果正在发生，请拨打 9-1-1。非紧急情况（包括噪音）请致电 San Leandro 警察局：510-577-2740。举报消费诈骗请致电 415-553-7400。如果担心有长者受到伤害或欺骗，请致电成人保护服务：866-225-5277。`
+    ), links: [L('/resources/#seniors', 'Senior Resource Guide', 'Guía de Recursos para Personas Mayores', '長者資源指南', '长者资源指南')],
+  },
+  {
+    id: 'outdoors', kw: ['dog', 'dogs', 'dog park*', 'walk*', 'trail*', 'hik*', 'park near', 'bay trail', 'things to do', 'bike*', 'beach', 'marina', 'perro*', 'caminar', 'sendero*', '狗', '遛狗', '步道', '散步', '健行', '海灣步道'],
+    answer: T(
+      `Our Out and About page has walks, trail maps, parks and places to take your dog. The closest dog park is Marina Dog Park, 14001 Monarch Bay Drive.`,
+      `La página Out & About tiene caminatas, mapas de senderos, parques y lugares para llevar a su perro. El parque para perros más cercano es Marina Dog Park, 14001 Monarch Bay Drive.`,
+      `「Out & About」頁面列出散步路線、步道地圖、公園和可以遛狗的地方。最近的狗公園是 Marina Dog Park，14001 Monarch Bay Drive。`,
+      `“Out & About”页面列出散步路线、步道地图、公园和可以遛狗的地方。最近的狗公园是 Marina Dog Park，14001 Monarch Bay Drive。`
+    ), links: [L('/out-and-about/', 'Out and About', 'Paseos y parques', '戶外與公園', '户外与公园')],
+  },
+  {
+    id: 'hearing', kw: ['hearing aid*', 'deaf', 'hard of hearing', 'relay', '711', 'sordo*', 'sorda*', 'audifono*', '助聽器', '助听器', '聽力', '听力', '聾', '聋'],
+    answer: T(
+      `Dial 711 for the free California Relay Service to reach any phone number. You can text 911 in an emergency if you can't call. Our hearing and language page has more.`,
+      `Marque 711 para usar gratis el Servicio de Retransmisión de California y llamar a cualquier número. En una emergencia puede enviar un mensaje de texto al 911 si no puede llamar. Hay más en nuestra página de ayuda auditiva e idiomas.`,
+      `撥打 711 可免費使用加州轉接服務，聯絡任何電話號碼。緊急時若無法通話，可以傳簡訊到 911。更多資訊請見聽力與語言協助頁面。`,
+      `拨打 711 可免费使用加州转接服务，联络任何电话号码。紧急时若无法通话，可以发短信到 911。更多信息请见听力与语言协助页面。`
+    ), links: [L('/accessibility/', 'Hearing and language help', 'Ayuda auditiva e idiomas', '聽力與語言協助', '听力与语言协助')],
+  },
+  {
+    id: 'social', kw: ['facebook', 'san leandro times', 'newspaper*', 'local paper', 'periodico*', '報紙', '报纸', '臉書', '脸书'],
+    answer: T(
+      `We are on Facebook as Mission Bay Gardens and Owners. The San Leandro Times is our local paper and comes out every Thursday.`,
+      `Estamos en Facebook como Mission Bay Gardens and Owners. El San Leandro Times es nuestro periódico local y sale todos los jueves.`,
+      `我們的 Facebook 專頁是 Mission Bay Gardens and Owners。San Leandro Times 是本地報紙，每週四出版。`,
+      `我们的 Facebook 专页是 Mission Bay Gardens and Owners。San Leandro Times 是本地报纸，每周四出版。`
+    ), links: [
+      L('https://www.facebook.com/profile.php?id=100086248158622', 'Our Facebook page', 'Nuestra página de Facebook', '我們的 Facebook 專頁', '我们的 Facebook 专页'),
+      L('/news/', 'Local News', 'Noticias Locales', '在地新聞', '本地新闻')],
+  },
+  {
+    id: 'seniors', kw: ['senior*', 'elder*', 'resource*', 'phone numbers', 'personas mayores', 'adulto mayor', 'adultos mayores', 'anciano*', 'recursos', '長者', '长者', '老人', '資源', '资源'],
     answer: T(
       `The Senior Resource Guide on the Resources page lists food pantries and meals, rides and shuttles, health and legal help, and important phone numbers.`,
       `La Guía de Recursos para Personas Mayores en la página de Recursos incluye despensas y comidas, transporte, ayuda de salud y legal, y números de teléfono importantes.`,
@@ -368,14 +492,14 @@ export const TOPICS = [
     links: [L('/resources/#disaster-2', 'Warming, Cooling and Winter Shelter', 'Calefacción, enfriamiento y refugio de invierno', '取暖、避暑與冬季收容', '取暖、避暑与冬季收容')],
   },
   {
-    id: 'ihss', kw: ['ihss', 'caregiver*', 'care giver*', 'home care', 'in home', 'aide*', 'cuidador*', 'cuidadora*', 'atencion domiciliaria', '看護', '看护', '護理', '护理', '居家', '照顧', '照顾'],
+    id: 'ihss', kw: ['ihss', 'caregiver*', 'help at home', 'help me at home', 'bathing', 'housekeep*', 'cleaning help', 'ayuda en casa', 'care giver*', 'home care', 'in home', 'aide*', 'cuidador*', 'cuidadora*', 'atencion domiciliaria', '看護', '看护', '護理', '护理', '居家', '照顧', '照顾'],
     answer: T(
       `IHSS pays a caregiver to help eligible older, blind or disabled people stay safely at home. To apply, call (510) 577-1800. Caregivers can find how to enroll and attend orientation on the Resources page.`,
       `IHSS paga a un cuidador para ayudar a personas mayores, ciegas o con discapacidad a vivir seguras en casa. Para solicitar, llame al (510) 577-1800. Los cuidadores pueden ver cómo inscribirse y asistir a la orientación en la página de Recursos.`,
       `IHSS 會付費請照顧者協助符合資格的長者、視障或身心障礙人士安全地住在家中。申請請致電 (510) 577-1800。照顧者可在「資源」頁面查看如何登記並參加說明會。`,
       `IHSS 会付费请照顾者协助符合资格的长者、视障或身心障碍人士安全地住在家中。申请请致电 (510) 577-1800。照顾者可在“资源”页面查看如何登记并参加说明会。`
     ),
-    links: [L('/resources/#disaster-4', 'In-Home Supportive Services (IHSS)', 'Servicios de Apoyo en el Hogar (IHSS)', '居家支援服務（IHSS）', '居家支援服务（IHSS）')],
+    links: [L('/resources/#ihss', 'In-Home Supportive Services (IHSS)', 'Servicios de Apoyo en el Hogar (IHSS)', '居家支援服務（IHSS）', '居家支援服务（IHSS）')],
   },
   {
     id: 'news', kw: ['news', 'city', 'mayor', 'council*', 'election*', 'vote*', 'civic', 'noticia*', 'ayuntamiento', 'concejo', 'alcalde', 'eleccion*', 'votar', '新聞', '新闻', '市議會', '市议会', '市政', '選舉', '选举', '投票'],
@@ -425,10 +549,10 @@ export const TOPICS = [
   {
     id: 'language', kw: ['translat*', 'language*', 'chinese', 'spanish', 'english', 'text size', 'bigger', 'larger', 'font*', 'large print', 'traducir', 'traduccion', 'idioma*', 'chino', 'espanol', 'letra grande', 'tamano', '翻譯', '翻译', '語言', '语言', '中文', '西班牙文', '字體', '字体', '大字'],
     answer: T(
-      `At the top of every page you can choose English, 繁體中文 or 简体中文 (automatic translation, which may have mistakes) and make the text larger. Large-print PDFs of the emergency plans are on the Emergency Plans page.`,
-      `En la parte superior de cada página puede elegir inglés, 繁體中文 o 简体中文 (traducción automática, que puede tener errores) y agrandar el texto. Los PDF en letra grande de los planes de emergencia están en la página de Planes de Emergencia.`,
-      `每一頁上方都可以選擇 English、繁體中文或简体中文（自動翻譯，可能有錯誤），也能把字放大。應急計畫的大字版 PDF 在「緊急計畫」頁面。`,
-      `每一页上方都可以选择 English、繁體中文或简体中文（自动翻译，可能有错误），也能把字放大。应急计划的大字版 PDF 在“紧急计划”页面。`
+      `At the top of every page you can choose English, Español or 中文 (automatic translation, which may have mistakes) and make the text larger. Large-print PDFs of the emergency plans are on the Emergency Plans page.`,
+      `En la parte superior de cada página puede elegir English, Español o 中文 (traducción automática, que puede tener errores) y agrandar el texto. Los PDF en letra grande de los planes de emergencia están en la página de Planes de Emergencia.`,
+      `每一頁上方都可以選擇 English、Español 或中文（自動翻譯，可能有錯誤），也能把字放大。應急計畫的大字版 PDF 在「緊急計畫」頁面。`,
+      `每一页上方都可以选择 English、Español 或中文（自动翻译，可能有错误），也能把字放大。应急计划的大字版 PDF 在“紧急计划”页面。`
     ),
     links: [L('/emergency-plans/', 'Emergency Plans (large-print PDFs)', 'Planes de Emergencia (PDF en letra grande)', '緊急計畫（大字版 PDF）', '紧急计划（大字版 PDF）')],
   },
