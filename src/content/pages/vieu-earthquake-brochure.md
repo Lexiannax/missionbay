@@ -52,7 +52,7 @@ If the earthquake occurs after normal business hours, Mission Bay Park managemen
 
 ### Don't get under something, get on top of something
 
-Mobile homes are not like regular houses; the biggest danger is not from things falling on you but from the house shifting and the piers underneath coming up through the floor. Get on top of your bed or on a couch until the shaking is over. This can protect you from piers coming up through the floor and will cushion the impact if your couch falls down onto the ground.
+Mobile homes are not like regular houses; the biggest danger is not from things falling on you but from the house shifting and the piers underneath coming up through the floor. Get on top of your bed or on a couch until the shaking is over. This can protect you from piers coming up through the floor and will cushion the impact if your coach falls down onto the ground.
 
 ## What to do after an earthquake
 
