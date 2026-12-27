@@ -1,0 +1,44 @@
+---
+title: "Got a rent increase notice? Five things to check"
+date: 2026-12-27
+summary: San Leandro limits how much space rent can rise each year at mobile home parks. Before you pay a new amount, here is a short checklist, with the numbers for 2026 and who to call for free help.
+category: Rent & Rights
+pinned: false
+draft: false
+---
+
+Mission Bay is covered by San Leandro's Mobilehome Space Rent Stabilization Ordinance (Chapter 4-39 of the city code). It sets a yearly limit on space rent increases and gives residents a way to question charges. If a notice arrives in your mailbox, these five checks take about ten minutes.
+
+## 1. Is the increase within the yearly cap?
+
+For 2026 the cap is **2.2%**. To check your notice, multiply your current space rent by 0.022.
+
+- At $1,279 a month, the most it can rise is **$28.14**, to $1,307.14.
+- At $1,100 a month, the most it can rise is **$24.20**.
+- At $1,500 a month, the most it can rise is **$33.00**.
+
+If the new amount is higher than your rent plus 2.2%, ask the park office in writing what the extra is for.
+
+## 2. Did you get 90 days' written notice?
+
+Management must give **90 days' written notice** before an increase takes effect. Write down the date you received the notice and keep the envelope.
+
+## 3. Is any part of it a capital improvement charge?
+
+A charge for a big repair, such as the Santa Ynez sound wall, is separate from the yearly increase. It needs city approval first, must be spread over at least 36 months, and has to come off your rent when the payment period ends. The sound wall charge approved in 2023 is up to $10.90 a month per space for 15 years. Our [rights page](/rights/) explains how that decision was made.
+
+## 4. Are utilities or fees listed separately?
+
+Read each line. Water, sewer, trash and other pass-through charges should be listed on their own so you can see what changed. If something is new or unclear, ask for an explanation in writing.
+
+## 5. Do your neighbors have the same notice?
+
+Compare with neighbors. If a quarter of residents (25%) sign a petition, the city must hold a formal hearing. That only works if neighbors talk to each other.
+
+## Who can help, free
+
+- **City of San Leandro rent program:** 510-577-6006, to ask about or dispute a charge.
+- **ECHO Housing tenant counseling:** 510-581-9380.
+- More groups are on our [Resources page](/resources/).
+
+Keep copies of every notice and letter. This article is general information, not legal advice. For the full rules and two real appeal decisions, read [Your Rights Under San Leandro's RSO](/rights/).

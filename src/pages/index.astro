@@ -2,21 +2,28 @@
 import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import ArticleCard from '../components/ArticleCard.astro';
-import NewsList from '../components/NewsList.astro';
 import Sponsor from '../components/Sponsor.astro';
 import TodayStrip from '../components/TodayStrip.astro';
 import Fan from '../components/Fan.astro';
 import Maintenance from '../components/Maintenance.astro';
 import status from '../data/site-status.json';
 import street from '../assets/street.jpg';
-import { getArticles, loadNews } from '../lib/content';
+import { getArticles } from '../lib/content';
 
 const articles = await getArticles();
 const sorted = [...articles].sort((a, b) => Number(b.data.pinned) - Number(a.data.pinned));
 const latest = sorted.slice(0, 3);
 // Maintenance mode only applies to the published site, so the real home page can still be previewed with `npm run dev`.
 const maintenance = status.maintenance && !import.meta.env.DEV;
-const headlines = loadNews().items.filter((i) => i.category !== 'Weather Alerts' && i.category !== 'Getting Around').slice(0, 6);
+// Original, evergreen guides. Third-party headlines live on /news/ so the home page leads with our own writing.
+const guides = [
+  { tag: 'Emergency', href: '/emergency-plans/flood-and-storm-plan/', title: 'Flood and storm plan', text: 'What to do before, during and after a storm, with notes for the low side of the park.' },
+  { tag: 'Emergency', href: '/emergency-plans/power-outage-plan/', title: 'Power outage plan', text: 'Keeping food, medicine and medical devices safe until the lights come back on.' },
+  { tag: 'Rent & Rights', href: '/rights/', title: 'Your rights under the RSO', text: 'The 2026 cap, notice rules, and how two real rent appeals were decided.' },
+  { tag: 'Seniors', href: '/resources/#seniors', title: 'Senior resource guide', text: 'Meals, rides, health, legal help and park contacts, all with tap-to-call numbers.' },
+  { tag: 'Emergency', href: '/emergency-plans/household-plan/', title: 'Household plan', text: 'Build a Go Bag and a Stay Box, and write down the numbers you will need.' },
+  { tag: 'Archive', href: '/newsletter/', title: 'Newsletter archive', text: 'Four years of Mission Bay News, from 2022 to today.' },
+];
 ---
 
 {maintenance ? <Maintenance /> : (
@@ -65,9 +72,18 @@ const headlines = loadNews().items.filter((i) => i.category !== 'Weather Alerts'
   </section>
 
   <section>
-    <h2>Local news headlines</h2>
-    <NewsList items={headlines} />
-    <a class="more-link" href="/news/">More local news →</a>
+    <h2>Guides for residents</h2>
+    <p class="section-intro">Plain-language guides written for Mission Bay, each with a large-print version or tap-to-call numbers.</p>
+    <div class="grid">
+      {guides.map((g) => (
+        <article class="card">
+          <p class="meta"><span class="tag">{g.tag}</span></p>
+          <h3><a href={g.href}>{g.title}</a></h3>
+          <p>{g.text}</p>
+        </article>
+      ))}
+    </div>
+    <a class="more-link" href="/news/">Regional headlines from local news outlets →</a>
   </section>
 
   <div class="callout">
@@ -90,5 +106,6 @@ const headlines = loadNews().items.filter((i) => i.category !== 'Weather Alerts'
   .around-strip { list-style: none; margin: 0.5rem 0; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); }
   .around-strip a { display: block; border: 1px solid var(--line); background: #fff; }
   .around-strip img { display: block; width: 100%; height: 11rem; object-fit: cover; }
+  .section-intro { margin: 0.2rem 0 0.8rem; color: var(--muted); }
   .around-credit { margin: 0.4rem 0 0.3rem; font-size: 0.9rem; font-style: italic; color: var(--muted); }
 </style>
