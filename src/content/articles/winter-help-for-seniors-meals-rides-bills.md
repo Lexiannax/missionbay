@@ -30,7 +30,7 @@ Schedules change around the holidays, so please call before you go.
 
 - **Spectrum Community Services** runs the federal LIHEAP program, which helps pay utility bills, and offers free weatherization for eligible homes. Call 510-881-0300.
 - **PG&E** can explain bill discount and payment plan options. Call 800-933-9555.
-- **City of San Leandro Minor Home Repair** helps eligible homeowners with small safety repairs. Call 510-625-0316, extension 102.
+- **Home repairs:** see [Home repairs](/resources/#repairs) in our Senior Resource Guide for programs that may fix a furnace, add a ramp or make other safety repairs. (Corrected December 27: an earlier version listed a phone number for a repair program whose operator has closed.)
 
 ## Someone to talk to
 
