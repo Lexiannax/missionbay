@@ -66,6 +66,7 @@ const ogImage = image ? new URL(image, Astro.site).href : undefined;
       try {
         var s = localStorage.getItem('mb-text-size');
         if (s) document.documentElement.dataset.size = s;
+        if (localStorage.getItem('mb-contrast') === 'high') document.documentElement.dataset.contrast = 'high';
       } catch (e) {}
     </script>
   </head>
@@ -78,17 +79,22 @@ const ogImage = image ? new URL(image, Astro.site).href : undefined;
             <a href="/search/">Search</a>
             <a href="/about/">About</a>
             <a href="/photos/">Photos</a>
+            <a href="/accessibility/">Hearing &amp; language help</a>
           </div>
           <div class="lang notranslate" role="group" aria-label="Language">
             <button type="button" data-lang="" aria-pressed="true" lang="en">English</button>
+            <button type="button" data-lang="es" aria-pressed="false" lang="es">Español</button>
             <button type="button" data-lang="zh-TW" aria-pressed="false" lang="zh-Hant">繁體中文</button>
             <button type="button" data-lang="zh-CN" aria-pressed="false" lang="zh-Hans">简体中文</button>
+            <button type="button" data-lang="tl" aria-pressed="false" lang="tl">Tagalog</button>
+            <button type="button" data-lang="vi" aria-pressed="false" lang="vi">Tiếng Việt</button>
           </div>
           <div class="text-size" role="group" aria-label="Text size">
             <span>Text size</span>
             <button type="button" translate="no" data-size="" aria-label="Normal text size" aria-pressed="true">A</button>
             <button type="button" translate="no" data-size="large" aria-label="Large text size" aria-pressed="false" style="font-size:1.15em">A</button>
             <button type="button" translate="no" data-size="xlarge" aria-label="Extra large text size" aria-pressed="false" style="font-size:1.35em">A</button>
+            <button type="button" class="contrast-toggle" aria-pressed="false">High contrast</button>
           </div>
         </div>
       </div>
@@ -122,8 +128,9 @@ const ogImage = image ? new URL(image, Astro.site).href : undefined;
       <p>15333 Wicks Blvd, San Leandro CA 94579</p>
       <p>Editor: Alexandra McKeever · <a href="/contact/">Contact the editor</a></p>
       <p>Not affiliated with park management. Content is for general information only.</p>
+      <p class="footer-hoh"><strong>Deaf or hard of hearing?</strong> In an emergency, text 911 if you can't call. Dial 711 to reach any phone number on this site through the free California Relay Service. <a href="/accessibility/">More hearing and language help</a></p>
       <p>
-        <a href="/search/">Search</a> &middot; <a href="/about/">About</a> &middot; <a href="/privacy/">Privacy</a> &middot; <a href="/rss.xml">RSS feed</a> &middot; <a href="/photos/">Photos</a> &middot; <a href="/flood-map/">Flood info</a> {showLink('/civic-watch/') && <Fragment>&middot; <a href="/civic-watch/">Civic Watch</a> </Fragment>}{showLink('/crime-corridor-map/') && <Fragment>&middot; <a href="/crime-corridor-map/">Crime Corridor</a> </Fragment>}
+        <a href="/search/">Search</a> &middot; <a href="/about/">About</a> &middot; <a href="/privacy/">Privacy</a> &middot; <a href="/rss.xml">RSS feed</a> &middot; <a href="/photos/">Photos</a> &middot; <a href="/flood-map/">Flood info</a> &middot; <a href="/accessibility/">Accessibility</a> &middot; <a href="/in-your-language/" lang="es">En su idioma</a> {showLink('/civic-watch/') && <Fragment>&middot; <a href="/civic-watch/">Civic Watch</a> </Fragment>}{showLink('/crime-corridor-map/') && <Fragment>&middot; <a href="/crime-corridor-map/">Crime Corridor</a> </Fragment>}
       </p>
     </footer>
 
@@ -131,7 +138,20 @@ const ogImage = image ? new URL(image, Astro.site).href : undefined;
 
     <script is:inline>
       (function () {
-        var buttons = document.querySelectorAll('.text-size button');
+        var c = document.querySelector('.contrast-toggle');
+        if (!c) return;
+        c.setAttribute('aria-pressed', String(document.documentElement.dataset.contrast === 'high'));
+        c.addEventListener('click', function () {
+          var on = document.documentElement.dataset.contrast !== 'high';
+          if (on) document.documentElement.dataset.contrast = 'high'; else delete document.documentElement.dataset.contrast;
+          try { localStorage.setItem('mb-contrast', on ? 'high' : ''); } catch (e) {}
+          c.setAttribute('aria-pressed', String(on));
+        });
+      })();
+    </script>
+    <script is:inline>
+      (function () {
+        var buttons = document.querySelectorAll('.text-size button[data-size]');
         function mark(size) {
           buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.size === size)); });
         }
@@ -148,9 +168,9 @@ const ogImage = image ? new URL(image, Astro.site).href : undefined;
       })();
     </script>
     <script is:inline>
-      // Chinese translation. Google's translator is loaded only after a visitor picks a Chinese button.
+      // Translation (Spanish, Chinese, Tagalog, Vietnamese). Google's translator is loaded only after a visitor picks a language.
       (function () {
-        var m = /(?:^|;\s*)googtrans=\/en\/(zh-(?:TW|CN))/.exec(document.cookie);
+        var m = /(?:^|;\s*)googtrans=\/en\/(zh-TW|zh-CN|es|tl|vi)(?:;|$)/.exec(document.cookie);
         var current = m ? m[1] : '';
         var buttons = document.querySelectorAll('.lang button');
         buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === current)); });
@@ -174,7 +194,7 @@ const ogImage = image ? new URL(image, Astro.site).href : undefined;
           document.getElementById('lang-note').hidden = false;
           window.googleTranslateElementInit = function () {
             new google.translate.TranslateElement(
-              { pageLanguage: 'en', includedLanguages: 'zh-TW,zh-CN', autoDisplay: false },
+              { pageLanguage: 'en', includedLanguages: 'es,zh-TW,zh-CN,tl,vi', autoDisplay: false },
               'google_translate_element'
             );
           };

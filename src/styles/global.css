@@ -295,3 +295,20 @@ tr.home td, tr.home th { background: var(--alert-bg); }
 .tag[data-cat="Events & Clubs"] { background: var(--sage); }
 .tag[data-cat="Local Government"] { background: var(--sky); }
 .tag[data-cat="Neighbor Spotlight"] { background: var(--gold); color: var(--navy); }
+
+/* Language buttons wrap into rows on small screens */
+.lang { flex-wrap: wrap; }
+@media (max-width: 48rem) { .lang button { flex: 1 1 30%; } }
+.text-size .contrast-toggle { min-width: auto; padding: 0 0.7rem; letter-spacing: 0.08em; }
+.footer-hoh { max-width: 40rem; margin-left: auto !important; margin-right: auto !important; }
+
+/* High contrast mode: black on white, strong underlines, no faint text */
+html[data-contrast="high"] {
+  --muted: #000; --ink: #000; --navy: #000; --navy-deep: #000; --link: #0033cc; --gold-ink: #000; --line: #000;
+  --paper: #fff; --alert-bg: #fff; --gold: #ffd400;
+  --teal: #000; --coral: #000; --sage: #000; --plum: #000; --sky: #000;
+}
+html[data-contrast="high"] body { background: #fff; color: #000; }
+html[data-contrast="high"] a { text-decoration-color: currentColor; text-decoration-thickness: 2px; }
+html[data-contrast="high"] .card, html[data-contrast="high"] .callout { border: 2px solid #000; }
+html[data-contrast="high"] img { filter: contrast(1.05); }
