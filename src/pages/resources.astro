@@ -73,7 +73,9 @@ const isExternal = (u) => /^https?:/.test(u);
               <span class="senior-name">{r.name}</span>
               {r.phone && <a class="phone" href={`tel:${tel(r)}`}>{r.phone}</a>}
               {r.note && <span class="senior-sub">{r.note}</span>}
-              {r.url && <a class="senior-sub" href={r.url} rel="noopener noreferrer" target="_blank">{r.url.replace(/^https?:\/\/(www\.)?/, '')}</a>}
+              {r.who && <span class="senior-sub"><strong>You may qualify if:</strong> {r.who}</span>}
+              {r.how && <span class="senior-sub"><strong>How to apply:</strong> {r.how}</span>}
+              {r.url && <a class="senior-sub" href={r.url} rel="noopener noreferrer" target="_blank">{r.label ?? r.url.replace(/^https?:\/\/(www\.)?/, '')}</a>}
             </li>
           ))}
         </ul>
