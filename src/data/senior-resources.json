@@ -52,6 +52,18 @@
     ]
   },
   {
+    "group": "Home repairs",
+    "id": "repairs",
+    "note": "Most of these depend on income, and funds can run out. The nonprofit that ran the City of San Leandro repair grants closed in 2024. Ask before you sign anything whether the help is free or a loan. Checked December 27, 2026.",
+    "items": [
+      { "name": "PG&E Energy Savings Assistance, free home upgrades", "note": "Includes mobile homes at least five years old. May repair or replace a gas furnace or water heater that is broken or unsafe. If the park bills you for energy, ask whether you can still apply.", "phone": "(800) 933-9555", "url": "https://www.pge.com/esa" },
+      { "name": "Spectrum Community Services, free weatherization", "note": "Alameda County residents. Have a full energy bill and proof of income ready.", "phone": "(510) 881-0300 ext. 272", "tel": "5108810300,272" },
+      { "name": "Habitat for Humanity East Bay/Silicon Valley, mobile home repair loans", "note": "No interest. This is a loan tied to your home. After 10 years part is forgiven each year, and all of it by year 20. Ask if funds are open.", "phone": "(866) 450-4432", "url": "https://www.habitatebsv.org/services/home-repair/mobile-home" },
+      { "name": "Rebuilding Together East Bay Network, Safe at Home", "note": "Free grab bars, handrails, ramps and safety repairs for low-income homeowners 62 and over or disabled. Coverage varies by city, so ask if San Leandro is included.", "phone": "(510) 644-8979", "url": "https://rtebn.org/apply-now/" },
+      { "name": "City of San Leandro Housing Division", "note": "Ask whether the City has any repair grants for mobile homes now.", "phone": "(510) 577-6004" }
+    ]
+  },
+  {
     "group": "Legal and benefits",
     "items": [
       { "name": "Legal Assistance for Seniors", "phone": "(510) 832-3040" },
@@ -65,7 +77,6 @@
     "items": [
       { "name": "HCD Mobilehome Assistance Center and Residency Law Protection Program", "phone": "(800) 952-8356" },
       { "name": "ECHO Housing", "phone": "(510) 581-9380" },
-      { "name": "City of San Leandro Minor Home Repair", "phone": "(510) 625-0316 ext. 102", "tel": "5106250316,102" },
       { "name": "PG&E Smarter Energy Line", "phone": "(800) 933-9555" },
       { "name": "Spectrum Community Services, utility bill help (LIHEAP) and weatherization", "phone": "(510) 881-0300" }
     ]
