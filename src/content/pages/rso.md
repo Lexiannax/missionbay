@@ -3,19 +3,17 @@ title: Your Rights Under San Leandro's RSO
 description: What the Rent Stabilization Ordinance means for Mission Bay residents.
 ---
 
-**2026 rent increase cap: 2.2%.** At $1,279 a month, the most your rent can go up is $28.14 a month. Management must give you 90 days' written notice before any increase takes effect.
+**2026 rent increase cap: 2.2%.** The City's 2026 notice sets the allowable space rent increase at 2.2%, based on the 2025 Bay Area consumer price index. Rent can go up only once in any 12 months, and management must give you 90 days' written notice. Since January 1, 2025, long-term leases are covered too (state law AB 2782), so a lease cannot raise your rent by more than the cap. Source: [City of San Leandro 2026 Notice of Allowable Space Rent Increase](https://www.sanleandro.org/DocumentCenter/View/12041/Annual-Notice-of-Allowable-Rent-Increase--Aviso-de-Aumento-Permitido).
 
 ## Key rules every Mission Bay resident should know
 
 - Management must give **90 days' written notice** before any rent increase.
 - **Capital improvements** (pool repairs, wall work and the like) need city approval before they can be added to your rent.
-- If **25% of residents sign a petition**, the city must hold a formal hearing.
+- If you think your rent was raised more than the rules allow, you can ask the City's rent program about filing a petition: **510-577-6006**.
 
-## What a 2.2% increase means at Mission Bay
+## How to work out a 2.2% increase
 
-$1,279 × 2.2% = $28.14 a month added. New rent: $1,307.14 a month, or $15,685 a year.
-
-Over 10 years at 2.2% a year, the rent reaches about $1,589 a month.
+Multiply your current space rent by 0.022. For example, on a $1,000 rent the most it can rise is $22.00, to $1,022.00. On $1,200 it is $26.40, and on $1,500 it is $33.00.
 
 ## How rent review works for mobile home parks in San Leandro
 

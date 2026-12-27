@@ -13,9 +13,9 @@ Mission Bay is covered by San Leandro's Mobilehome Space Rent Stabilization Ordi
 
 ## 1. Is the increase within the yearly cap?
 
-For 2026 the cap is **2.2%**. To check your notice, multiply your current space rent by 0.022.
+For 2026 the cap is **2.2%**, set by the City's [2026 Notice of Allowable Space Rent Increase](https://www.sanleandro.org/DocumentCenter/View/12041/Annual-Notice-of-Allowable-Rent-Increase--Aviso-de-Aumento-Permitido). Rent can go up only once in any 12 months, and since 2025 this applies to long-term leases too. To check your notice, multiply your current space rent by 0.022.
 
-- At $1,279 a month, the most it can rise is **$28.14**, to $1,307.14.
+- At $1,000 a month, the most it can rise is **$22.00**, to $1,022.
 - At $1,100 a month, the most it can rise is **$24.20**.
 - At $1,500 a month, the most it can rise is **$33.00**.
 
@@ -35,7 +35,7 @@ Read each line. Water, sewer, trash and other pass-through charges should be lis
 
 ## 5. Do your neighbors have the same notice?
 
-Compare with neighbors. If a quarter of residents (25%) sign a petition, the city must hold a formal hearing. That only works if neighbors talk to each other.
+Compare with neighbors. If several homes got the same unexpected charge, call the City's rent program together and ask what can be done. Neighbors who compare notes catch mistakes faster.
 
 ## Who can help, free
 

@@ -51,7 +51,7 @@ The same template points to free materials in several languages from [Listos Cal
 - **Share your skills.** If you have medical or first aid training, or equipment like a generator, let us know.
 - **Help with languages.** We want this information in the languages our neighbors speak, especially Asian languages. Translators, people who can read aloud, and anyone who can introduce us to neighbors who don't read English are very welcome.
 - **Keep drains clear.** Keep mulch, bark and leaves away from storm drains, especially before a storm.
-- **Sign up for alerts** at [acalert.org](https://acalert.org).
+- **Sign up for alerts** at AC Alert ([how to sign up](https://www.sanleandro.org/1205/Get-Connected)).
 
 To volunteer or send a correction, [contact the editor](/contact/) or speak to an MBRA board member.
 
