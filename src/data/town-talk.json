@@ -1,0 +1,106 @@
+{
+  "checked": "December 27, 2026",
+  "stories": [
+    {
+      "id": "bayshore",
+      "date": "December 9 and 23, 2026",
+      "title": "An RV park, you say? Nice try, says the court",
+      "tea": [
+        "Bayshore Commons, our neighbor across town with 40 rented spaces, told the courts it was an RV park, so San Leandro’s mobile home rent limits shouldn’t count. The Court of Appeal wasn’t having it. If people live in a park trailer there for nine months or more, it counts as a mobile home under the City’s law.",
+        "The ruling came out December 9. Then, on December 23, the court marked it for publication, which means other courts can now rely on it. Merry Christmas to mobile home owners."
+      ],
+      "why": "It’s the same City law that limits our space rent. It just stood up in the Court of Appeal.",
+      "sources": [{ "label": "Read the court ruling (A174926)", "href": "https://law.justia.com/cases/california/court-of-appeal/2026/a174926.html" }]
+    },
+    {
+      "id": "marina",
+      "date": "December 22, 2026",
+      "title": "The marina breakup: two plans walked into court, one walked out",
+      "tea": [
+        "Remember the 500 homes, hotel and restaurants promised at the shoreline? The company holding the east side land filed for bankruptcy in June 2024 after defaulting on a loan of about $24.9 million from the City. Two possible buyers came and went. In March 2026 the Council ended the west side of the deal.",
+        "Then the City and the developer each took their own plan to the bankruptcy judge. On December 22 she signed an order approving a plan. The court docket says it is the one from the developer’s side: Monarch Bay and Cal Coast."
+      ],
+      "why": "It decides who gets to sell and build next to our Bay Trail and golf course. We have seen the court’s docket, not the full plan, so the details are still to come. The next court date is March 22, 2027.",
+      "sources": [
+        { "label": "Court docket", "href": "https://www.pacermonitor.com/public/case/53992257/Monarch_Bay_For_Sale_Residential,_LLC" },
+        { "label": "City’s shoreline update, July 2026", "href": "https://www.sanleandro.org/1644/Shoreline-Development-Project-Updates" },
+        { "label": "The loan default, The Real Deal", "href": "https://therealdeal.com/san-francisco/2024/10/01/cal-coast-affiliate-files-chapter-11-on-san-leandro-project/" }
+      ]
+    },
+    {
+      "id": "rent-vote",
+      "date": "February 2, 2026",
+      "title": "Five to one, and the one was the Mayor",
+      "tea": [
+        "The Council passed rent limits for apartments and other covered rentals, starting January 1, 2027. Yearly increases are capped at 3% or 65% of inflation, whichever is lower. The landlords’ association reports a 5 to 1 vote, with Mayor Juan González the only no.",
+        "His side, as the association tells it: he wanted a 5% cap and income-based protection for seniors, and said the City lacked the data for something this big. The Council’s side: the ordinance says a yearly limit is necessary."
+      ],
+      "why": "This one is for apartments. Mobile home spaces have their own, older law. But if your family rents in San Leandro, tell them.",
+      "sources": [
+        { "label": "City’s rent program history", "href": "https://www.sanleandro.org/1684/Program-History" },
+        { "label": "The ordinance", "href": "https://www.sanleandro.org/DocumentCenter/View/14985/Ordinance-No-2026-001-Rent-Stabilization_final" },
+        { "label": "The landlords’ association view", "href": "https://www.ebrha.com/news/san-leandro-chooses-politics-over-evidence" }
+      ]
+    },
+    {
+      "id": "city-loan",
+      "date": "June 1 and July 6, 2026",
+      "title": "The City lent itself $2.2 million, with interest",
+      "tea": [
+        "A new rent office needs money before the fees roll in. So the Council had the City’s main fund lend the rent program $2,230,500, at 4.03% interest, for up to six years. Yes, the City is charging itself interest.",
+        "Landlords pay it back through yearly fees: $149 a unit for the registry, plus $109 for units under the new rent limits. In July the Council added a twist. Landlords can’t pass the $109 rent stabilization fee on to tenants."
+      ],
+      "why": "It’s public money. The first real test is January 31, 2027, when landlords must register. That deadline has already moved twice.",
+      "sources": [
+        { "label": "Resolution 2026-069 (loan and fees)", "href": "https://www.sanleandro.org/DocumentCenter/View/16230" },
+        { "label": "Ordinance 2026-007 (no pass-through)", "href": "https://www.sanleandro.org/DocumentCenter/View/16594/Ord-2026-007-Ordinance-Rent-Program-Fee-Pass-Through" }
+      ]
+    },
+    {
+      "id": "our-law",
+      "date": "December 16, 2026",
+      "title": "Psst: they’ve been reading our rent law",
+      "tea": [
+        "Tucked into the City’s year in review is one quiet sentence. Staff wrote new procedures for the mobile home rent program and “completed an initial review of the ordinance.”",
+        "What did they find? Is anything about to change? The page doesn’t say. We think that’s a fair question, and anyone can ask it: Housing Division, 510-577-6005."
+      ],
+      "why": "This is the law that held our increase to 2.2% in 2026. The 2027 number wasn’t posted when we checked. By law it can’t be more than inflation or 4%, whichever is lower.",
+      "sources": [
+        { "label": "City’s 2026 year in review", "href": "https://www.wearourblue.org/CivicAlerts.aspx?AID=499" },
+        { "label": "2026 mobile home rent notice", "href": "https://www.sanleandro.org/DocumentCenter/View/12041/Annual-Notice-of-Allowable-Rent-Increase--Aviso-de-Aumento-Permitido" }
+      ]
+    },
+    {
+      "id": "repairs",
+      "date": "Spring 2026",
+      "title": "Whatever happened to the home repair grants?",
+      "tea": [
+        "The City used to give homeowners, mobile homes included, small grants for roofs, steps and heaters. The nonprofit running it closed in March 2024. The City’s draft spending plan for 2026-27 had no homeowner repair program in it.",
+        "Meanwhile about $1.285 million in federal money went to fix up The Surf, an affordable apartment building. That’s good for the people who live there. It leaves the rest of us asking what comes next."
+      ],
+      "why": "If you want the grants back, say so when the City plans its next federal grant budget. The last plan took public comments in April and May.",
+      "sources": [
+        { "label": "Draft 2026-27 plan", "href": "https://sanleandro.org/DocumentCenter/View/15388/20260402_26-27AAP_PublicCommentPeriod_final?bidId=" },
+        { "label": "Why the nonprofit closed, Oaklandside", "href": "https://oaklandside.org/2024/04/02/rebuilding-together-oakland-east-bay-closing/" },
+        { "label": "Repair help you can use now", "href": "/resources/#repairs" }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "How much can my space rent go up?",
+      "from": "Starter question from the editor",
+      "answers": [{ "from": "Mission Bay News", "text": "For 2026 the limit is 2.2%, once in any 12 months, with written notice first. The City sets a new number each year. To check yours, call the Housing Division at 510-577-6005.", "link": { "label": "Your rent rights", "href": "/rights/" } }]
+    },
+    {
+      "q": "Would you like the City to bring back home repair grants? What would you fix first?",
+      "from": "Starter question from the editor",
+      "answers": []
+    },
+    {
+      "q": "What do you want built at the marina, and what do you want left alone?",
+      "from": "Starter question from the editor",
+      "answers": []
+    }
+  ]
+}
