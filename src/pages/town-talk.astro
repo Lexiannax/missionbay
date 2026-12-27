@@ -1,0 +1,83 @@
+---
+import Base from '../layouts/Base.astro';
+import talk from '../data/town-talk.json';
+import links from '../data/resident-links.json';
+
+// To publish a neighbor's question or answer, add it to src/data/town-talk.json. Nothing appears here until the editor adds it.
+const mail = (subject: string, body: string) =>
+  `mailto:missionbaynews@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+const sign = '\n\nName to print (first name only, or "a neighbor"): ';
+const askLink = mail('Town Talk question', `My question for the neighbors:\n${sign}`);
+const outside = (u: string) => /^https?:/.test(u);
+---
+
+<Base title="Town Talk" description="City Hall gossip that happens to be true: San Leandro's housing and rent decisions in plain English, plus questions and answers from Mission Bay neighbors.">
+  <h1>Town Talk</h1>
+  <p class="lede">City Hall gossip that happens to be true. All the drama over housing and rent, with the receipts.</p>
+  <p class="tt-jump"><a href="#gossip">The gossip</a> <a href="#ask">Ask the neighbors</a></p>
+
+  <section id="gossip">
+    <h2>Heard over the fence</h2>
+    {talk.stories.map((s) => (
+      <article class="tt-story" id={s.id}>
+        <p class="tt-date">{s.date}</p>
+        <h3>{s.title}</h3>
+        {s.tea.map((p) => <p>{p}</p>)}
+        <p class="tt-why"><strong>Why we care:</strong> {s.why}</p>
+        <p class="tt-src"><strong>The receipts:</strong></p>
+        <ul class="tt-src-list">
+          {s.sources.map((r) => <li><a href={r.href} {...(outside(r.href) ? { target: '_blank', rel: 'noopener noreferrer' } : {})}>{r.label}</a></li>)}
+        </ul>
+      </article>
+    ))}
+    <p class="meta">Checked {talk.checked}. The jokes are ours and the facts are from the public record. This is general information, not legal advice. Got something we should fix? <a href="/contact/">Tell the editor</a>. For the plain version, see <a href="/council-records/">Council Records</a>.</p>
+  </section>
+
+  <section id="ask">
+    <h2>Ask the neighbors</h2>
+    <p>Send a question or an answer. The editor reads each one before it goes up, so it can take a few days.</p>
+    <p>
+      <a class="button dark" href={askLink}>Email a question</a>
+      <a class="button secondary" href={links.contactFormUrl} target="_blank" rel="noopener noreferrer">Use the form</a>
+    </p>
+    <p class="meta">No email? Leave a note in the MissionBayNews box at the MB Center.</p>
+
+    {talk.questions.map((q) => (
+      <article class="tt-q">
+        <h3>{q.q}</h3>
+        <p class="meta">{q.from}</p>
+        {q.answers.length === 0 && <p>No answers yet. Be the first.</p>}
+        {q.answers.map((a: any) => (
+          <div class="tt-a">
+            <p>{a.text}</p>
+            {a.link && <p><a href={a.link.href}>{a.link.label}</a></p>}
+            <p class="meta">{a.from}</p>
+          </div>
+        ))}
+        <p><a href={mail('Town Talk answer', `Question: ${q.q}\n\nMy answer:\n${sign}`)}>Send your answer</a></p>
+      </article>
+    ))}
+
+    <h3>House rules</h3>
+    <ul>
+      <li>Talk about decisions, not neighbors. We don’t print rumors about private people.</li>
+      <li>No insults, health details, street addresses or account numbers.</li>
+      <li>We print first names only, or “a neighbor” if you prefer.</li>
+      <li>The editor may shorten a message, and will leave out anything unsafe or unproven.</li>
+    </ul>
+    <p>In an emergency, call 9-1-1. For park repairs, call the park office at <a href="tel:5103524433">510-352-4433</a>.</p>
+  </section>
+</Base>
+
+<style>
+  .tt-jump { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; font-size: 1.15rem; }
+  section { scroll-margin-top: 1rem; }
+  .tt-story { border-left: 6px solid var(--gold); background: var(--alert-bg); padding: 1.1rem 1.3rem; margin: 1.5rem 0; scroll-margin-top: 1rem; }
+  .tt-story h3, .tt-q h3 { font-size: 1.45rem; line-height: 1.25; margin: 0.2rem 0 0.6rem; }
+  .tt-date { margin: 0; font-weight: 700; color: var(--muted); }
+  .tt-src { margin: 0.75rem 0 0.2rem; }
+  .tt-src-list { margin: 0; padding-left: 1.3rem; }
+  .tt-src-list li { margin: 0.35rem 0; }
+  .tt-q { border: 1px solid rgba(19, 32, 58, 0.25); padding: 1rem 1.3rem; margin: 1.25rem 0; }
+  .tt-a { border-left: 4px solid var(--gold); padding-left: 1rem; margin: 0.75rem 0; }
+</style>
