@@ -9,7 +9,7 @@ pinned: false
 draft: false
 ---
 
-Mission Bay is covered by San Leandro's Mobilehome Space Rent Stabilization Ordinance (Chapter 4-39 of the city code). It sets a yearly limit on space rent increases and gives residents a way to question charges. If a notice arrives in your mailbox, these five checks take about ten minutes.
+If you own your home and rent the space, you are covered by San Leandro's Mobilehome Space Rent Stabilization Ordinance (Chapter 4-39 of the city code). It sets a yearly limit on space rent increases and gives homeowners a way to question charges. This is not the City's Rent Review Board, which is for renters and does not take owner-occupied mobilehomes. Our [rights page](/rights/) explains the difference. If a notice arrives in your mailbox, these five checks take about ten minutes.
 
 ## 1. Is the increase within the yearly cap?
 
@@ -35,12 +35,13 @@ Read each line. Water, sewer, trash and other pass-through charges should be lis
 
 ## 5. Do your neighbors have the same notice?
 
-Compare with neighbors. If several homes got the same unexpected charge, call the City's rent program together and ask what can be done. Neighbors who compare notes catch mistakes faster.
+Compare with neighbors. If several homes got the same unexpected charge, call the City Housing Division together and ask what can be done. Neighbors who compare notes catch mistakes faster.
 
 ## Who can help, free
 
-- **City of San Leandro rent program:** 510-577-6006, to ask about or dispute a charge.
-- **ECHO Housing tenant counseling:** 510-581-9380.
+- **City of San Leandro Housing Division:** 510-577-6006, to ask about or dispute a space rent charge. Say it is about mobilehome space rent under Chapter 4-39.
+- **California HCD Mobilehome Residency Law Protection Program:** 800-952-8356, state help for mobilehome owners.
+- **ECHO Housing counseling:** 510-581-9380. ECHO mainly serves renters, so ask whether they can help.
 - More groups are on our [Resources page](/resources/).
 
-Keep copies of every notice and letter. This article is general information, not legal advice. For the full rules and two real appeal decisions, read [Your Rights Under San Leandro's RSO](/rights/).
+Keep copies of every notice and letter. This article is general information, not legal advice. For the full rules and two real appeal decisions, read [Your Rights as a Mobilehome Owner](/rights/).

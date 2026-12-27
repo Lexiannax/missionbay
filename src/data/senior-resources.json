@@ -20,7 +20,7 @@
       { "name": "In-Home Supportive Services", "phone": "(510) 577-1900" },
       { "name": "Alzheimer's Services of the East Bay", "phone": "(510) 644-8292" },
       { "name": "Family Caregiver Alliance", "phone": "(800) 445-8106" },
-      { "name": "LIFE ElderCare", "phone": "(510) 894-0370" },
+      { "name": "LIFE ElderCare", "note": "Number from our newsletter, not yet checked online. Call to confirm.", "phone": "(510) 894-0370" },
       { "name": "Center for Independent Living", "phone": "(510) 841-4776" },
       { "name": "Center for Elders' Independence (PACE)", "note": "1850 Fairway Dr, San Leandro", "phone": "844-319-1150" },
       { "name": "California Department of Aging", "phone": "(800) 510-2020" },
@@ -93,10 +93,10 @@
       { "name": "Davis Street Family Resource Center, food pantry", "note": "3081 Teagarden St, San Leandro. Monday to Friday.", "phone": "(510) 347-4620" },
       { "name": "Mercy Brown Bag Program, extra groceries", "note": "3431 Foothill Blvd, Oakland. Scheduled distribution.", "phone": "(510) 534-8540 ext. 369", "tel": "5105348540,369" },
       { "name": "Alameda County Community Food Bank and Mobile Pantry", "note": "7900 Edgewater Dr, Oakland. Through partners and mobile stops.", "phone": "(510) 635-3663" },
-      { "name": "Cross Streets Community Food Pantry", "note": "20600 John Dr, Castro Valley. By appointment.", "phone": "(510) 537-2464" },
+      { "name": "Cross Streets Community Food Pantry", "note": "20600 John Dr, Castro Valley. By appointment. Number not yet checked online, call to confirm.", "phone": "(510) 537-2464" },
       { "name": "San Lorenzo Family Help Center", "note": "20960 Corsair Blvd, Hayward. By appointment, Mon, Fri, Sat.", "phone": "(341) 314-6770" },
       { "name": "South Hayward Parish", "note": "27287 Patrick Ave, Hayward. By appointment.", "phone": "(510) 785-3663" },
-      { "name": "Ashland Cherryland Food Pantry", "note": "27880 Hesperian Blvd, Hayward. Weekly distributions.", "phone": "(510) 606-8676" },
+      { "name": "Ashland Cherryland Food Pantry", "note": "27880 Hesperian Blvd, Hayward. Weekly distributions. Number not yet checked online, call to confirm.", "phone": "(510) 606-8676" },
       { "name": "J-Sei Japanese Meals Program", "note": "1285 66th St, Emeryville. Call for schedule.", "phone": "(510) 654-4000" }
     ]
   },

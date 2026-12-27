@@ -17,7 +17,7 @@
     { "park": "Livermore Mobile Home Park", "city": "Livermore", "spaces": "~140", "type": "AA", "rent": "~$1,000/mo", "rso": "No RSO", "protected": false }
   ],
   "cities": [
-    { "city": "San Leandro", "ordinance": "RSO Title 4, Ch. 4-39", "cap": "2.2%", "notes": "90-day notice. Capital improvements need city approval. Once every 12 months. Long-term leases covered since 2025. 510-577-6006", "home": true },
+    { "city": "San Leandro", "ordinance": "Mobilehome Space RSO, Ch. 4-39", "cap": "2.2%", "notes": "Mobilehome space rent: lower of 4% or CPI. 90-day notice. Capital improvements need city approval. Once every 12 months. Long-term leases covered since 2025. 510-577-6006", "home": true },
     { "city": "Oakland", "ordinance": "Mobilehome RSO", "cap": "CPI-based", "notes": "Strongest in county." },
     { "city": "Hayward", "ordinance": "Ord. 20-01 (2020)", "cap": "CPI-based", "notes": "Strong resident petition rights." },
     { "city": "Fremont", "ordinance": "None", "cap": "No cap", "notes": "Market rate increases permitted." },
