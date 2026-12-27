@@ -45,6 +45,8 @@ We found no California program that freezes seniors' tax at $2,000. The state ca
 - Applying is free. Never give your Medicare number to someone who contacts you out of the blue.
 - For free Medicare advice, call HICAP at [800-434-0222](tel:8004340222).
 
+**More help:** see [Help paying bills](/resources/#bills) in our Senior Resource Guide, and [Winter help close to home](/articles/winter-help-for-seniors-meals-rides-bills/) for meals, rides and heating bills.
+
 </section>
 
 <section id="espanol" lang="es" translate="no" class="lang-block notranslate">
@@ -87,6 +89,8 @@ No encontramos ningún programa de California que congele en $2,000 el impuesto 
 - Solicitar es gratis. Nunca dé su número de Medicare a alguien que se comunique con usted sin que lo haya pedido.
 - Para recibir orientación gratuita sobre Medicare, llame a HICAP al [800-434-0222](tel:8004340222).
 
+**Más ayuda:** vea [Help paying bills](/resources/#bills) en nuestra guía de recursos para personas mayores (en inglés).
+
 </section>
 
 <section id="chinese" lang="zh-Hant" translate="no" class="lang-block notranslate">
@@ -128,6 +132,8 @@ California LifeLine 每戶可為一部家用電話或手機每月減免最多 $1
 - 在獲得批准之前，請繼續支付帳單。
 - 申請是免費的。切勿把您的 Medicare 號碼告訴主動聯絡您的陌生人。
 - 如需免費的 Medicare 諮詢，請致電 HICAP：[800-434-0222](tel:8004340222)。
+
+**更多協助：** 請參閱我們長者資源指南中的 [Help paying bills](/resources/#bills)（英文）。
 
 </section>
 
