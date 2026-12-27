@@ -2,6 +2,8 @@
 title: "Got a rent increase notice? Five things to check"
 date: 2026-12-27
 summary: San Leandro limits how much space rent can rise each year at mobile home parks. Before you pay a new amount, here is a short checklist, with the numbers for 2026 and who to call for free help.
+image: /photos/entrance-arch.jpg
+imageAlt: "The white arched walkway at the Mission Bay entrance, with roses beside the path"
 category: Rent & Rights
 pinned: false
 draft: false

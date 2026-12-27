@@ -2,6 +2,8 @@
 title: "Winter help close to home: meals, rides and heating bills"
 date: 2026-12-27
 summary: Short days and cold nights can make errands and bills harder. These local programs, most of them free or low cost, help Mission Bay neighbors get a hot meal, a ride or help with the PG&E bill.
+image: /photos/clubhouse-fountain.jpg
+imageAlt: "The clubhouse and the pond fountain"
 category: Community
 pinned: false
 draft: false

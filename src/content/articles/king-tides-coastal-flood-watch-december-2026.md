@@ -2,6 +2,8 @@
 title: "King tides this week: what the Coastal Flood Watch means for Mission Bay"
 date: 2026-12-27
 summary: The National Weather Service expects the highest tides of the winter along the bay shoreline from Sunday through New Year's Day. Here is what the forecast says, which mornings matter most, and simple steps to take now.
+image: /photos/low-tide.jpg
+imageAlt: "Low tide on the San Leandro shoreline, with old wooden pilings and a pink evening sky"
 category: Health & Safety
 pinned: true
 draft: false
