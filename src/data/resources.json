@@ -14,7 +14,8 @@
   {
     "name": "California HCD — Mobile Home Complaints",
     "note": "State agency that handles mobile home complaints.",
-    "url": "https://www.hcd.ca.gov/manufactured-and-mobile-homes"
+    "phone": "800-952-8356",
+    "url": "https://www.hcd.ca.gov/mmh/mac"
   },
   {
     "name": "California Mobilehome Residency Law (Civil Code 798)",
@@ -24,17 +25,18 @@
   {
     "name": "GSMOL — Golden State Manufactured-Home Owners League",
     "note": "Statewide organization for mobile home owners.",
-    "phone": "831-688-1293",
+    "phone": "800-888-1727",
     "url": "https://www.gsmol.org"
   },
   {
     "name": "Bay Area Legal Aid",
-    "note": "Free legal help for people who qualify.",
+    "note": "Free civil legal help for people with low incomes. Legal Advice Line.",
+    "phone": "800-551-5554",
     "url": "https://baylegal.org"
   },
   {
     "name": "MHAction — Resident Organizing",
-    "note": "Active at Mission Bay.",
+    "note": "Resident organizing group. Mission Bay residents have shared their stories on its site.",
     "url": "https://mhaction.org"
   },
   {

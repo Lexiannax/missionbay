@@ -20,7 +20,7 @@
       { "name": "In-Home Supportive Services", "phone": "(510) 577-1900" },
       { "name": "Alzheimer's Services of the East Bay", "phone": "(510) 644-8292" },
       { "name": "Family Caregiver Alliance", "phone": "(800) 445-8106" },
-      { "name": "LIFE ElderCare", "note": "Number from our newsletter, not yet checked online. Call to confirm.", "phone": "(510) 894-0370" },
+      { "name": "LIFE ElderCare", "note": "39055 Hastings St, Suite 208, Fremont.", "phone": "(510) 894-0370", "url": "https://lifeeldercare.org/" },
       { "name": "Center for Independent Living", "phone": "(510) 841-4776" },
       { "name": "Center for Elders' Independence (PACE)", "note": "1850 Fairway Dr, San Leandro", "phone": "844-319-1150" },
       { "name": "California Department of Aging", "phone": "(800) 510-2020" },
@@ -49,7 +49,7 @@
       {"name": "Energy bill past due or shut-off notice: LIHEAP", "phone": "(510) 881-0300", "note": "Can help pay an energy bill you owe now, when funds are available. Run by Spectrum Community Services.", "who": "monthly household income under about $3,170 for one person, or $4,145 for two.", "how": "call and say if you have a shut-off notice, and that the park bills you. Have your latest bill, 30 days of income papers and photo ID ready."},
       {"name": "Medical equipment at home: PG&E Medical Baseline", "phone": "(800) 743-5000", "note": "Gives you more energy at the lowest price. Income does not matter.", "who": "someone at home needs a qualifying medical device, or extra heating or cooling for a medical condition.", "how": "a medical practitioner must sign the form. If the park bills you, you also need the park's PG&E account number."},
       {"name": "Phone: California LifeLine", "phone": "(866) 272-0357", "note": "Up to $19 a month off one home or cell phone per household.", "who": "yearly household income of $24,600 or less for one person, or $33,300 for two, or someone at home gets Medi-Cal, CalFresh or SSI.", "how": "ask your phone company, call, or apply online. Renew every year.", "url": "https://www.californialifeline.com"},
-      {"name": "Property tax: Property Tax Postponement", "phone": "(800) 952-5661", "note": "A state loan at 5 percent interest, secured by your home. It must be paid back.", "who": "age 62 or over, blind or disabled, 2025 household income of $57,002 or less, at least 40 percent equity and no reverse mortgage. Mobile homes built before June 15, 1976 do not qualify, so check the build date on your title first.", "how": "call the State Controller. The deadline is February 10, 2027, and money is limited.", "url": "https://sco.ca.gov/ard_ptp_faq.html"},
+      {"name": "Property tax: Property Tax Postponement", "phone": "(800) 952-5661", "note": "Lets you put off this year's property tax. For people 62 or older, blind or disabled, with household income of $57,002 or less and at least 40% equity. It is a loan at 5% a year that must be paid back. File by February 10, 2027. Mobilehome owners with unpaid back taxes do not qualify.", "who": "age 62 or over, blind or disabled, 2025 household income of $57,002 or less, at least 40 percent equity and no reverse mortgage. Mobile homes built before June 15, 1976 do not qualify, so check the build date on your title first.", "how": "call the State Controller. The deadline is February 10, 2027, and money is limited.", "url": "https://sco.ca.gov/ard_ptp_faq.html"},
       {"name": "Not sure where to start with Medicare? HICAP, free advice", "phone": "(800) 434-0222"}
     ]
   },
@@ -59,9 +59,9 @@
     "note": "Most of these depend on income, and funds can run out. The nonprofit that ran the City of San Leandro repair grants closed in 2024. Ask before you sign anything whether the help is free or a loan. Checked December 27, 2026.",
     "items": [
       { "name": "PG&E Energy Savings Assistance, free home upgrades", "note": "Includes mobile homes at least five years old. May repair or replace a gas furnace or water heater that is broken or unsafe. If the park bills you for energy, ask whether you can still apply.", "phone": "(800) 933-9555", "url": "https://www.pge.com/esa" },
-      { "name": "Spectrum Community Services, free weatherization", "note": "Alameda County residents. Have a full energy bill and proof of income ready.", "phone": "(510) 881-0300 ext. 272", "tel": "5108810300,272" },
+      { "name": "Spectrum Community Services, free weatherization", "note": "Alameda County residents. Have a full energy bill and proof of income ready.", "phone": "(510) 881-0300", "url": "https://www.spectrumcs.org/energy-services/weatherization", "tel": "5108810300,272" },
       { "name": "Habitat for Humanity East Bay/Silicon Valley, mobile home repair loans", "note": "No interest. This is a loan tied to your home. After 10 years part is forgiven each year, and all of it by year 20. Ask if funds are open.", "phone": "(866) 450-4432", "url": "https://www.habitatebsv.org/services/home-repair/mobile-home" },
-      { "name": "Rebuilding Together East Bay Network, Safe at Home", "note": "Free grab bars, handrails, ramps and safety repairs for low-income homeowners 62 and over or disabled. Coverage varies by city, so ask if San Leandro is included.", "phone": "(510) 644-8979", "url": "https://rtebn.org/apply-now/" },
+      { "name": "Rebuilding Together East Bay Network, Safe at Home", "note": "Free safety repairs such as grab bars, railings and ramps. You must own your home, meet income limits, and be 62 or older, disabled, or a veteran. Apply with their paper application. Ask whether they serve San Leandro.", "phone": "(510) 644-8979", "url": "https://www.rtebn.org/individual-volunteers" },
       { "name": "City of San Leandro Housing Division", "note": "Ask whether the City has any repair grants for mobile homes now.", "phone": "(510) 577-6004" }
     ]
   },
@@ -93,10 +93,10 @@
       { "name": "Davis Street Family Resource Center, food pantry", "note": "3081 Teagarden St, San Leandro. Monday to Friday.", "phone": "(510) 347-4620" },
       { "name": "Mercy Brown Bag Program, extra groceries", "note": "3431 Foothill Blvd, Oakland. Scheduled distribution.", "phone": "(510) 534-8540 ext. 369", "tel": "5105348540,369" },
       { "name": "Alameda County Community Food Bank and Mobile Pantry", "note": "7900 Edgewater Dr, Oakland. Through partners and mobile stops.", "phone": "(510) 635-3663" },
-      { "name": "Cross Streets Community Food Pantry", "note": "20600 John Dr, Castro Valley. By appointment. Number not yet checked online, call to confirm.", "phone": "(510) 537-2464" },
+      { "name": "Cross Streets Community Food Pantry", "note": "20600 John Dr, Castro Valley. Helpline on their own site. Home delivery: pantry@crossstreets.org.", "phone": "(510) 560-3106", "url": "https://sites.google.com/view/crossstreets/gethelp/food-pantry" },
       { "name": "San Lorenzo Family Help Center", "note": "20960 Corsair Blvd, Hayward. By appointment, Mon, Fri, Sat.", "phone": "(341) 314-6770" },
       { "name": "South Hayward Parish", "note": "27287 Patrick Ave, Hayward. By appointment.", "phone": "(510) 785-3663" },
-      { "name": "Ashland Cherryland Food Pantry", "note": "27880 Hesperian Blvd, Hayward. Weekly distributions. Number not yet checked online, call to confirm.", "phone": "(510) 606-8676" },
+      { "name": "Other food pantries near you", "note": "Call 2-1-1 for current pantry times. (We removed a pantry listing we could not confirm.)", "phone": "211" },
       { "name": "J-Sei Japanese Meals Program", "note": "1285 66th St, Emeryville. Call for schedule.", "phone": "(510) 654-4000" }
     ]
   },
@@ -126,7 +126,7 @@
       { "name": "Mission Bay park office (BSM)", "note": "Shannon Howard, Community Administrator. missionbay@bsm-group.com. Fax (510) 352-3347.", "phone": "(510) 352-4433" },
             { "name": "San Leandro City Council office", "note": "City Hall, 835 E 14th St. CityCouncil@sanleandro.org. Councilmember Fred Simon (District 4, our district): fsimon@sanleandro.org", "phone": "(510) 577-3357" },
       { "name": "Mayor Juan González III", "note": "jgonzalez@sanleandro.org", "phone": "(510) 577-3355" },
-      { "name": "Alameda County Fire, Fire and Life Safety Services", "note": "Deputy Chief Paige Bowie, paige.bowie@alamedacountyfire.gov", "phone": "(510) 693-3403" }
+      { "name": "Alameda County Fire, Fire and Life Safety Services", "note": "Deputy Chief Paige Bowie, paige.bowie@alamedacountyfire.gov. This direct number was given to us; the department's main business line is (925) 447-4257.", "url": "https://alamedacountyfire.gov/about-us/", "phone": "(510) 693-3403" }
     ]
   }
 ]

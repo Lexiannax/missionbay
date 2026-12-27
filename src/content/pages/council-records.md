@@ -24,7 +24,7 @@ This page collects public records from San Leandro's City Council and staff repo
 - **Income-based limits rejected.** Staff did not include means testing because of legal risk. Source: same presentation.
 - **Income-based senior protections proposed.** Reported by the landlord association as an alternative offered by Mayor Gonzalez before the February vote. Source: [EBRHA](https://www.ebrha.com/news/san-leandro-chooses-politics-over-evidence).
 - **Meetings held at the Senior Community Center.** The September 9, 2025 community meeting had 49 attendees and the September 4 tenants meeting had 15. Source: [October 13, 2025 work session](https://www.sanleandro.org/DocumentCenter/View/14185/Powerpoint_101325_Draft-Rent-Stabilization-Ordinance?bidId=).
-- **Upcoming.** The city lists a Rent Program open house on November 16, 2026, covering the rent registry, rent stabilization and resources for tenants and owners. Source: [City of San Leandro newsflash](http://www.sanleandro.org/m/newsflash/Home/Detail/476).
+- **Upcoming.** The city lists a Rent Program open house on November 16, 2026, covering the rent registry, rent stabilization and resources for tenants and owners. The City's announcement has since been taken down. See the [City Rent Program page](https://www.sanleandro.org/1483/Rent-Program) for current events.
 
 ## Other meeting records
 
