@@ -32,10 +32,13 @@ const { target } = Astro.props;
     play.addEventListener('click', () => {
       window.speechSynthesis.cancel();
       // Read one paragraph at a time; long single passages can cut off in some browsers.
-      const parts = Array.from(source.querySelectorAll('h1, h2, h3, p, li')).map((el) => el.textContent?.trim() ?? '').filter(Boolean);
-      parts.forEach((text, i) => {
+      const parts = Array.from(source.querySelectorAll('h1, h2, h3, p, li'))
+        .map((el) => ({ text: el.textContent?.trim() ?? '', lang: el.closest('section[lang]')?.getAttribute('lang') ?? 'en' }))
+        .filter((part) => part.text);
+      const voices: Record<string, string> = { en: 'en-US', es: 'es-US', 'zh-Hant': 'zh-TW' };
+      parts.forEach(({ text, lang }, i) => {
         const u = new SpeechSynthesisUtterance(text);
-        u.lang = 'en-US';
+        u.lang = voices[lang] ?? lang;
         u.rate = 0.9;
         if (i === parts.length - 1) u.onend = finish;
         u.onerror = finish;
