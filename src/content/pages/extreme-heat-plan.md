@@ -49,7 +49,7 @@ Several days and nights of hot weather in a row can be very dangerous. Getting t
 
 Your VIEU block captain can help you find a buddy. Questions: **Peter Cleaveland, VIEU, [510-351-1742](tel:5103511742).**
 
-More: [HeatReadyCA.com](https://heatreadyca.com/). See also the [Power Outage Plan](/emergency-plans/power-outage-plan/) if the heat comes with an outage.
+More: [Heat Ready CA](https://heatready.ca.gov/). See also the [Power Outage Plan](/emergency-plans/power-outage-plan/) if the heat comes with an outage.
 
 ---
 

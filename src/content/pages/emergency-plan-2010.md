@@ -323,4 +323,4 @@ For additional information, please contact The Humane Society of the United Stat
 - **California Emergency Management Agency (Cal EMA):** (916) 845-8510
 - **American Red Cross**, Disaster Assistance Division: (916) 368-3130
 - **Federal Emergency Management Agency**, Disaster Assistance. Apply by phone: (800) 621-FEMA (3362)
-- **The Humane Society of the United States:** [www.humanesociety.org](https://www.humanesociety.org), (202) 452-1100
+- **The Humane Society of the United States** (now called Humane World for Animals): [pet disaster preparedness](https://www.humaneworld.org/en/resources/pet-disaster-preparedness), (202) 452-1100
