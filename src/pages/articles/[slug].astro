@@ -16,7 +16,7 @@ const { title, date, summary, category, image, imageAlt } = article.data;
 
 <Base title={title} description={summary} image={image}>
   <article class="prose">
-    <p class="meta"><span class="tag">{category}</span>{formatDay(date)}</p>
+    <p class="meta"><span class="tag" data-cat={category}>{category}</span>{formatDay(date)}</p>
     <h1>{title}</h1>
     {image && <img class="article-image" src={image} alt={imageAlt} />}
     <ReadAloud target="article-text" />

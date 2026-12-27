@@ -45,12 +45,12 @@ const gallery = [
 ];
 
 const guides = [
-  { icon: 'wave', href: '/emergency-plans/flood-and-storm-plan/', title: 'Flood and storm plan', text: 'Before, during and after a storm.' },
-  { icon: 'bolt', href: '/emergency-plans/power-outage-plan/', title: 'Power outage plan', text: 'Food, medicine and devices.' },
-  { icon: 'key', href: '/rights/', title: 'Your rent rights', text: 'The 2026 cap and notice rules.' },
-  { icon: 'phone', href: '/resources/#seniors', title: 'Senior resource guide', text: '58 tap-to-call numbers.' },
-  { icon: 'bag', href: '/emergency-plans/household-plan/', title: 'Household plan', text: 'Go Bag and Stay Box lists.' },
-  { icon: 'paper', href: '/newsletter/', title: 'Newsletter archive', text: `${issues} issues since 2022.` },
+  { color: 'teal', icon: 'wave', href: '/emergency-plans/flood-and-storm-plan/', title: 'Flood and storm plan', text: 'Before, during and after a storm.' },
+  { color: 'gold', icon: 'bolt', href: '/emergency-plans/power-outage-plan/', title: 'Power outage plan', text: 'Food, medicine and devices.' },
+  { color: 'plum', icon: 'key', href: '/rights/', title: 'Your rent rights', text: 'The 2026 cap and notice rules.' },
+  { color: 'coral', icon: 'phone', href: '/resources/#seniors', title: 'Senior resource guide', text: '58 tap-to-call numbers.' },
+  { color: 'sage', icon: 'bag', href: '/emergency-plans/household-plan/', title: 'Household plan', text: 'Go Bag and Stay Box lists.' },
+  { color: 'sky', icon: 'paper', href: '/newsletter/', title: 'Newsletter archive', text: `${issues} issues since 2022.` },
 ];
 const icons: Record<string, string> = {
   wave: 'M2 15c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2M2 20c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2M12 3v7M8.5 6.5 12 10l3.5-3.5',
@@ -75,6 +75,7 @@ const icons: Record<string, string> = {
         <a class="button ghost" href="/newsletter/">Newsletter archive</a>
       </div>
     </div>
+    <svg class="splash-wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 C 240 0 480 0 720 30 S 1200 60 1440 20 V60 H0Z" fill="var(--gold)" /></svg>
   </section>
 
   {pinned && (
@@ -102,7 +103,7 @@ const icons: Record<string, string> = {
           </a>
         )}
         <div class="feature-body">
-          <p class="meta"><span class="tag">{featured.data.category}</span>{formatDay(featured.data.date)}</p>
+          <p class="meta"><span class="tag" data-cat={featured.data.category}>{featured.data.category}</span>{formatDay(featured.data.date)}</p>
           <h3><a href={`/articles/${featured.id}/`}>{featured.data.title}</a></h3>
           <p>{featured.data.summary}</p>
           <a class="read-more" href={`/articles/${featured.id}/`}>Read the full story →</a>
@@ -114,7 +115,7 @@ const icons: Record<string, string> = {
             {a.data.image && (
               <a href={`/articles/${a.id}/`} tabindex="-1" aria-hidden="true"><img src={a.data.image} alt="" loading="lazy" decoding="async" /></a>
             )}
-            <p class="meta"><span class="tag">{a.data.category}</span>{formatDay(a.data.date)}</p>
+            <p class="meta"><span class="tag" data-cat={a.data.category}>{a.data.category}</span>{formatDay(a.data.date)}</p>
             <h3><a href={`/articles/${a.id}/`}>{a.data.title}</a></h3>
           </article>
         ))}
@@ -127,8 +128,8 @@ const icons: Record<string, string> = {
     <section class="week">
       <h2>This week at the clubhouse</h2>
       <ol class="week-days">
-        {week.map((d) => (
-          <li class={d.items.length ? '' : 'quiet'}>
+        {week.map((d, i) => (
+          <li class={`${d.items.length ? `c${i % 5}` : 'quiet'}${i === 0 ? ' today-card' : ''}`}>
             <p class="day"><strong>{d.label}</strong> {d.date}</p>
             {d.items.length ? (
               <ul>{d.items.map((t) => <li>{t}</li>)}</ul>
@@ -159,11 +160,28 @@ const icons: Record<string, string> = {
     <p class="around-credit">Photos by Alexandra McKeever. <a href="/photos/">See all photos and the Plants Story video →</a></p>
   </section>
 
+  <section class="spotlight" aria-labelledby="spotlight-h">
+    <div class="spot-art" aria-hidden="true">
+      <svg viewBox="0 0 120 120" width="120" height="120" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="60" cy="60" r="56" stroke-dasharray="4 8" />
+        <circle cx="60" cy="46" r="16" />
+        <path d="M30 92c4-16 16-24 30-24s26 8 30 24" />
+        <path d="M92 22l3 7 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z" fill="currentColor" stroke="none" />
+      </svg>
+    </div>
+    <div>
+      <p class="band-label">Coming soon</p>
+      <h2 id="spotlight-h">Neighbor Spotlight</h2>
+      <p>Every month we want to introduce one neighbor: the gardener with the best dahlias, the person who has lived here since 1971, the volunteer who checks on everyone after a storm. Know someone? Ask them first, then tell us.</p>
+      <a class="button dark" href="/contact/">Nominate a neighbor</a>
+    </div>
+  </section>
+
   <section class="guides">
     <h2>Guides for residents</h2>
     <ul class="guide-tiles">
       {guides.map((g) => (
-        <li>
+        <li class={`t-${g.color}`}>
           <a href={g.href}>
             <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={icons[g.icon]} /></svg>
             <strong>{g.title}</strong>
@@ -206,7 +224,7 @@ const icons: Record<string, string> = {
   .splash-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
   .splash::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(13,23,44,0.05) 20%, rgba(13,23,44,0.55) 55%, rgba(13,23,44,0.9) 100%); }
   .splash-text { position: relative; z-index: 1; max-width: 64rem; width: 100%; margin: 0 auto; padding: 2rem 1.25rem 2.75rem; color: #fff; }
-  .splash .splash-eyebrow { font-family: var(--label); font-size: 0.8rem; letter-spacing: 0.35em; text-transform: uppercase; color: var(--gold); margin: 0 0 0.5rem; }
+  .splash .splash-eyebrow { text-shadow: 0 1px 6px rgba(0,0,0,0.7); font-weight: 600; font-family: var(--label); font-size: 0.8rem; letter-spacing: 0.35em; text-transform: uppercase; color: var(--gold); margin: 0 0 0.5rem; }
   .splash h1 { color: #fff; font-size: clamp(2.4rem, 7vw, 4.2rem); max-width: 14ch; margin: 0 0 0.75rem; text-shadow: 0 2px 12px rgba(0,0,0,0.35); }
   .splash .splash-lede { color: #fff; font-size: 1.15rem; max-width: 34rem; margin: 0 0 1.4rem; }
   .splash-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
@@ -283,7 +301,43 @@ const icons: Record<string, string> = {
   .join .band-title { color: var(--navy); margin: 0 0 0.4rem; }
   .join p { margin: 0 0 1rem; }
 
+  /* Color and energy */
+  .splash-wave { position: absolute; left: 0; right: 0; bottom: -1px; width: 100%; height: 2.6rem; z-index: 1; }
+  .splash-text { padding-bottom: 4rem; }
+  .ribbon { width: 100vw; margin-left: calc(50% - 50vw); padding-left: max(1.25rem, calc(50vw - 32rem + 1.25rem)); padding-right: max(1.25rem, calc(50vw - 32rem + 1.25rem)); }
+  .glance { width: 100vw; margin-left: calc(50% - 50vw); background: var(--navy); border: 0; padding: 1.75rem max(1.25rem, calc(50vw - 32rem)); }
+  .glance li { border-left-color: rgba(212,175,55,0.35); }
+  .glance strong { color: var(--gold); font-size: 2.8rem; }
+  .glance span { color: #fff; }
+  .week-days > li.c0 { background: var(--teal); } .week-days > li.c1 { background: var(--coral); } .week-days > li.c2 { background: var(--plum); } .week-days > li.c3 { background: var(--sage); } .week-days > li.c4 { background: var(--sky); }
+  .week-days > li .day, .week-days > li .day strong { color: #fff; }
+  .week-days > li.today-card { background: var(--gold); color: var(--navy); }
+  .week-days > li.today-card .day, .week-days > li.today-card .day strong { color: var(--navy); }
+  .week-days > li.today-card ul li { border-top-color: rgba(19,32,58,0.25); }
+  .week-days ul li { border-top-color: rgba(255,255,255,0.3); }
+  .week-days > li.quiet .day, .week-days > li.quiet .day strong { color: var(--gold-ink); }
+  .guide-tiles a { border: 0; color: #fff; }
+  .guide-tiles svg { color: #fff; }
+  .guide-tiles strong { color: #fff; }
+  .guide-tiles span { color: rgba(255,255,255,0.88); }
+  .guide-tiles .t-teal a { background: var(--teal); } .guide-tiles .t-plum a { background: var(--plum); } .guide-tiles .t-coral a { background: var(--coral); }
+  .guide-tiles .t-sage a { background: var(--sage); } .guide-tiles .t-sky a { background: var(--sky); }
+  .guide-tiles .t-gold a { background: var(--gold); color: var(--navy); } .guide-tiles .t-gold strong, .guide-tiles .t-gold svg, .guide-tiles .t-gold span { color: var(--navy); }
+  .guide-tiles a:hover { filter: brightness(1.1); transform: translateY(-2px); }
+  .guide-tiles a { transition: transform 0.2s, filter 0.2s; }
+  .spotlight { display: grid; grid-template-columns: auto 1fr; gap: 1.75rem; align-items: center; margin: 3rem 0 0; padding: 2rem; background: #fbe9e3; border-left: 8px solid var(--coral); }
+  .spotlight h2 { margin: 0.1rem 0 0.6rem; border: 0; padding: 0; }
+  .spotlight .band-label { color: var(--coral); margin: 0; }
+  .spot-art { color: var(--coral); }
+  .join { background: var(--teal); border: 0; color: #fff; }
+  .join .band-title { color: #fff; }
+  .join .button.dark { background: #fff; color: var(--teal); border-color: #fff; }
+  .stories h2, .week h2, .life h2, .guides h2 { border-bottom: 0; position: relative; padding-bottom: 0.6rem; }
+  .stories h2::after, .week h2::after, .life h2::after, .guides h2::after { content: ''; position: absolute; left: 0; bottom: 0; width: 5rem; height: 5px; background: linear-gradient(90deg, var(--teal) 0 25%, var(--coral) 25% 50%, var(--gold) 50% 75%, var(--plum) 75%); }
+  .feature { border: 0; box-shadow: 0 10px 30px rgba(19,32,58,0.12); }
+
   @media (max-width: 48rem) {
+    .spotlight { grid-template-columns: 1fr; padding: 1.5rem; text-align: left; }
     .splash { min-height: 34rem; }
     .ribbon { flex-wrap: wrap; gap: 0.5rem 0.75rem; }
     .ribbon-text { font-size: 1.15rem; flex-basis: calc(100% - 2.5rem); }

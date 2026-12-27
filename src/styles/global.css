@@ -285,3 +285,13 @@ tr.home td, tr.home th { background: var(--alert-bg); }
   .event-list li { grid-template-columns: 4.5rem 1fr; gap: 0.9rem; }
   .masthead .name { letter-spacing: 0.18em; }
 }
+
+/* Category colors: one solid color per section, white text (all at least 4.5:1). */
+:root { --teal: #0f6e74; --coral: #b8432a; --sage: #4f6f40; --plum: #6b3f69; --sky: #23609f; }
+.tag[data-cat] { color: #fff; border-color: transparent; background: var(--navy); }
+.tag[data-cat="Health & Safety"] { background: var(--teal); }
+.tag[data-cat="Community"] { background: var(--coral); }
+.tag[data-cat="Rent & Rights"] { background: var(--plum); }
+.tag[data-cat="Events & Clubs"] { background: var(--sage); }
+.tag[data-cat="Local Government"] { background: var(--sky); }
+.tag[data-cat="Neighbor Spotlight"] { background: var(--gold); color: var(--navy); }
