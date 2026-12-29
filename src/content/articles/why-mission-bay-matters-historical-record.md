@@ -27,7 +27,9 @@ Near the mouth of San Lorenzo Creek was **Roberts Landing**, founded in 1850 as 
 
 ## A timeline of Mission Bay
 
-**1971.** The community is established. City hearing records say the sound wall along Santa Ynez, beside the railroad, was built around the same time. The same document also gives 1976, so the exact year is not settled.
+**1964.** Marina High School opens on Wicks Boulevard, close to where Mission Bay would be built. It closes in 1982. Part of the school was saved and is now the Marina Community Center.
+
+**1971.** Mission Bay opens. The owner's website calls it the first "double-wide" mobile home community in Alameda County, with early California and Spanish-style buildings. We have not yet found an outside record that confirms the "first" claim. City hearing records say the sound wall along Santa Ynez, beside the railroad, was built around the same time. The same document also gives 1976, so the exact year is not settled.
 
 **1970s to 1980s.** One resident of more than 40 years told the group MHAction that her parents' space rent was $250 when they moved in. She remembered exercise classes, card groups and social events. This is one person's account.
 
@@ -43,7 +45,7 @@ Near the mouth of San Lorenzo Creek was **Roberts Landing**, founded in 1850 as 
 
 **2025.** Our residents' association asks the City Council to rewrite the 2019 law, saying residents have waited years. The City's yearly housing report lists changing the law as a Council priority for 2025.
 
-**2026.** The yearly cap on space rent increases is 2.2 percent.
+**2026.** The yearly cap on space rent increases is 2.2 percent. In February, the Council adopts a separate rent law for apartments, which starts in January 2027. Changing the mobile home law is put off. At a July 13 work session, City staff said community outreach would begin in March 2027, public hearings would start near the end of 2027, and a draft would come forward in 2028 if there is funding. Two speakers told the Council that was too long to wait.
 
 ## Why the rent agreement is important
 
@@ -60,7 +62,7 @@ Our place on the bay is part of the record too. The City's safety plan names the
 ## What we still need to find
 
 - **The original rent agreement.** Who signed it, when, and what did it promise? The City Clerk may have a copy.
-- **The opening.** Who built Mission Bay, and what stood on the land just before 1971?
+- **The opening.** Who designed and built Mission Bay, and what stood on the land just before 1971? Was it really the first double-wide park in the county?
 - **The early residents.** Who moved in first, and what was it like?
 
 Do you have an old lease, a photo, a brochure or a newsletter from the early years? [Tell the editor](/contact/). We will not print a name or photo without permission.
@@ -72,8 +74,14 @@ Do you have an old lease, a photo, a brochure or a newsletter from the early yea
 - [Mission Bay appeal decision, February 3, 2023 (PDF)](/uploads/mission-bay-appeal-decision-2023.pdf)
 - [Public Interest Law Project on the Bayshore Commons ruling](https://www.pilpca.org/postings/appellate-court-decision-protects-residents-from-unlawful-rent-increases-at-san-leandro-mobilehome-park)
 - [Report on the February 18, 2025 City Council meeting](https://citizenportal.ai/articles/6666166/california/alameda-county/san-leandro/mission-bay-residents-urge-san-leandro-to-act-on-mobile-home-rent-stabilization-rewrite)
+- [July 13, 2026 City Council work session, meeting transcript](https://public-meetings.burke.services/san-leandro/2026-07-13-city-council-work-session.html)
+- [City of San Leandro: Rent program history](https://www.sanleandro.org/1684/Program-History)
+- [Mission Bay page on the park owner's website, BSM](https://bsmcommunities.com/comms/missbay/index.htm)
+- [Wikipedia: Marina High School](https://en.wikipedia.org/wiki/Marina_High_School_(San_Leandro,_California))
 - [A longtime resident's story, MHAction](https://www.mhaction.org/stories-blog/joan-cirillo)
 - [CBS News on the 2017 fire](https://www.cbsnews.com/sanfrancisco/news/two-die-in-san-leandro-mobile-home-fire/)
 - [Wikipedia: Roberts Landing](https://en.wikipedia.org/wiki/Roberts_Landing,_California)
+
+**Updated December 29, 2026:** added the 2026 timeline for changing the rent law, the owner's description of the 1971 opening, and the Marina High School history.
 
 *Written for Mission Bay News, which is run by residents and is not affiliated with park management. The 43 percent figure is our own math: 366 divided by 855. The City's count is approximate. If you see a mistake, [tell us](/contact/) and we will fix it.*
