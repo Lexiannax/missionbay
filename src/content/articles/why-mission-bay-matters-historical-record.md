@@ -23,7 +23,7 @@ Mission Bay matters for three reasons that can be checked in public records:
 
 This is the story of our own stretch of land, between San Leandro Creek and San Lorenzo Creek. Our [short history of San Leandro](/articles/san-leandro-history-ohlone-to-cherry-city/) covers the whole city.
 
-**The first people.** Two groups lived closest to here. The **Yrgin** lived around San Lorenzo Creek. The **Jalquin**, also written Halkin, lived in the San Leandro area and the hills to the east. The San Leandro Historical Society counts both among about 40 groups now known together as the Ohlone. Some scholars link the Jalquin to the Bay Miwok, their neighbors. People here fished, gathered shellfish and seeds, hunted, and used controlled burns to care for the land.
+**The first people.** Two groups lived closest to here. The **Yrgin** lived around San Lorenzo Creek. The **Jalquin**, also written Halkin, lived in the San Leandro area and the hills to the east. The San Leandro Historical Society counts both among about 40 groups now known together as the Ohlone. Some scholars link the Jalquin to the Bay Miwok, their neighbors. People here fished, gathered shellfish and seeds, hunted, and used controlled burns to care for the land. At least ten archaeological sites have been found in the city between the two creeks.
 
 **The missions, from 1797.** Mission San José was founded about 15 miles south, and the plain around San Lorenzo Creek became its cattle land. Church records show 152 Yrgin people baptized at Mission San José between 1799 and 1805, and 77 Jalquin people baptized at the San Francisco mission between 1801 and 1803. A university study says the Yrgin were forced to join the mission. Many people died. A marker at the Ohlone cemetery near Mission San José says 4,000 Ohlone people are buried there.
 
@@ -71,7 +71,7 @@ There is another side. At the City's 2019 meetings, park owners opposed a perman
 
 ## The water beside us
 
-Our place on the bay is part of the record too. The City's safety plan names the western edge of Mission Bay as a place where a sea wall would be needed to take homes out of the flood zone on federal maps. See our [flood map page](/flood-map/) for what that means today.
+Our place on the bay is part of the record too. The City's safety plan names the western edge of Mission Bay as a place where a sea wall would be needed to take homes out of the flood zone on federal maps. When Mission Bay was new, this risk was not on the map. The first federal flood map of San Leandro, in 1974, showed no high-risk areas. Later maps in 1980, 2009 and 2018 did. See our [flood map page](/flood-map/) for what that means today.
 
 ## What we still need to find
 
@@ -96,6 +96,7 @@ Do you have an old lease, a photo, a brochure or a newsletter from the early yea
 - [San Leandro Historical Society](https://www.sanleandrohistory.org/san-leandro-history.html), [San Francisco Estuary Institute: San Lorenzo Creek history (PDF)](https://www.sfei.org/sites/default/files/biblio_files/SLor_geog_hist_final_w_11x17_map_2.pdf) and [Cal State East Bay cultural resources study (PDF)](https://www.csueastbay.edu/facilities-design/files/docs/master-plan-docs/environmental-impact-reports/volumei/4_4_cultres110708.pdf)
 - [Bay Miwok people: mission baptism counts](https://en.wikipedia.org/wiki/Bay_Miwok_people) and [Muwekma Ohlone Tribe ethnohistory (PDF)](http://www.muwekma.org/assets/pdf/Muwekma-Ohlone-Ethnohistory-CA-SCL-1070.pdf)
 - [Mexican secularization act of 1833](https://en.wikipedia.org/wiki/Mexican_secularization_act_of_1833), [Rancho San Leandro](https://en.wikipedia.org/wiki/Rancho_San_Leandro) and the court record in [Boyreau v. Campbell](https://www.courtlistener.com/opinion/9305824/boyreau-v-campbell/)
+- City of San Leandro: [archaeological sites, Shoreline environmental report](https://weblink.sanleandro.org/PublicWeblink8/0/doc/357339/Page186.aspx) and [flood map history (PDF)](https://sanleandro.legistar.com/View.ashx?GUID=9E51AF9B-CFB1-4913-902D-C00504793D6F&ID=11933582&M=F)
 - [Bureau of Indian Affairs: Muwekma Ohlone petition](https://www.bia.gov/as-ia/ofa/resolved/muwekma-ohlone-tribe)
 - [CBS News on the 2017 fire](https://www.cbsnews.com/sanfrancisco/news/two-die-in-san-leandro-mobile-home-fire/)
 - [Wikipedia: Roberts Landing](https://en.wikipedia.org/wiki/Roberts_Landing,_California)

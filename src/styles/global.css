@@ -312,3 +312,29 @@ html[data-contrast="high"] body { background: #fff; color: #000; }
 html[data-contrast="high"] a { text-decoration-color: currentColor; text-decoration-thickness: 2px; }
 html[data-contrast="high"] .card, html[data-contrast="high"] .callout { border: 2px solid #000; }
 html[data-contrast="high"] img { filter: contrast(1.05); }
+
+/* Phone menu: one button that opens every page, grouped by topic. Works without JavaScript. */
+.phone-bar { display: none; }
+@media (max-width: 48rem) {
+  .main-nav, .utility-links, .text-size > span { display: none; }
+  .masthead { padding: 0.9rem 1rem 0.7rem; }
+  .masthead .est { display: none; }
+  .phone-bar { display: flex; flex-wrap: wrap; border-top: 1px solid var(--gold); border-bottom: 4px double var(--gold); position: relative; }
+  .phone-menu { flex: 1; }
+  .phone-menu[open] { flex-basis: 100%; }
+  .phone-menu > summary, .phone-find { list-style: none; cursor: pointer; min-height: 3.2rem; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 1.15rem; background: var(--navy); color: #fff; text-decoration: none; }
+  .phone-menu summary::-webkit-details-marker { display: none; }
+  .phone-find { flex: 1; background: var(--gold); color: var(--navy); }
+  .phone-menu nav { padding: 0.5rem 1rem 1rem; background: var(--paper); }
+  .phone-menu nav details { border-bottom: 1px solid var(--line); }
+  .phone-menu nav details summary { list-style: none; cursor: pointer; padding: 0.85rem 0; font-weight: 700; font-size: 1.1rem; display: flex; justify-content: space-between; }
+  .phone-menu nav details summary::after { content: '+'; font-size: 1.4rem; line-height: 1; }
+  .phone-menu nav details[open] summary::after { content: '\2212'; }
+  .phone-menu nav ul { list-style: none; margin: 0 0 0.8rem; padding: 0 0 0 0.8rem; }
+  .phone-menu nav li a { display: block; padding: 0.6rem 0; }
+  .pm-quick { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.5rem 0; }
+  .pm-quick a { padding: 0.5rem 0.9rem; border: 2px solid var(--navy); border-radius: 999px; text-decoration: none; font-weight: 700; color: var(--navy); }
+}
+@media (min-width: 48.01rem) { .main-nav a { padding: 0.9rem 0.75rem; letter-spacing: 0.08em; } }
+/* Long web addresses wrap instead of running off a phone screen. */
+.resource-list li, .prose, main p, main li { min-width: 0; overflow-wrap: anywhere; }

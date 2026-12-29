@@ -1,0 +1,71 @@
+---
+import Base from '../layouts/Base.astro';
+import groups from '../data/find.json';
+// Every page a neighbor may want, in one place. To add a page, edit src/data/find.json.
+---
+
+<Base title="Find it" description="Find any page on Mission Bay News: emergency plans, rent rights, phone numbers, events, the newsletter and local history." searchable={false} showAds={false}>
+  <h1>Find it</h1>
+  <p class="lede">All the main pages on this site, in one list. Type a word, or pick a topic.</p>
+
+  <label class="find-box" for="find-q"><span>What are you looking for?</span>
+    <input type="search" id="find-q" placeholder="Try rent, bus or flood" autocomplete="off" />
+  </label>
+  <p id="find-count" class="find-count" aria-live="polite"></p>
+  <nav class="find-jump" aria-label="Topics">
+    {groups.map((g) => <a href={`#${g.id}`}>{g.title}</a>)}
+  </nav>
+
+  {groups.map((g) => (
+    <section class="find-group" id={g.id}>
+      <h2>{g.title}</h2>
+      <ul>
+        {g.items.map((i) => (
+          <li data-k={`${i.t} ${i.d} ${i.k} ${g.title}`.toLowerCase()}><a href={i.h}><strong>{i.t}</strong><span>{i.d}</span></a></li>
+        ))}
+      </ul>
+    </section>
+  ))}
+  <p id="find-none" hidden>Nothing here matches that word. <a id="find-deep" href="/search/">Search inside every story</a> or <a href="/contact/">ask the editor</a>.</p>
+</Base>
+
+<style>
+  .find-box { display: block; font-size: 1.15rem; font-weight: 700; color: var(--navy); }
+  .find-box span { display: block; margin-bottom: 0.35rem; }
+  .find-box input { width: 100%; font: inherit; font-weight: 400; padding: 0.8rem 1rem; border: 3px solid var(--navy); border-radius: 6px; background: #fff; color: var(--ink); }
+  .find-count { margin: 0.5rem 0; color: var(--muted); min-height: 1.6em; }
+  .find-jump { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  .find-jump a { padding: 0.5rem 0.9rem; border: 2px solid var(--navy); border-radius: 999px; text-decoration: none; color: var(--navy); font-weight: 700; }
+  .find-jump a:hover { background: var(--navy); color: #fff; }
+  .find-group { scroll-margin-top: 1rem; }
+  .find-group h2 { margin-top: 2rem; }
+  .find-group ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0 1.5rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr)); }
+  .find-group li { border-bottom: 1px solid var(--line); }
+  .find-group li a { display: block; padding: 0.75rem 0.25rem; text-decoration: none; }
+  .find-group li strong { display: block; text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 0.18em; font-size: 1.1rem; }
+  .find-group li span { color: var(--muted); }
+  .find-group li a:hover { background: var(--alert-bg); }
+  [hidden] { display: none !important; }
+</style>
+<script is:inline>
+  (function () {
+    var box = document.getElementById('find-q'), none = document.getElementById('find-none'), count = document.getElementById('find-count');
+    var groups = document.querySelectorAll('.find-group'), jump = document.querySelector('.find-jump');
+    function run() {
+      var words = box.value.toLowerCase().trim().split(/\s+/).filter(Boolean), n = 0;
+      groups.forEach(function (g) {
+        var here = 0;
+        g.querySelectorAll('li').forEach(function (li) {
+          var ok = words.every(function (w) { return li.dataset.k.indexOf(w) !== -1; });
+          li.hidden = !ok; if (ok) here++;
+        });
+        g.hidden = !here; n += here;
+      });
+      jump.hidden = words.length > 0;
+      none.hidden = n > 0;
+      count.textContent = words.length ? n + (n === 1 ? ' page' : ' pages') + ' found' : '';
+      document.getElementById('find-deep').href = '/search/?q=' + encodeURIComponent(box.value.trim());
+    }
+    box.addEventListener('input', run);
+  })();
+</script>
