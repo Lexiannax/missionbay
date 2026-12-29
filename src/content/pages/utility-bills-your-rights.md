@@ -46,6 +46,22 @@ If your park bills gas or electricity from a master meter, the park must give yo
 
 California law protects residents' right to **peacefully assemble and freely communicate** with one another about life in a mobilehome park. A park rule cannot deny the right to meet in the park, at reasonable hours and in a reasonable way, for any lawful purpose (Civil Code 798.50 and 798.51). If several neighbors have the same question, ask it together.
 
+## If your water bill suddenly jumps
+
+Water is measured in CCF. **One CCF is 100 cubic feet, or about 748 gallons.** On your bill, look for the usage on the water line.
+
+- **7 CCF a month** is about 170 gallons a day.
+- **16 CCF a month** is about 390 gallons a day.
+
+If your number is much higher than last month, it may be a leak or a misread meter. Check both before you decide which.
+
+1. **Read your meter today** and compare it with the closing reading on your bill. If today's number is lower than the bill, the meter was probably misread. Ask for a reread.
+2. **Turn off all the water for at least 30 minutes**, inside and out. If the meter still moves, water is leaking somewhere.
+3. **Test the toilet.** Put a few drops of food coloring in the tank and wait 15 minutes without flushing. If color shows in the bowl, the toilet leaks. EBMUD says toilets are the number one cause of high water bills.
+4. **Ask the office** for a reread and your last 12 months of readings.
+
+**Check the rate too.** From July 1, 2026, EBMUD charges **$8.85 per CCF** for multi-family accounts. Compare that with the water rate on your bill. See [EBMUD's rates](https://www.ebmud.com/water/water-rates) and its [leak guide](https://www.ebmud.com/leaks).
+
 ## A checklist if a bill looks wrong
 
 1. **Take a dated photo of your meter** and write down the reading.
@@ -83,6 +99,20 @@ California law protects residents' right to **peacefully assemble and freely com
 > Thank you,
 > [name, phone, date]
 
+## If you are worried about speaking up
+
+- **Retaliation:** State law limits a landlord's power to evict, raise the rent or cut services because a resident complained or used a legal right (Civil Code 1942.5). The state housing department lists this law among the protections for mobilehome owners. Some of it applies only if your rent is paid up, which is one more reason to pay in full, under protest.
+- **Shutoffs:** A landlord may not cut off utilities to force someone out (Civil Code 789.3).
+
+If either happens to you, keep the notice and call a legal aid lawyer right away. How these laws apply depends on your situation.
+
+## Residents have asked before, and it worked
+
+These two cases are from California Public Utilities Commission records. Neither involves Mission Bay.
+
+- **2001:** Ten mobilehome parks did not promptly pass PG&E gas refund credits on to residents. The Commission found they had broken section 739.5. Residents got the credits, plus interest ([decision](https://docs.cpuc.ca.gov/PublishedDocs/PUBLISHED/FINAL_DECISION/9371-04.htm)).
+- **2006:** Residents of two parks showed that PG&E refunds from 2001 to 2004 had not been fully passed on. The owner was ordered to pay the rest, about $1,300 in all ([decision](https://docs.cpuc.ca.gov/word_pdf/FINAL_DECISION/53740.pdf)).
+
 ## Where to get help
 
 - **State Mobilehome Assistance Center** (Department of Housing and Community Development): (800) 952-8356 (TTY (800) 735-2929). Ask which office handles a utility billing complaint. Its Mobilehome Residency Law Protection Program helps resolve certain disputes between homeowners and park management, and the same number reaches it.
@@ -92,10 +122,10 @@ California law protects residents' right to **peacefully assemble and freely com
 - **City of San Leandro Housing Services:** (510) 577-6006, housing@sanleandro.org. The city's mobilehome rent ordinance also says retaliation is prohibited. Ask what the city can help with.
 - **Alameda County Agriculture / Weights & Measures:** (510) 268-7343. The office takes consumer complaints about being overcharged. Ask whether it can check a submeter.
 - **Legal aid:** [Bay Area Legal Aid](https://baylegal.org) helps lower-income residents. Its Legal Advice Line is (800) 551-5554 or (510) 250-5270, Monday to Friday. Ask about mobilehome park problems.
-- **Legal Assistance for Seniors** ([lashicap.org](https://www.lashicap.org)): free legal help for seniors in Alameda County.
+- **Legal Assistance for Seniors** ([lashicap.org](https://www.lashicap.org)): free legal help for seniors in Alameda County. Call (510) 832-3040.
 - **Small claims court:** the Superior Court of Alameda County hears money disputes. You do not need a lawyer.
 - **Low-income energy discounts:** ask your electric and gas utility about the CARE program. Residents of master-metered parks may qualify.
 
 For questions about this page, write to missionbaynews@gmail.com. We will not name anyone who asks us not to.
 
-*Sources: California Civil Code sections 798.40, 798.41, 798.43, 798.43.1, 798.50 and 798.51; California Civil Code section 798.56; California Public Utilities Code section 739.5. The water rules come from AB 1061 (2021, in effect January 1, 2022) and were updated by AB 604 (2024). Laws change. Check the current text at leginfo.legislature.ca.gov.*
+*Sources: California Civil Code sections 798.40, 798.41, 798.43, 798.43.1, 798.50 and 798.51; California Civil Code section 798.56; California Public Utilities Code section 739.5. The water rules come from AB 1061 (2021, in effect January 1, 2022) and were updated by AB 604 (2024). Water rates and leak tests: EBMUD, checked December 28, 2026. Laws change. Check the current text at leginfo.legislature.ca.gov.*
