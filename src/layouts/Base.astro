@@ -196,6 +196,8 @@ const ogImage = image ? new URL(image, Astro.site).href : undefined;
           var note = document.getElementById('cookie-note');
           var h = (note && !note.hidden) ? note.offsetHeight : 0;
           bar.style.bottom = h + 'px';
+          var bh = bar.hidden ? 0 : bar.offsetHeight;
+          document.documentElement.style.setProperty('--stack-h', (h + bh) + 'px');
         }
         bar.hidden = false;
         document.body.classList.add('has-sponsor-bar');
@@ -205,6 +207,7 @@ const ogImage = image ? new URL(image, Astro.site).href : undefined;
         document.getElementById('sponsor-close').addEventListener('click', function () {
           bar.hidden = true;
           document.body.classList.remove('has-sponsor-bar');
+          place();
           try { sessionStorage.setItem('mb-sponsor-closed', '1'); } catch (e) {}
         });
         var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;

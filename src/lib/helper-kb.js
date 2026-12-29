@@ -44,12 +44,17 @@ export const UI = {
     `我不太确定。这些网页也许有帮助：`
   ),
   nothing: T(
-    `I could not find that. You can use the Search page, or ask the editor at missionbaynews@gmail.com.`,
+    `I could not find that. If you need help right now, tap "I need help". Otherwise you can use the Search page, or ask the editor at missionbaynews@gmail.com. A person reads every message.`,
     `No lo encontré. Puede usar la página de búsqueda o preguntar a la editora en missionbaynews@gmail.com.`,
     `我找不到。您可以使用搜尋頁面，或寫信給編輯 missionbaynews@gmail.com。`,
     `我找不到。您可以使用搜索页面，或写信给编辑 missionbaynews@gmail.com。`
   ),
   searching: T('Looking…', 'Buscando…', '搜尋中…', '搜索中…'),
+  ask: T('What do you need today? Tap one, or type your question.', '¿Qué necesita hoy? Toque una opción o escriba su pregunta.', '您今天需要什麼？請點選一項，或輸入您的問題。', '您今天需要什么？请点选一项，或输入您的问题。'),
+  nudge: T('Hi! I am Bay Buddy. Do you need help, or have a question?', '¡Hola! Soy Bay Buddy. ¿Necesita ayuda o tiene una pregunta?', '您好！我是 Bay Buddy。您需要幫助，或有問題嗎？', '您好！我是 Bay Buddy。您需要帮助，或有问题吗？'),
+  nudgeHelp: T('I need help', 'Necesito ayuda', '我需要幫助', '我需要帮助'),
+  nudgeAsk: T('Ask a question', 'Hacer una pregunta', '提問', '提问'),
+  helpbar: T('Need help now? Tap here', '¿Necesita ayuda ahora? Toque aquí', '需要幫助嗎？點這裡', '需要帮助吗？点这里'),
   more: T('Anything else?', '¿Algo más?', '還有其他問題嗎？', '还有其他问题吗？'),
   quickLabel: T('Popular questions', 'Preguntas frecuentes', '常見問題', '常见问题'),
   langLabel: T('Language', 'Idioma', '語言', '语言'),
@@ -57,18 +62,20 @@ export const UI = {
 
 // Buttons shown at the start. Each points at a topic id below.
 export const QUICK = [
-  { topic: 'emergency', label: T('Emergency help', 'Ayuda de emergencia', '緊急求助', '紧急求助') },
-  { topic: 'plans', label: T('Emergency plans', 'Planes de emergencia', '應急計畫', '应急计划') },
+  { topic: 'help', label: T('I need help', 'Necesito ayuda', '我需要幫助', '我需要帮助') },
+  { topic: 'utility', label: T('A utility bill question', 'Pregunta sobre una factura', '水電費帳單問題', '水电费账单问题') },
+  { topic: 'tides', label: T('Storms, tides and flooding', 'Tormentas, mareas e inundaciones', '風暴、潮汐與淹水', '风暴、潮汐与淹水') },
+  { topic: 'buddies', label: T('Find a buddy or neighbor', 'Buscar un compañero o vecino', '找鄰居夥伴', '找邻居伙伴') },
   { topic: 'rent', label: T('Rent and my rights', 'Renta y mis derechos', '租金與我的權利', '租金与我的权利') },
-  { topic: 'newsletter', label: T('Read the newsletter', 'Leer el boletín', '閱讀通訊', '阅读通讯') },
   { topic: 'events', label: T('Events and calendar', 'Eventos y calendario', '活動與日曆', '活动与日历') },
-  { topic: 'contact', label: T('Contact the editor', 'Contactar a la editora', '聯絡編輯', '联络编辑') },
+  { topic: 'contact', label: T('Talk to the editor', 'Hablar con la editora', '聯絡編輯', '联络编辑') },
 ];
 
 // Words that mean "this might be an emergency". The helper shows the 9-1-1 reminder first.
 export const EMERGENCY_WORDS = [
   '911', '9-1-1', 'emergency', 'fire', 'smoke', 'gas leak', 'bleeding', 'chest pain', 'heart attack', 'cant breathe',
   'cannot breathe', 'not breathing', 'unconscious', 'intruder', 'break in', 'trapped', 'flooding now',
+  'suicide', 'suicidal', 'kill myself', 'want to die', 'overdose', 'cant get up', 'fell and cant',
   'emergencia', 'incendio', 'fuego', 'humo', 'fuga de gas', 'sangrando', 'dolor de pecho', 'ataque al corazon',
   'no puedo respirar', 'inconsciente', 'ladron', 'atrapado',
   '緊急', '紧急', '火災', '火灾', '著火', '着火', '瓦斯外洩', '煤氣', '煤气', '流血', '胸痛', '心臟病', '心脏病',
@@ -431,5 +438,52 @@ export const TOPICS = [
       `每一页上方都可以选择 English、繁體中文或简体中文（自动翻译，可能有错误），也能把字放大。应急计划的大字版 PDF 在“紧急计划”页面。`
     ),
     links: [L('/emergency-plans/', 'Emergency Plans (large-print PDFs)', 'Planes de Emergencia (PDF en letra grande)', '緊急計畫（大字版 PDF）', '紧急计划（大字版 PDF）')],
+  },
+  {
+    id: 'help', kw: ['need help', 'help me', 'i need help', 'scared', 'afraid', 'lonely', 'alone', 'fell', 'fallen', 'crisis', 'suicid*', 'depress*', 'abus*', 'neglect*', 'unsafe', 'hurt', 'sick', 'ayuda', 'necesito ayuda', 'socorro', 'solo', 'sola', '幫助', '帮助', '救命', '需要幫忙', '需要帮忙'],
+    answer: T(
+      `I am sorry you need help. Here is who to call. Anyone hurt or in danger: 9-1-1. Food, housing, a doctor or any local service: 2-1-1 (free, any time). Feeling very low or in crisis: call or text 9-8-8. Worried that an older neighbor is being hurt or neglected: Alameda County Adult Protective Services, (510) 577-3500, 24 hours. Feeling alone or want someone to check on you: see Buddies and blocks, or write to the editor at missionbaynews@gmail.com and a person will read it.`,
+      `Lamento que necesite ayuda. Estos son los números. Alguien herido o en peligro: 9-1-1. Comida, vivienda, médico o cualquier servicio local: 2-1-1 (gratis, a toda hora). Si se siente muy mal o en crisis: llame o envíe un texto al 9-8-8. Si cree que un vecino mayor sufre maltrato o abandono: Servicios de Protección para Adultos del Condado de Alameda, (510) 577-3500, las 24 horas. Si se siente solo o quiere que alguien lo visite: vea la página Compañeros y bloques, o escriba a la editora en missionbaynews@gmail.com.`,
+      `很抱歉您需要幫助。請撥打：有人受傷或有危險：9-1-1。食物、住房、看醫生或任何本地服務：2-1-1（免費，全天候）。心情非常低落或處於危機：撥打或發簡訊 9-8-8。擔心年長鄰居受到傷害或忽視：阿拉米達郡成人保護服務 (510) 577-3500（24 小時）。覺得孤單或想要有人關心：請看「鄰里夥伴」頁面，或寫信給編輯 missionbaynews@gmail.com，會有真人閱讀。`,
+      `很抱歉您需要帮助。请拨打：有人受伤或有危险：9-1-1。食物、住房、看医生或任何本地服务：2-1-1（免费，全天候）。心情非常低落或处于危机：拨打或发短信 9-8-8。担心年长邻居受到伤害或忽视：阿拉米达县成人保护服务 (510) 577-3500（24 小时）。觉得孤单或想要有人关心：请看“邻里伙伴”页面，或写信给编辑 missionbaynews@gmail.com，会有真人阅读。`
+    ),
+    links: [
+      L('tel:911', 'Call 9-1-1', 'Llamar al 9-1-1', '撥打 9-1-1', '拨打 9-1-1'),
+      L('tel:211', 'Call 2-1-1 for local help', 'Llamar al 2-1-1', '撥打 2-1-1', '拨打 2-1-1'),
+      L('tel:988', 'Call or text 9-8-8 (crisis line)', 'Llamar o enviar texto al 9-8-8', '撥打或發簡訊 9-8-8', '拨打或发短信 9-8-8'),
+      L('tel:5105773500', 'Adult Protective Services (24 hours)', 'Protección para Adultos (24 horas)', '成人保護服務（24 小時）', '成人保护服务（24 小时）'),
+      L('/buddies/', 'Buddies and blocks', 'Compañeros y bloques', '鄰里夥伴', '邻里伙伴'),
+      L('/resources/', 'Resources and free advice', 'Recursos y asesoría gratis', '資源與免費諮詢', '资源与免费咨询'),
+    ],
+  },
+  {
+    id: 'utility', kw: ['utility', 'utilities', 'bill*', 'water bill', 'gas bill', 'electric bill', 'overcharg*', 'submeter*', 'sub meter', 'meter*', 'master meter', 'factura*', 'agua', 'medidor*', '水費', '水费', '電費', '电费', '帳單', '账单'],
+    answer: T("If a water, gas or electric bill looks wrong, you have the right to ask how it was worked out. Our guide explains what every bill must show, gives a letter you can copy, and lists who to call (state housing department, the Public Utilities Commission, legal aid). Pay the bill in full and in writing \"under protest\" while you ask, and keep copies. This is general information, not legal advice.", "Si una factura de agua, gas o electricidad parece incorrecta, tiene derecho a preguntar cómo se calculó. Nuestra guía explica qué debe mostrar cada factura, ofrece una carta para copiar y enumera a quién llamar. Pague la factura completa y por escrito \"bajo protesta\" mientras pregunta, y guarde copias. Es información general, no asesoría legal.", "If a water, gas or electric bill looks wrong, you have the right to ask how it was worked out. Our guide explains what every bill must show, gives a letter you can copy, and lists who to call (state housing department, the Public Utilities Commission, legal aid). Pay the bill in full and in writing \"under protest\" while you ask, and keep copies. This is general information, not legal advice.", "If a water, gas or electric bill looks wrong, you have the right to ask how it was worked out. Our guide explains what every bill must show, gives a letter you can copy, and lists who to call (state housing department, the Public Utilities Commission, legal aid). Pay the bill in full and in writing \"under protest\" while you ask, and keep copies. This is general information, not legal advice."),
+    links: [L('/utility-bills-your-rights/', 'Utility bills guide and letter', 'Guía de facturas y carta', '帳單指南與範本信', '账单指南与范本信'), L('/resources/', 'Free legal advice', 'Asesoría legal gratis', '免費法律諮詢', '免费法律咨询')],
+  },
+  {
+    id: 'buddies', kw: ['buddy', 'buddies', 'neighbor*', 'neighbour*', 'friend*', 'check on me', 'check on', 'block captain*', 'companion*', 'company', 'vecino*', 'amigo*', 'compania', '鄰居', '邻居', '朋友', '夥伴', '伙伴'],
+    answer: T("A buddy is one neighbor you agree to check on, and who checks on you: a daily sign like opening the blinds, swapped phone numbers, and a short emergency card. A block is six to ten nearby homes that look out for each other after a disaster. If you would like help finding a buddy, write to missionbaynews@gmail.com. We only introduce two neighbors when both say yes.", "Un compañero es un vecino con quien acuerda estar pendiente el uno del otro: una señal diaria como abrir las persianas, números de teléfono y una tarjeta de emergencia. Un bloque son de seis a diez casas cercanas que se cuidan después de un desastre. Si quiere ayuda para encontrar compañero, escriba a missionbaynews@gmail.com. Solo presentamos a dos vecinos si ambos dicen que sí.", "A buddy is one neighbor you agree to check on, and who checks on you: a daily sign like opening the blinds, swapped phone numbers, and a short emergency card. A block is six to ten nearby homes that look out for each other after a disaster. If you would like help finding a buddy, write to missionbaynews@gmail.com. We only introduce two neighbors when both say yes.", "A buddy is one neighbor you agree to check on, and who checks on you: a daily sign like opening the blinds, swapped phone numbers, and a short emergency card. A block is six to ten nearby homes that look out for each other after a disaster. If you would like help finding a buddy, write to missionbaynews@gmail.com. We only introduce two neighbors when both say yes."),
+    links: [L('/buddies/', 'Buddies and blocks', 'Compañeros y bloques', '鄰里夥伴', '邻里伙伴'), L('/neighbors-connect/', 'Meet your neighbors', 'Conozca a sus vecinos', '認識鄰居', '认识邻居')],
+  },
+  {
+    id: 'tides', kw: ['tide*', 'king tide*', 'high tide*', 'weather', 'forecast*', 'alert*', 'wind', 'flood watch', 'sea level', 'marea*', 'clima', 'pronostico', '潮', '天氣', '天气'],
+    answer: T("The home page shows live National Weather Service alerts for our area and the next high and low tides (from the Oakland Inner Harbor station a few miles away). Our flood guide explains what a Flood Watch or king tide means for Mission Bay. If you have seen flooding in the park, you can tell us.", "La página de inicio muestra alertas en vivo del Servicio Meteorológico Nacional y las próximas mareas. Nuestra guía de inundaciones explica qué significa un aviso de inundación o una marea alta para Mission Bay. Si vio una inundación en el parque, puede contárnoslo.", "The home page shows live National Weather Service alerts for our area and the next high and low tides (from the Oakland Inner Harbor station a few miles away). Our flood guide explains what a Flood Watch or king tide means for Mission Bay. If you have seen flooding in the park, you can tell us.", "The home page shows live National Weather Service alerts for our area and the next high and low tides (from the Oakland Inner Harbor station a few miles away). Our flood guide explains what a Flood Watch or king tide means for Mission Bay. If you have seen flooding in the park, you can tell us."),
+    links: [L('/#now-h', 'Live alerts and tides', 'Alertas y mareas en vivo', '即時警報與潮汐', '实时警报与潮汐'), L('/emergency-plans/flood-and-storm-plan/', 'Flood and storm plan', 'Plan de inundaciones y tormentas', '洪水與風暴計畫', '洪水与风暴计划'), L('/storm-reports/', 'Share your storm story', 'Cuente su experiencia', '分享您的風暴經歷', '分享您的风暴经历')],
+  },
+  {
+    id: 'stormreport', kw: ['report flooding', 'storm story', 'storm report*', 'saw flooding', 'flooded', 'water in', 'damage'],
+    answer: T("Thank you for telling us. Write when it happened, what you saw and roughly where in the park (no space numbers please). You choose whether we keep it private or use it in a story without your name.", "Gracias por contarnos. Escriba cuándo ocurrió, qué vio y más o menos dónde en el parque (sin números de espacio). Usted decide si lo guardamos en privado o lo usamos en un artículo sin su nombre.", "Thank you for telling us. Write when it happened, what you saw and roughly where in the park (no space numbers please). You choose whether we keep it private or use it in a story without your name.", "Thank you for telling us. Write when it happened, what you saw and roughly where in the park (no space numbers please). You choose whether we keep it private or use it in a story without your name."),
+    links: [L('/storm-reports/', 'Share your storm story', 'Cuente su experiencia', '分享您的風暴經歷', '分享您的风暴经历')],
+  },
+  {
+    id: 'sponsor', kw: ['sponsor*', 'advertis*', 'ad rates', 'rate card', 'my business', 'patrocin*', 'anunci*', '贊助', '赞助'],
+    answer: T("Local businesses can sponsor the Mission Bay News website. Sponsor messages are always marked \"Sponsored\" and sponsors never decide what we write. The printed newsletter is published separately, so ask its publisher about ads there.", "Los negocios locales pueden patrocinar el sitio web de Mission Bay News. Los mensajes de patrocinadores siempre están marcados como \"Sponsored\" y no deciden lo que escribimos. El boletín impreso se publica por separado.", "Local businesses can sponsor the Mission Bay News website. Sponsor messages are always marked \"Sponsored\" and sponsors never decide what we write. The printed newsletter is published separately, so ask its publisher about ads there.", "Local businesses can sponsor the Mission Bay News website. Sponsor messages are always marked \"Sponsored\" and sponsors never decide what we write. The printed newsletter is published separately, so ask its publisher about ads there."),
+    links: [L('/sponsor/', 'Advertise on this website', 'Anunciarse en este sitio', '在本網站刊登廣告', '在本网站刊登广告')],
+  },
+  {
+    id: 'subscribe', kw: ['subscribe*', 'email list', 'mailing list', 'updates by email', 'suscrib*', '訂閱', '订阅'],
+    answer: T("You can join our short email list and get a note when new stories, safety information and resources are posted. Your email is used only for that and never shared.", "Puede unirse a nuestra lista de correo y recibir una nota cuando publiquemos nuevas historias e información de seguridad. Su correo se usa solo para eso y nunca se comparte.", "You can join our short email list and get a note when new stories, safety information and resources are posted. Your email is used only for that and never shared.", "You can join our short email list and get a note when new stories, safety information and resources are posted. Your email is used only for that and never shared."),
+    links: [L('/subscribe/', 'Join the email list', 'Unirse a la lista', '加入電郵名單', '加入电邮名单')],
   },
 ];

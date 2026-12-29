@@ -4,6 +4,11 @@
 ---
 
 <div id="bb-root" class="bb-root" hidden>
+  <div id="bb-nudge" class="bb-nudge" role="status" hidden>
+    <button id="bb-nudge-x" class="bb-nudge-x" type="button" aria-label="Dismiss">&times;</button>
+    <p id="bb-nudge-text"></p>
+    <div class="bb-nudge-btns"><button id="bb-nudge-help" type="button" class="bb-nudge-help"></button><button id="bb-nudge-ask" type="button" class="bb-nudge-ask"></button></div>
+  </div>
   <button id="bb-launch" class="bb-launch" type="button" aria-expanded="false" aria-controls="bb-panel">
     <span id="bb-launch-icon" class="bb-icon" aria-hidden="true"></span>
     <span id="bb-launch-text" class="bb-launch-text">Ask Bay Buddy</span>
@@ -18,6 +23,7 @@
       </div>
       <button id="bb-close" class="bb-close" type="button" aria-label="Close">&times;</button>
     </header>
+    <button id="bb-helpbar" class="bb-helpbar" type="button"></button>
     <div id="bb-langs" class="bb-langs" role="group" aria-label="Language"></div>
     <div id="bb-log" class="bb-log" role="log" aria-live="polite" tabindex="0"></div>
     <div id="bb-quick" class="bb-quick"></div>
@@ -32,7 +38,7 @@
 </div>
 
 <style is:global>
-  .bb-root { position: fixed; right: 1rem; bottom: 1rem; z-index: 50; font-family: var(--label, system-ui, sans-serif); }
+  .bb-root { position: fixed; right: 1rem; bottom: calc(var(--stack-h, 0px) + 1rem); z-index: 58; font-family: var(--label, system-ui, sans-serif); }
   .bb-launch {
     display: flex; align-items: center; gap: 0.5rem; cursor: pointer;
     background: var(--navy, #13203a); color: #fff; border: 2px solid var(--gold, #d4af37); border-radius: 999px;
@@ -56,7 +62,7 @@
   @keyframes bb-blink { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(0.1); } }
   @keyframes bb-wiggle { 0%, 100% { transform: rotate(0); } 25% { transform: rotate(-9deg); } 75% { transform: rotate(9deg); } }
   .bb-panel {
-    position: absolute; right: 0; bottom: 4rem; width: min(26rem, calc(100vw - 2rem)); max-height: min(38rem, calc(100vh - 7rem));
+    position: absolute; right: 0; bottom: 4rem; width: min(26rem, calc(100vw - 2rem)); max-height: min(38rem, calc(100vh - 7rem - var(--stack-h, 0px)));
     display: flex; flex-direction: column; background: var(--paper, #fffdf8); color: var(--ink, #1b2133);
     border: 2px solid var(--navy, #13203a); border-radius: 12px; box-shadow: 0 8px 28px rgba(0, 0, 0, 0.35); overflow: hidden;
   }
@@ -97,6 +103,17 @@
   }
   @media print { .bb-root { display: none !important; } }
   @media (prefers-reduced-motion: no-preference) { .bb-panel { animation: bb-pop 0.15s ease-out; } }
+  .bb-helpbar { display: block; width: 100%; font: inherit; font-weight: 700; font-size: 1.05rem; padding: 0.6rem 0.9rem; border: 0; border-bottom: 2px solid #8a1c14; background: #b3261e; color: #fff; cursor: pointer; text-align: center; }
+  .bb-helpbar:focus-visible { outline: 3px solid #fff; outline-offset: -5px; }
+  .bb-nudge { position: absolute; right: 0; bottom: 4rem; width: min(19rem, calc(100vw - 2rem)); background: #fffdf8; color: #1b2133; border: 2px solid #13203a; border-radius: 12px; padding: 0.8rem 0.9rem 0.8rem; box-shadow: 0 6px 20px rgba(0,0,0,0.3); animation: bb-pop 0.25s ease-out; }
+  .bb-nudge[hidden] { display: none; }
+  .bb-nudge p { margin: 0 1.6rem 0.6rem 0; font-size: 1.05rem; line-height: 1.4; }
+  .bb-nudge-x { position: absolute; top: 0.2rem; right: 0.3rem; width: 40px; height: 40px; background: transparent; border: 0; font-size: 1.6rem; cursor: pointer; color: #13203a; }
+  .bb-nudge-btns { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+  .bb-nudge-btns button { font: inherit; font-weight: 700; padding: 0.5rem 0.9rem; border-radius: 6px; cursor: pointer; min-height: 44px; }
+  .bb-nudge-help { background: #b3261e; color: #fff; border: 2px solid #8a1c14; }
+  .bb-nudge-ask { background: #13203a; color: #fff; border: 2px solid #c9a227; }
+  .bb-nudge button:focus-visible { outline: 3px solid #c9a227; outline-offset: 2px; }
   @keyframes bb-pop { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
 </style>
 
@@ -161,6 +178,10 @@
     $('bb-label').textContent = tr(UI.placeholder);
     input.placeholder = tr(UI.placeholder);
     $('bb-send').textContent = tr(UI.send);
+    $('bb-helpbar').textContent = tr(UI.helpbar);
+    $('bb-nudge-text').textContent = tr(UI.nudge);
+    $('bb-nudge-help').textContent = tr(UI.nudgeHelp);
+    $('bb-nudge-ask').textContent = tr(UI.nudgeAsk);
     $('bb-privacy').textContent = tr(UI.privacy);
     $('bb-disclaimer').textContent = tr(UI.disclaimer);
     const rep = $('bb-report') as HTMLAnchorElement;
@@ -240,11 +261,28 @@
 
   function open() {
     panel.hidden = false; launch.setAttribute('aria-expanded', 'true');
-    if (!started) { started = true; renderChrome(); renderQuick(); add('bot', (el) => para(el, greeting(mascot, lang))); }
+    hideNudge();
+    if (!started) { started = true; renderChrome(); renderQuick(); add('bot', (el) => para(el, greeting(mascot, lang))); add('bot', (el) => para(el, tr(UI.ask))); }
     input.focus();
   }
   function close() { panel.hidden = true; launch.setAttribute('aria-expanded', 'false'); launch.focus(); }
 
+  const nudge = $('bb-nudge');
+  function hideNudge() { nudge.hidden = true; }
+  function showHelp() {
+    if (panel.hidden) open();
+    const t = TOPICS.find((x) => x.id === 'help')!;
+    add('user', (el) => (el.textContent = tr(UI.nudgeHelp)));
+    answerTopics([t], true);
+  }
+  $('bb-helpbar').addEventListener('click', showHelp);
+  $('bb-nudge-help').addEventListener('click', showHelp);
+  $('bb-nudge-ask').addEventListener('click', () => open());
+  $('bb-nudge-x').addEventListener('click', () => { hideNudge(); try { sessionStorage.setItem('mb-nudge', '1'); } catch (e) {} });
+  setTimeout(() => {
+    try { if (sessionStorage.getItem('mb-nudge') === '1') return; sessionStorage.setItem('mb-nudge', '1'); } catch (e) {}
+    if (panel.hidden && !root.hidden) { renderChrome(); nudge.hidden = false; }
+  }, 15000);
   launch.addEventListener('click', () => (panel.hidden ? open() : close()));
   $('bb-close').addEventListener('click', close);
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !panel.hidden) close(); });

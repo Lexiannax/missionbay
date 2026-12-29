@@ -4,6 +4,7 @@ import ArticleCard from '../../components/ArticleCard.astro';
 import { getArticles } from '../../lib/content';
 
 const articles = await getArticles();
+const categories = [...new Set(articles.map((a) => a.data.category).filter(Boolean))].sort();
 ---
 
 <Base title="Mission Bay News" description="News and announcements for the Mission Bay community.">
@@ -13,8 +14,64 @@ const articles = await getArticles();
   {articles.length === 0 ? (
     <p class="empty">No articles yet. Check back soon.</p>
   ) : (
-    <div class="grid">
+    <div class="filters" role="group" aria-label="Filter stories">
+      <label class="filter-search"><span class="visually-hidden">Search stories</span><input type="search" id="story-search" placeholder="Search stories" autocomplete="off" /></label>
+      <div class="chips">
+        <button type="button" class="chip is-on" data-cat="">All</button>
+        {categories.map((c) => <button type="button" class="chip" data-cat={c}>{c}</button>)}
+      </div>
+      <p id="filter-count" class="filter-count" aria-live="polite"></p>
+    </div>
+    <div class="grid" id="story-grid">
       {articles.map((a) => <ArticleCard article={a} />)}
     </div>
+    <p id="filter-empty" class="empty" hidden>No stories match. Try another word or choose All.</p>
   )}
 </Base>
+
+<style is:global>
+  .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .filters { margin: 1rem 0 1.4rem; display: grid; gap: 0.7rem; }
+  .filter-search input { width: 100%; max-width: 26rem; font: inherit; padding: 0.65rem 0.9rem; border: 2px solid #13203a; border-radius: 4px; background: #fff; }
+  .chips { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  .chip { font: inherit; font-weight: 700; padding: 0.45rem 1rem; border: 2px solid #13203a; border-radius: 999px; background: #faf6ea; color: #13203a; cursor: pointer; }
+  .chip.is-on { background: #13203a; color: #fff; }
+  .chip:focus-visible, .filter-search input:focus-visible { outline: 3px solid #c9a227; outline-offset: 2px; }
+  .filter-count { margin: 0; color: #555; font-size: 0.95rem; }
+  #filter-empty[hidden] { display: none; }
+</style>
+<script is:inline>
+  (function () {
+    var grid = document.getElementById('story-grid');
+    if (!grid) return;
+    var cards = Array.prototype.slice.call(grid.children);
+    var chips = document.querySelectorAll('.chip');
+    var box = document.getElementById('story-search');
+    var count = document.getElementById('filter-count');
+    var empty = document.getElementById('filter-empty');
+    var cat = '';
+    function apply() {
+      var q = (box.value || '').toLowerCase().trim();
+      var shown = 0;
+      cards.forEach(function (c) {
+        var tag = c.querySelector('.tag');
+        var okCat = !cat || (tag && tag.textContent.trim() === cat);
+        var okQ = !q || c.textContent.toLowerCase().indexOf(q) !== -1;
+        var show = okCat && okQ;
+        c.hidden = !show;
+        c.style.display = show ? '' : 'none';
+        if (show) shown++;
+      });
+      count.textContent = (cat || q) ? shown + ' of ' + cards.length + ' stories' : '';
+      empty.hidden = shown !== 0;
+    }
+    chips.forEach(function (b) {
+      b.addEventListener('click', function () {
+        cat = b.getAttribute('data-cat') || '';
+        chips.forEach(function (x) { x.classList.toggle('is-on', x === b); x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+        apply();
+      });
+    });
+    box.addEventListener('input', apply);
+  })();
+</script>

@@ -78,6 +78,21 @@ const icons: Record<string, string> = {
     <svg class="splash-wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 C 240 0 480 0 720 30 S 1200 60 1440 20 V60 H0Z" fill="var(--gold)" /></svg>
   </section>
 
+  <section class="now" aria-labelledby="now-h">
+    <h2 id="now-h">Right now at Mission Bay</h2>
+    <div class="now-grid">
+      <div class="now-card" id="now-alerts" aria-live="polite">
+        <h3>Weather alerts</h3>
+        <p class="now-loading">Checking the National Weather Service…</p>
+      </div>
+      <div class="now-card" id="now-tides" aria-live="polite">
+        <h3>Next tides</h3>
+        <p class="now-loading">Checking NOAA…</p>
+      </div>
+    </div>
+    <p class="now-note">Live from the <a href="https://www.weather.gov/mtr/" rel="noopener noreferrer">National Weather Service</a> and <a href="https://tidesandcurrents.noaa.gov/stationhome.html?id=9414764" rel="noopener noreferrer">NOAA</a>. Tides are for Oakland Inner Harbor, a few miles away, and heights are feet above average low tide. This is information, not an emergency alert. <a href="/emergency-plans/flood-and-storm-plan/">Flood and storm plan</a></p>
+  </section>
+
   {pinned && (
     <a class="ribbon" href={`/articles/${pinned.id}/`}>
       <span class="ribbon-label">This week</span>
@@ -396,4 +411,64 @@ const icons: Record<string, string> = {
   .signup p { margin: 0; }
   .signup-btn { background: #c9a227; color: #13203a; font-weight: 700; padding: 0.7rem 1.4rem; border-radius: 4px; text-decoration: none; }
   .signup-btn:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+  .now { margin: 1.6rem 0; }
+  .now h2 { margin: 0 0 0.7rem; }
+  .now-grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); }
+  .now-card { background: #fffdf7; border: 2px solid #13203a; border-radius: 6px; padding: 0.9rem 1.1rem; }
+  .now-card h3 { margin: 0 0 0.4rem; font-size: 1.1rem; }
+  .now-card p, .now-card ul { margin: 0.25rem 0; }
+  .now-card ul { padding-left: 1.1rem; }
+  .now-alert { border-left: 6px solid #b3261e; padding-left: 0.7rem; margin: 0.5rem 0; list-style: none; }
+  .now-alert.watch { border-left-color: #c9a227; }
+  .now-ok { color: #1b5e20; font-weight: 700; }
+  .now-note { font-size: 0.9rem; color: #555; margin-top: 0.6rem; }
 </style>
+
+<script is:inline>
+  (function () {
+    var box = document.getElementById('now-alerts');
+    var tides = document.getElementById('now-tides');
+    if (!box || !tides || !window.fetch) return;
+    function esc(t) { var d = document.createElement('div'); d.textContent = t; return d.innerHTML; }
+    function fmt(d) { return d.toLocaleString('en-US', { weekday: 'short', hour: 'numeric', minute: '2-digit', timeZone: 'America/Los_Angeles' }); }
+    var pt = 'https://forecast.weather.gov/MapClick.php?lat=37.7075&lon=-122.19';
+    fetch('https://api.weather.gov/alerts/active?point=37.7075,-122.1900', { headers: { Accept: 'application/geo+json' } })
+      .then(function (r) { if (!r.ok) throw 0; return r.json(); })
+      .then(function (j) {
+        var items = (j.features || []).map(function (f) { return f.properties; });
+        var html = '<h3>Weather alerts</h3>';
+        if (!items.length) {
+          html += '<p class="now-ok">No active alerts for our area.</p>';
+        } else {
+          html += '<ul>' + items.slice(0, 4).map(function (p) {
+            var until = p.ends || p.expires; var cls = /warning|advisory/i.test(p.event) ? '' : ' watch';
+            return '<li class="now-alert' + cls + '"><strong>' + esc(p.event) + '</strong>' + (until ? '<br>until ' + esc(fmt(new Date(until))) : '') + '</li>';
+          }).join('') + '</ul>';
+        }
+        html += '<p><a href="' + pt + '" rel="noopener noreferrer">Full forecast</a></p>';
+        box.innerHTML = html;
+      })
+      .catch(function () { box.innerHTML = '<h3>Weather alerts</h3><p>Could not load. <a href="' + pt + '" rel="noopener noreferrer">See the forecast</a></p>'; });
+    var d = new Date(); var ymd = d.toLocaleDateString('en-CA', { timeZone: 'America/Los_Angeles' }).replace(/-/g, '');
+    fetch('https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=missionbaynews.us&begin_date=' + ymd + '&range=60&datum=MLLW&station=9414764&time_zone=lst_ldt&units=english&interval=hilo&format=json')
+      .then(function (r) { if (!r.ok) throw 0; return r.json(); })
+      .then(function (j) {
+        var now = Date.now();
+        var list = (j.predictions || []).map(function (p) { return { t: new Date(p.t.replace(' ', 'T') + ':00-08:00'), v: parseFloat(p.v), type: p.type, raw: p.t }; });
+        // times are local Pacific; compare using the string in Pacific time
+        var nowP = new Date(new Date().toLocaleString('en-US', { timeZone: 'America/Los_Angeles' }));
+        var next = list.filter(function (p) { return new Date(p.raw.replace(' ', 'T') + ':00') > nowP; }).slice(0, 4);
+        var html = '<h3>Next tides</h3>';
+        if (!next.length) { html += '<p>No tide times right now.</p>'; }
+        else {
+          html += '<ul>' + next.map(function (p) {
+            var t = new Date(p.raw.replace(' ', 'T') + ':00');
+            var label = t.toLocaleString('en-US', { weekday: 'short', hour: 'numeric', minute: '2-digit' });
+            return '<li><strong>' + (p.type === 'H' ? 'High' : 'Low') + '</strong> ' + esc(label) + ', ' + p.v.toFixed(1) + ' ft</li>';
+          }).join('') + '</ul>';
+        }
+        tides.innerHTML = html;
+      })
+      .catch(function () { tides.innerHTML = '<h3>Next tides</h3><p>Could not load. <a href="https://tidesandcurrents.noaa.gov/noaatidepredictions.html?id=9414764" rel="noopener noreferrer">See tide tables</a></p>'; });
+  })();
+</script>
