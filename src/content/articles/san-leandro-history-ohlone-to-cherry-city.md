@@ -55,7 +55,7 @@ The elk, grizzlies, cattle ranches and cherry orchards are gone. Most of the lan
 ## Learn more
 
 - [San Leandro Historical Society: San Leandro History](https://www.sanleandrohistory.org/san-leandro-history.html). The society also runs history walks and events.
-- [City of San Leandro: History Walk](https://www.sanleandro.org/DocumentCenter/View/2410/History-Walk-PDF), a self-guided walk downtown with historical markers.
+- [City of San Leandro: History Walk](https://www.sanleandro.org/DocumentCenter/View/2410/History-Walk-PDF), a self-guided walk downtown with historical markers. [Our page lists every stop](/articles/san-leandro-history-walk-all-stops/), no PDF needed.
 - [Wikipedia: San Leandro, California](https://en.wikipedia.org/wiki/San_Leandro,_California), for population numbers and dates.
 
 *Written for Mission Bay News from the sources above, in our own words. Dates differ slightly between sources, so we have used general wording where they disagree. Do you know a story about Mission Bay's own early days? [Tell the editor](/contact/).*
