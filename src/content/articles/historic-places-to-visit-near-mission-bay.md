@@ -15,7 +15,7 @@ These are the real places behind our history articles. We checked the hours on D
 
 - **San Leandro History Museum**, 320 West Estudillo Avenue. The best place to start. It runs from the Ohlone to the 20th century. Wednesday and Thursday 1 to 4 pm, and the first Saturday of each month 11 am to 4 pm. A county listing says it is fully accessible to people using mobility aids. **510-577-3990**
 - **Casa Peralta**, 384 West Estudillo Avenue, next door. A Spanish-style villa with tiles that tell the story of Don Quixote. **The house is closed until further notice**, though some websites still say it is open. **510-577-3474**
-- **Downtown History Walk.** A self-guided walk with markers. [See the City's map (PDF)](https://www.sanleandro.org/DocumentCenter/View/2410/History-Walk-PDF)
+- **Downtown History Walk.** A self-guided walk with markers. [See all 16 stops, with map buttons](/articles/san-leandro-history-walk-all-stops/)
 - **San Leandro shoreline.** Oyster pirates, a powder works and a landfill that became a park. See [our shoreline article](/articles/shoreline-history-heron-bay-marina-oyster-bay/)
 - **Lake Chabot Historical Walk.** Signs about the Chinese workers who built the dam, with a memorial to four men who died. Park district: **1-888-327-2757**. See [our article](/articles/chinese-workers-lake-chabot-and-asian-families-here/)
 
