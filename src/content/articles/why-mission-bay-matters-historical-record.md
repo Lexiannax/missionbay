@@ -19,11 +19,25 @@ Mission Bay matters for three reasons that can be checked in public records:
 - **Its example.** When the City planned a rent law for all its mobile home parks, its housing plan pointed to the agreement already in place at Mission Bay.
 - **Its people.** This is a 55+ community. City policy calls mobile home parks an important source of affordable housing for seniors and people with low incomes.
 
-## Before the park
+## Before the park: whose land was it?
 
-The land has a longer story, told in our [short history of San Leandro](/articles/san-leandro-history-ohlone-to-cherry-city/). Our stretch of shoreline has its own chapter.
+This is the story of our own stretch of land, between San Leandro Creek and San Lorenzo Creek. Our [short history of San Leandro](/articles/san-leandro-history-ohlone-to-cherry-city/) covers the whole city.
 
-Near the mouth of San Lorenzo Creek was **Roberts Landing**, founded in 1850 as a place to ship farm goods across the bay. In 1906 an explosives factory, the **Trojan Powder Works**, opened there. Explosions in 1907, 1910 and 1922 killed workers. The factory closed in 1964, seven years before Mission Bay was established. In the 1990s, part of that land was approved for housing and much of the rest was set aside as marsh and open space. Our companion article covers [Heron Bay, the Marina, Oyster Bay and other places around us](/articles/shoreline-history-heron-bay-marina-oyster-bay/).
+**The first people.** Two groups lived closest to here. The **Yrgin** lived around San Lorenzo Creek. The **Jalquin**, also written Halkin, lived in the San Leandro area and the hills to the east. The San Leandro Historical Society counts both among about 40 groups now known together as the Ohlone. Some scholars link the Jalquin to the Bay Miwok, their neighbors. People here fished, gathered shellfish and seeds, hunted, and used controlled burns to care for the land.
+
+**The missions, from 1797.** Mission San José was founded about 15 miles south, and the plain around San Lorenzo Creek became its cattle land. Church records show 152 Yrgin people baptized at Mission San José between 1799 and 1805, and 77 Jalquin people baptized at the San Francisco mission between 1801 and 1803. A university study says the Yrgin were forced to join the mission. Many people died. A marker at the Ohlone cemetery near Mission San José says 4,000 Ohlone people are buried there.
+
+**A promise not kept, 1833 to 1834.** Mexico had won its independence from Spain in 1821. In 1833 its Congress voted to break up the missions. In 1834 Governor **José Figueroa** issued rules to give part of the mission land and cattle to the native people who had lived and worked there. In practice, most of the land went to ranchers.
+
+**Governor Alvarado and Rancho San Leandro.** **José Joaquín Estudillo**, who had been the mayor (alcalde) of Yerba Buena, now San Francisco, moved his family to San Leandro Creek and asked for the land in 1837. The request was lost. In 1839 Governor **Juan Bautista Alvarado** let him stay for the time being, and in 1842 he granted Estudillo the rancho. It was about 6,800 acres and ran along the bay from San Leandro Creek south to San Lorenzo Creek. Mission Bay is inside those limits, or on the marsh at their edge.
+
+**The Americans, from 1848.** After the war with Mexico, the United States promised to respect Mexican land grants, but families had to prove them in court. Squatters moved in by 1851. Estudillo died in 1852. His family fought for years and won twice at the U.S. Supreme Court, in 1858 and 1863.
+
+**Still here.** Ohlone families never left the Bay Area. The federal government dropped the Muwekma Ohlone from its list of recognized tribes in 1927 and turned down their request in 2002. They and other Ohlone groups, including the Confederated Villages of Lisjan, are still asking to be recognized. The groups do not all agree with each other about who speaks for this area.
+
+## Roberts Landing and the powder works
+
+Near the mouth of San Lorenzo Creek was **Roberts Landing**, founded in 1850 as a place to ship farm goods across the bay. In 1906 an explosives factory, the **Trojan Powder Works**, opened there. Explosions in 1907, 1910 and 1922 killed 13 workers. The factory closed in 1964, seven years before Mission Bay was established. In the 1990s, part of that land was approved for housing and much of the rest was set aside as marsh and open space. Our companion article covers [Heron Bay, the Marina, Oyster Bay and other places around us](/articles/shoreline-history-heron-bay-marina-oyster-bay/).
 
 ## A timeline of Mission Bay
 
@@ -79,9 +93,13 @@ Do you have an old lease, a photo, a brochure or a newsletter from the early yea
 - [Mission Bay page on the park owner's website, BSM](https://bsmcommunities.com/comms/missbay/index.htm)
 - [Wikipedia: Marina High School](https://en.wikipedia.org/wiki/Marina_High_School_(San_Leandro,_California))
 - [A longtime resident's story, MHAction](https://www.mhaction.org/stories-blog/joan-cirillo)
+- [San Leandro Historical Society](https://www.sanleandrohistory.org/san-leandro-history.html), [San Francisco Estuary Institute: San Lorenzo Creek history (PDF)](https://www.sfei.org/sites/default/files/biblio_files/SLor_geog_hist_final_w_11x17_map_2.pdf) and [Cal State East Bay cultural resources study (PDF)](https://www.csueastbay.edu/facilities-design/files/docs/master-plan-docs/environmental-impact-reports/volumei/4_4_cultres110708.pdf)
+- [Bay Miwok people: mission baptism counts](https://en.wikipedia.org/wiki/Bay_Miwok_people) and [Muwekma Ohlone Tribe ethnohistory (PDF)](http://www.muwekma.org/assets/pdf/Muwekma-Ohlone-Ethnohistory-CA-SCL-1070.pdf)
+- [Mexican secularization act of 1833](https://en.wikipedia.org/wiki/Mexican_secularization_act_of_1833), [Rancho San Leandro](https://en.wikipedia.org/wiki/Rancho_San_Leandro) and the court record in [Boyreau v. Campbell](https://www.courtlistener.com/opinion/9305824/boyreau-v-campbell/)
+- [Bureau of Indian Affairs: Muwekma Ohlone petition](https://www.bia.gov/as-ia/ofa/resolved/muwekma-ohlone-tribe)
 - [CBS News on the 2017 fire](https://www.cbsnews.com/sanfrancisco/news/two-die-in-san-leandro-mobile-home-fire/)
 - [Wikipedia: Roberts Landing](https://en.wikipedia.org/wiki/Roberts_Landing,_California)
 
-**Updated December 29, 2026:** added the 2026 timeline for changing the rent law, the owner's description of the 1971 opening, and the Marina High School history.
+**Updated December 29, 2026:** added the 2026 timeline for changing the rent law, the owner's description of the 1971 opening, the Marina High School history, and the history of the native people, the missions and the Mexican land grant.
 
 *Written for Mission Bay News, which is run by residents and is not affiliated with park management. The 43 percent figure is our own math: 366 divided by 855. The City's count is approximate. If you see a mistake, [tell us](/contact/) and we will fix it.*
