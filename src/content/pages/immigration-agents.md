@@ -72,6 +72,17 @@ When people are scared, scammers show up. California's Attorney General warns:
 - **California Attorney General guides** in English, Spanish, Chinese, Korean, Tagalog and Vietnamese: [oag.ca.gov/immigrant/resources](https://oag.ca.gov/immigrant/resources)
 - **2-1-1 Alameda County:** dial 2-1-1 for other help, including food, shelter and family support.
 
+## Share these cards
+
+Four simple cards to share with neighbors, in the clubhouse or by message. Tap a card to open it full size, then save or share it. Please share the whole set so the hotline number goes with it.
+
+<div style="display:grid;grid-template-columns:repeat(2,1fr);gap:14px;max-width:640px;margin:1rem 0 1.5rem">
+<a href="/cards/know-your-rights-1.png"><img src="/cards/know-your-rights-1.png" width="540" height="540" loading="lazy" style="width:100%;height:auto;border-radius:8px" alt="Card 1. Know your rights. Everyone in the U.S. has them, whatever their status. Mission Bay News."></a>
+<a href="/cards/know-your-rights-2.png"><img src="/cards/know-your-rights-2.png" width="540" height="540" loading="lazy" style="width:100%;height:auto;border-radius:8px" alt="Card 2. At your door. You do not have to open the door. Ask them to slide a warrant under it. An ICE form is not a judge's warrant and does not let them in."></a>
+<a href="/cards/know-your-rights-3.png"><img src="/cards/know-your-rights-3.png" width="540" height="540" loading="lazy" style="width:100%;height:auto;border-radius:8px" alt="Card 3. You may stay silent. You may ask for a lawyer. Do not sign anything before talking to a lawyer. Do not lie. Do not resist."></a>
+<a href="/cards/know-your-rights-4.png"><img src="/cards/know-your-rights-4.png" width="540" height="540" loading="lazy" style="width:100%;height:auto;border-radius:8px" alt="Card 4. Need help? Call the Alameda County hotline, (510) 241-4011, 6 AM to 6 PM. In danger, call 911."></a>
+</div>
+
 ## About this page
 
 This is general information from public sources, not legal advice, and laws and enforcement practices change. If you or someone you know is in an immigration case, talk to a licensed immigration attorney or an accredited legal aid group. Mission Bay News does not take reports about individual people, does not identify anyone, and does not know of any specific enforcement at Mission Bay.

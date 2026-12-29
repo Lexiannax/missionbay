@@ -15,6 +15,11 @@ const maps = [
   { area: 'San Leandro to Alameda', text: 'From the San Leandro Marina north past Oyster Bay to Bay Farm Island.', href: `${base}map-9-san-leandro-alameda`, label: 'Bay Trail Map 9' },
   { area: 'Alameda and Oakland', text: 'The island and the Oakland waterfront.', href: `${base}map-10-alameda-oakland`, label: 'Bay Trail Map 10' },
 ];
+maps.push(
+  { area: 'Short loop walks (East Bay Regional Parks)', text: 'Easy loops the park district says suit seniors, wheelchairs and strollers, with length and grade listed. Nearby ones include the MLK Shoreline San Leandro Creek loop and the Oyster Bay Salt Marsh loops. Read each description first, as some paths have rough or narrow parts.', href: 'https://www.ebparks.org/trails/short-loop', label: 'EBRPD short loop trails' },
+  { area: 'East Bay hills (EBMUD)', text: 'Reservoir and watershed trails, including the South Watershed near Upper San Leandro and Chabot. Interactive map, printable maps and trail notices. A trail permit is required.', href: 'https://www.ebmud.com/recreation/east-bay/east-bay-trails', label: 'EBMUD East Bay trails' },
+  { area: 'EBMUD trail permits', text: 'EBMUD says permits are required at all times on its trails. Buy one online before you go.', href: 'https://www.ebmud.com/recreation/buy-trail-permit/', label: 'EBMUD trail permits' },
+);
 const directions = (address: string) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address)}`;
 const noDirections = ['Here at Mission Bay'];
 ---
@@ -74,7 +79,7 @@ const noDirections = ['Here at Mission Bay'];
   <section class="oa-group" aria-labelledby="trail-maps">
     <header>
       <h2 id="trail-maps">Trail maps</h2>
-      <p>Official Bay Trail maps, free to view.</p>
+      <p>Official Bay Trail maps, free to view, and trail maps from EBMUD for the hills.</p>
     </header>
     <ul class="oa-maps">
       {maps.map((m) => (
