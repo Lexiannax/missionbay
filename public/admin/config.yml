@@ -31,6 +31,8 @@ collections:
         default: Community
       - { name: image, label: Photo, widget: image, required: false }
       - { name: imageAlt, label: Photo description (for people who cannot see the picture), widget: string, required: false }
+      - { name: imageCredit, label: "Photo credit: who took it and who owns it (leave blank if you took it and it is in Photos)", widget: string, required: false }
+      - { name: imageSource, label: "Photo source: web address where it came from", widget: string, required: false }
       - { name: pinned, label: Keep at the top of the home page, widget: boolean, default: false }
       - { name: draft, label: Draft (turn on to keep this off the website), widget: boolean, default: false }
       - { name: body, label: Article, widget: markdown }
