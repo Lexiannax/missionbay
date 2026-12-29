@@ -138,6 +138,8 @@ The rules have no legal force now. Many old deeds in San Leandro still contain t
 
 Can you help? [Tell the editor](/contact/). We will not print a name or photo without permission.
 
+**Read next:** [the Chinese workers who built Lake Chabot, and the Asian families here today](/articles/chinese-workers-lake-chabot-and-asian-families-here/).
+
 ## Sources
 
 - [San Leandro Public Library: "The 'Careful' Means of Systematic Restrictions against African Americans in San Leandro's Housing History," M.L. Barr, 2019 (PDF)](https://www.sanleandro.org/DocumentCenter/View/7020/The-Careful-Means-of-Systematic-Restrictions-Against-African-Americans--by-Mary-Lee-Barr-for). This is the source for the map areas, the associations, the 1967 testimony and the 1971 study.
