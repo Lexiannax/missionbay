@@ -81,7 +81,7 @@ We worked this out from U.S. census counts for the blocks that make up our park.
 
 So the number grew almost four times in ten years.
 
-**There are likely more now.** That count is more than six years old, and neighbors say they see many more Asian families in the park today. A newer census survey, for 2020 to 2024, points the same way. It estimates that about 639 of 942 people in our census area are Asian, or about 68 in 100. That survey is a small sample with a wide margin of error (give or take 269 people), and it includes the homes next door, so we cannot turn it into a number for the park. The next full count is in 2030.
+**There are likely more now.** That count is more than six years old, and our editor sees many more Asian families in the park today. A newer census survey, for 2020 to 2024, points the same way. It estimates that about 639 of 942 people in our census area are Asian, or about 68 in 100. That survey is a small sample with a wide margin of error (give or take 269 people), and it includes the homes next door, so we cannot turn it into a number for the park. The next full count is in 2030.
 
 **How we did it:** the census has no figure for "Mission Bay" by name. We took the census area that holds the park and left out two blocks of other homes next door. What is left has 366 homes in both years, the same as the number of spaces in the park. "Asian household" means the person listed first on the form chose Asian and no other race. The Census Bureau slightly changes small-area numbers in 2020 to protect privacy, so please read 85 as "about 85." The count does not say which countries families came from.
 
