@@ -18,6 +18,37 @@ const isExternal = (u) => /^https?:/.test(u);
     <p><a href="/rights/">Read your rights</a> · <a href="/park-data/">See rent data for Alameda County parks</a></p>
   </div>
 
+  <section class="free-help" aria-labelledby="free-help-h">
+    <h2 id="free-help-h">Free advice you can visit or call</h2>
+    <p>No cost to ask. Book first where it says so.</p>
+    <div class="free-grid">
+      <div class="free-card">
+        <strong>Lawyers in the Library</strong>
+        <span>San Leandro Main Library. A free 15-minute one-on-one talk with a volunteer lawyer, plus referrals. Appointments only.</span>
+        <a class="phone" href="tel:5105773971">510-577-3971</a>
+        <a href="https://sanleandro.libcal.com/appointments/lawyers" rel="noopener noreferrer" target="_blank">Book online</a>
+      </div>
+      <div class="free-card">
+        <strong>Legal Assistance for Seniors</strong>
+        <span>Free legal advice and help for Alameda County seniors.</span>
+        <a class="phone" href="tel:5108323040">(510) 832-3040</a>
+        <a href="https://www.lashicap.org" rel="noopener noreferrer" target="_blank">lashicap.org</a>
+      </div>
+      <div class="free-card">
+        <strong>Bay Area Legal Aid</strong>
+        <span>Free civil legal help for lower-income residents. Ask about mobilehome park problems.</span>
+        <a class="phone" href="tel:8005515554">(800) 551-5554</a>
+        <a href="https://baylegal.org" rel="noopener noreferrer" target="_blank">baylegal.org</a>
+      </div>
+      <div class="free-card">
+        <strong>Free legal clinics in the county</strong>
+        <span>The Alameda County Law Library lists free clinics by topic, with dates.</span>
+        <a href="https://lawlibrary.alamedacountyca.gov/legal-clinics-in-alameda-county/" rel="noopener noreferrer" target="_blank">See the list</a>
+      </div>
+    </div>
+    <p class="senior-note">Hours and availability change. Call first. <a href="/utility-bills-your-rights/">Utility bills guide</a> · <a href="/rights/">Know your rights</a></p>
+  </section>
+
   <ul class="resource-list">
     {resources.map((r) => (
       <li>
@@ -36,8 +67,8 @@ const isExternal = (u) => /^https?:/.test(u);
       {disaster.map((g, i) => <a href={`#disaster-${i}`}>{g.group}</a>)}
     </nav>
     {disaster.map((g, i) => (
-      <div class="senior-group" id={`disaster-${i}`}>
-        <h3>{g.group}</h3>
+      <details class="senior-group" id={`disaster-${i}`}>
+        <summary>{g.group}</summary>
         {g.note && <p class="senior-note">{g.note}</p>}
         <ul class="senior-list">
           {g.items.map((r) => (
@@ -51,7 +82,7 @@ const isExternal = (u) => /^https?:/.test(u);
             </li>
           ))}
         </ul>
-      </div>
+      </details>
     ))}
     <p class="senior-note">Sources: Alameda County Social Services Agency (Disaster Preparedness and Emergency Management page, IHSS provider enrollment and orientation pages, and the December 2026 Public Authority for IHSS training schedule), the Alameda County Winter Emergency Shelter Resources list for 2025 to 2026 (revised October 23, 2025), and the Public Authority for IHSS. Checked December 4, 2026. Hours, dates and openings change, so call before you go. This is general information.</p>
   </section>
@@ -63,8 +94,8 @@ const isExternal = (u) => /^https?:/.test(u);
       {seniors.map((g, i) => <a href={`#${g.id ?? `seniors-${i}`}`}>{g.group}</a>)}
     </nav>
     {seniors.map((g, i) => (
-      <div class="senior-group" id={g.id ?? `seniors-${i}`}>
-        <h3>{g.group}</h3>
+      <details class="senior-group" id={g.id ?? `seniors-${i}`} open={i === 0}>
+        <summary>{g.group}</summary>
         {g.note && <p class="senior-note">{g.note}</p>}
         {g.article && <p><a href={g.article.href}>{g.article.label}</a></p>}
         <ul class="senior-list">
@@ -79,13 +110,37 @@ const isExternal = (u) => /^https?:/.test(u);
             </li>
           ))}
         </ul>
-      </div>
+      </details>
     ))}
     <p class="senior-note">Sources: Mission Bay News December 2026 Senior Resource Guide, Food Assistance and Getting Around pages, the City of San Leandro staff directory, Spectrum Community Services and transit agency websites, checked November 2026. Numbers change, so confirm with the agency. For information only, not legal or emergency advice.</p>
   </section>
 </Base>
 
+<script is:inline>
+  (function () {
+    function openHash() {
+      var el = location.hash ? document.getElementById(location.hash.slice(1)) : null;
+      if (el && el.tagName === 'DETAILS') el.open = true;
+    }
+    window.addEventListener('hashchange', openHash);
+    openHash();
+  })();
+</script>
+
 <style>
+  .free-help { margin: 1.5rem 0 2rem; }
+  .free-grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); margin-top: 0.8rem; }
+  .free-card { background: #13203a; color: #faf6ea; padding: 1rem 1.1rem; border-radius: 6px; border-bottom: 4px solid #c9a227; display: flex; flex-direction: column; gap: 0.35rem; }
+  .free-card strong { font-family: Georgia, serif; font-size: 1.2rem; color: #fff; }
+  .free-card span { font-size: 1rem; line-height: 1.4; }
+  .free-card a { color: #e8c75a; font-weight: 700; font-size: 1.1rem; }
+  details.senior-group { border: 1px solid rgba(19, 32, 58, 0.25); border-radius: 6px; margin: 0.7rem 0; padding: 0 1rem; background: #fffdf7; }
+  details.senior-group[open] { padding-bottom: 0.8rem; }
+  details.senior-group > summary { cursor: pointer; font-family: Georgia, serif; font-size: 1.3rem; font-weight: 700; padding: 0.85rem 0; list-style: none; display: flex; justify-content: space-between; align-items: center; color: #13203a; }
+  details.senior-group > summary::-webkit-details-marker { display: none; }
+  details.senior-group > summary::after { content: "+"; font-size: 1.6rem; color: #8a6d00; }
+  details.senior-group[open] > summary::after { content: "\2212"; }
+  details.senior-group > summary:focus-visible { outline: 3px solid #c9a227; outline-offset: 2px; }
   .senior-guide { margin-top: 2.5rem; scroll-margin-top: 1rem; }
   .senior-jump { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; margin: 1rem 0 1.5rem; font-size: 1.1rem; }
   .senior-group { margin: 1.75rem 0; scroll-margin-top: 1rem; }
