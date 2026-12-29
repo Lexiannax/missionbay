@@ -5,7 +5,21 @@ description: "Local businesses and services can sponsor the Mission Bay News web
 
 The Mission Bay News website is written by a Mission Bay resident for neighbors: local news, events, resources, safety information and ways to help each other. Sponsoring the website puts your name in front of people who live here, at the moment they look for local help.
 
-*This page is about advertising on this website only. The monthly printed newsletter is published separately. To advertise in the printed newsletter, contact its publisher.*
+## Two separate places, two sets of rules
+
+The printed newsletter and this website are kept separate for now, so the rules for ads are different.
+
+| | Printed newsletter | This website |
+|---|---|---|
+| **Neighbors' notices** (for sale, wanted, free, lost, found, neighbor help) | **Free** | Small fee |
+| **Tradesmen and businesses** | Not through us. Ask the publisher, MHB | Small fee |
+| **Who decides** | Our agreement with the publisher | The website editor |
+
+**Why the difference?** Under our agreement with MHB, the company that publishes the printed newsletter, we can print neighbors' notices free, but we cannot take tradesman ads for it. This website is not part of that agreement.
+
+**What the website fee is for.** It helps cover the small costs of running the website and the time it takes to keep it up. It does not pay for the printed newsletter.
+
+The rest of this page is about advertising on the **website**.
 
 ## Who reads it
 
