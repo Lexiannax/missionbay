@@ -23,7 +23,7 @@ In the 1990s, channels were opened to bring the tide back to the marsh. The proj
 
 ## Heron Bay
 
-Heron Bay is the neighborhood of houses west of Wicks Boulevard, built by Citation Homes on part of the old Roberts Landing land. The City approved the plan in 1992 and signed the main development agreement in 1996. Homes there date from the late 1990s and early 2000s. Homeowners pay into a special district that helps look after the levees, tide gates and marsh.
+Heron Bay is the neighborhood of houses west of Wicks Boulevard, built by Citation Homes on part of the old Roberts Landing land. The City approved the plan in 1992 and signed an agreement on the public improvements in 1996. Homes there date from the late 1990s and early 2000s. Homeowners pay into a special district that helps look after the levees, tide gates and marsh.
 
 Heron Bay is also in California law books. A nearby business wanted to put up a wind turbine about 100 feet tall. The homeowners' association sued the City, saying the effect on the marsh and its birds had not been properly studied. The project was dropped, and in 2018 a state appeals court agreed that the association could recover part of its legal costs.
 
