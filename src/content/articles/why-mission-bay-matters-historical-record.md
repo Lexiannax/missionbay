@@ -35,6 +35,8 @@ This is the story of our own stretch of land, between San Leandro Creek and San 
 
 **Still here.** Ohlone families never left the Bay Area. The federal government dropped the Muwekma Ohlone from its list of recognized tribes in 1927 and turned down their request in 2002. They and other Ohlone groups, including the Confederated Villages of Lisjan, are still asking to be recognized. The groups do not all agree with each other about who speaks for this area.
 
+**What came next.** Read [who was allowed to live here](/articles/who-was-allowed-to-live-here-redlining-and-native-land/), about broken treaties, the 1937 redlining map and the race rules in San Leandro home deeds.
+
 ## Roberts Landing and the powder works
 
 Near the mouth of San Lorenzo Creek was **Roberts Landing**, founded in 1850 as a place to ship farm goods across the bay. In 1906 an explosives factory, the **Trojan Powder Works**, opened there. Explosions in 1907, 1910 and 1922 killed 13 workers. The factory closed in 1964, seven years before Mission Bay was established. In the 1990s, part of that land was approved for housing and much of the rest was set aside as marsh and open space. Our companion article covers [Heron Bay, the Marina, Oyster Bay and other places around us](/articles/shoreline-history-heron-bay-marina-oyster-bay/).

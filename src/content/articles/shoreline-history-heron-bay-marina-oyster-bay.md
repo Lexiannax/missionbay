@@ -43,7 +43,7 @@ In 1877 and 1878 a narrow railroad, the **South Pacific Coast**, was built along
 
 **World War II.** The War Department hired Trojan in December 1940 to run a huge new factory in Ohio, the Plum Brook Ordnance Works. It opened just after the attack on Pearl Harbor and made about one billion pounds of explosives, including TNT. NASA later used the same land to test rockets.
 
-**War workers next door.** In 1944, under a contract with the Navy, builder David Bohannon began **San Lorenzo Village**, just south of here, to house people working in the East Bay's war industries. Its homes were first sold to white families only, under rules written into the deeds.
+**War workers next door.** In 1944, under a contract with the Navy, builder David Bohannon began **San Lorenzo Village**, just south of here, to house people working in the East Bay's war industries. Its homes were first sold to white families only, under rules written into the deeds. San Leandro had the same kind of rules. See [who was allowed to live here](/articles/who-was-allowed-to-live-here-redlining-and-native-land/).
 
 **What about San Leandro?** The company clearly supplied both wars. We have not yet found a record showing that the plant here made explosives for the military. Its known products were for blasting. Company or Army records may give the answer.
 
