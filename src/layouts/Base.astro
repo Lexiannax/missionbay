@@ -136,6 +136,32 @@ const ogImage = image ? new URL(image, Astro.site).href : undefined;
 
     {!path.startsWith('/residents/library') && <ChatHelper />}
 
+    <div id="cookie-note" class="cookie-note" role="region" aria-label="Cookie notice" hidden>
+      <p>This site uses a few cookies and similar tools: visit counting without cookies, your text-size choice, translation if you pick a language, and Google ads. <a href="/cookies/">See what we use</a>.</p>
+      <button type="button" id="cookie-ok">Got it</button>
+    </div>
+    <style is:inline>
+      .cookie-note { position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; display: flex; gap: 1rem; align-items: center; justify-content: center; flex-wrap: wrap; padding: 0.8rem 1rem; background: #13203a; color: #faf6ea; font-size: 0.95rem; box-shadow: 0 -2px 10px rgba(0,0,0,0.25); }
+      .cookie-note[hidden] { display: none; }
+      .cookie-note p { margin: 0; max-width: 46rem; }
+      .cookie-note a { color: #e8c75a; text-decoration: underline; }
+      .cookie-note button { font: inherit; font-weight: 700; padding: 0.55rem 1.4rem; border: 2px solid #c9a227; background: #c9a227; color: #13203a; border-radius: 4px; cursor: pointer; }
+      .cookie-note button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+    </style>
+    <script is:inline>
+      (function () {
+        var note = document.getElementById('cookie-note');
+        var ok = document.getElementById('cookie-ok');
+        if (!note || !ok) return;
+        try { if (localStorage.getItem('mb-cookie-ok') === '1') return; } catch (e) {}
+        note.hidden = false;
+        ok.addEventListener('click', function () {
+          note.hidden = true;
+          try { localStorage.setItem('mb-cookie-ok', '1'); } catch (e) {}
+        });
+      })();
+    </script>
+
     <script is:inline>
       (function () {
         var c = document.querySelector('.contrast-toggle');

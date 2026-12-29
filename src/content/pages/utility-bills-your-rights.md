@@ -38,6 +38,16 @@ A park that resells gas or electricity must charge you **the same rate the utili
 
 If the meter at your home also powers common-area lights or equipment, the park must tell you. It must then either **pay you for that share** or **stop using your meter** for it (Civil Code 798.43).
 
+## What has happened in other parks
+
+These are public decisions about other park owners. They are here so you know that residents have won refunds, not to say anything about any park we know.
+
+- **A California Court of Appeal decision (De Anza Santa Cruz Mobile Estates).** A park began billing residents separately for water and collected more from residents than the park paid the city. The city's hearing officer ordered refunds, and the court upheld that. The court said the park could pass on only the actual water cost, a share of the fixed charge, and tax.
+- **A 2001 decision of the California Public Utilities Commission.** After tenants complained, the Commission agreed with them and ordered a park owner to refund tenants, with interest, going back three years before the complaint was filed.
+- **Hillsboro Properties v. Public Utilities Commission (Court of Appeal).** The court backed the Commission's authority under Public Utilities Code 739.5 to stop a park owner from recovering utility costs through rent increases.
+
+What these have in common: residents compared their bills with the published rates, asked in writing, and took the problem to the city, the Commission or legal aid. Laws and decisions can change, so ask legal aid how they apply to your situation.
+
 ## Low-income energy discount (CARE)
 
 If your park bills gas or electricity from a master meter, the park must give you a written notice about the CARE discount program every year, on or before February 1, in your bill and posted in the clubhouse. If you qualify for CARE, the park must pass the full discount on to you and show it on your bill (Civil Code 798.43.1). If you have not seen the notice, ask for it.
@@ -87,6 +97,7 @@ California law protects residents' right to **peacefully assemble and freely com
 
 - **State Mobilehome Assistance Center** (Department of Housing and Community Development): (800) 952-8356 (TTY (800) 735-2929). Ask which office handles a utility billing complaint. Its Mobilehome Residency Law Protection Program helps resolve certain disputes between homeowners and park management, and the same number reaches it.
 - **Office of the Mobilehome Ombudsman** (a separate state office): (800) 952-5275.
+- **CPUC Public Advisor, park water complaints** (called "AB 1830" on the CPUC site): 1-866-849-8390 or 415-703-2074.
 - **California Public Utilities Commission** ([cpuc.ca.gov](https://www.cpuc.ca.gov)): for gas and electric overcharges by a park that resells service. Call 1-800-649-7570 (Monday to Friday, 8:30 a.m. to 4:30 p.m.) or file a complaint online.
 - **Golden State Manufactured-Home Owners League** (GSMOL): a resident group that helps with park disputes. It is listed in our newsletter.
 - **City of San Leandro Housing Services:** (510) 577-6006, housing@sanleandro.org. The city's mobilehome rent ordinance also says retaliation is prohibited. Ask what the city can help with.
