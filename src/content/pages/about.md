@@ -32,4 +32,4 @@ Newsletter contributors: Brenda Gianni (calendar), Peter Cleaveland (VIEU), Sara
 
 ## Advertising
 
-The printed newsletter and this website are separate. Neighbors' notices are **free in the printed newsletter**, but tradesman and business ads there are sold by its publisher, MHB. On this website, residents' notices are **free for now**, and tradesmen and companies pay a fee that helps cover its running costs and time. We are still working out the prices. See [how to advertise](/sponsor/) or [contact the editor](/contact/) to reserve a spot.
+The printed newsletter and this website are separate. Neighbors' notices are **free in the printed newsletter**, but tradesman and business ads there are sold by its publisher, MHB. On this website there is a fee, which helps cover its running costs and time. Tradesmen and companies pay more than residents. We are still working out the prices, and residents' notices are **free until the resident fee is set**. See [how to advertise](/sponsor/) or [contact the editor](/contact/) to reserve a spot.

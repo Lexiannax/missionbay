@@ -11,15 +11,15 @@ The printed newsletter and this website are kept separate for now, so the rules 
 
 | | Printed newsletter | This website |
 |---|---|---|
-| **Neighbors' notices** (for sale, wanted, free, lost, found, and neighbor help such as house cleaning, shopping or pet sitting) | **Free** | **Free for now.** Later, pay what you can |
-| **Tradesmen and businesses** | Not through us. Ask the publisher, MHB | A fee, higher than for residents |
+| **Neighbors' notices** (for sale, wanted, free, lost, found, and neighbor help such as house cleaning, shopping or pet sitting) | **Free** | A fee, still being worked out. **Free until it is set** |
+| **Tradesmen and businesses** | Not through us. Ask the publisher, MHB | A higher fee, still being worked out |
 | **Who decides** | The publisher's rule | The website editor |
 
 **Why the difference?** MHB, the company that publishes the printed newsletter, sells ads to tradesmen and businesses. That is how it pays to print the paper. So it asks us not to print those ads free, and that includes tradesmen who live here. Other notices from neighbors are free. That includes neighbors offering help such as house cleaning, shopping, elder care or pet sitting. This website is separate, so that rule does not apply here.
 
 **Not sure which one you are?** A trade, such as handyman work, or a company's service is a business ad. A neighbor offering everyday help is a free notice in the printed newsletter. If you are not sure, [ask us](/contact/) first.
 
-**We are still working out the website prices.** For now, residents can post notices on the website free. Later we expect to ask residents to pay what they can, and tradesmen and companies to pay more. We will post the prices here once they are set, and we will tell you before any charge starts.
+**We are still working out the website prices.** There will be a fee for residents too, based on what they can pay. That includes tradesmen who live here. Outside tradesmen and companies will pay more. Until the resident fee is set, residents can post notices on the website free. We will post the prices here once they are set, and we will tell you before any charge starts.
 
 **What the website fee is for.** It helps cover the small costs of running the website and the time it takes to keep it up. It does not pay for the printed newsletter.
 
