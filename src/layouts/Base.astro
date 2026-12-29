@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import ads from '../data/ads.json';
+import sponsors from '../data/sponsors.json';
 import hold from '../data/review-hold.json';
 import ChatHelper from '../components/ChatHelper.astro';
 
@@ -17,6 +18,15 @@ interface Props {
 const { title, description = 'Reliable local news for the residents of Mission Bay, San Leandro, California.', image, searchable = true, showAds = true } = Astro.props;
 const pageTitle = title === 'Home' ? 'Mission Bay Community News — San Leandro, CA' : `${title} — Mission Bay News`;
 const path = Astro.url.pathname;
+
+// Floating bottom bar. Paid sponsors (always labeled) come first, then community messages.
+const barItems = [
+  ...sponsors.map((x) => ({ label: 'Sponsored', text: x.text, href: x.href, cta: x.cta ?? 'Learn more', paid: true })),
+  { label: 'Sponsor', text: 'Your business here. Reach Mission Bay neighbors.', href: '/sponsor/', cta: 'See how', paid: false },
+  { label: 'Neighbors', text: 'Want a buddy to check on you, or a block that looks out for each other?', href: '/buddies/', cta: 'Buddies and blocks', paid: false },
+  { label: 'Share', text: 'Seen flooding or storm damage? Tell us, with your permission.', href: '/storm-reports/', cta: 'Share your story', paid: false },
+];
+const showBar = !path.startsWith('/residents/library');
 
 const nav = [
   { href: '/', label: 'Home' },
@@ -59,7 +69,18 @@ const ogImage = image ? new URL(image, Astro.site).href : undefined;
       href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Josefin+Sans:wght@400;600&family=Lora:ital,wght@0,400;0,700;1,400&display=swap"
     />
     {ads.publisherId && showAds && (
-      <script is:inline async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ads.publisherId}`} crossorigin="anonymous"></script>
+      <script is:inline define:vars={{ adsClient: ads.publisherId }}>
+        // Google ads load only after the visitor says yes (see the cookie banner).
+        window.mbLoadAds = function () {
+          if (window.mbAdsLoaded) return;
+          window.mbAdsLoaded = true;
+          var a = document.createElement('script');
+          a.async = true;
+          a.crossOrigin = 'anonymous';
+          a.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + adsClient;
+          document.head.appendChild(a);
+        };
+      </script>
     )}
     <!-- Cloudflare Web Analytics: cookie-free count of page visits -->
     <script is:inline type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "ee85dbab2a0e427bad1ab956f20e5cda"}'></script>
@@ -136,28 +157,136 @@ const ogImage = image ? new URL(image, Astro.site).href : undefined;
 
     {!path.startsWith('/residents/library') && <ChatHelper />}
 
-    <div id="cookie-note" class="cookie-note" role="region" aria-label="Cookie notice" hidden>
-      <p>This site uses a few cookies and similar tools: visit counting without cookies, your text-size choice, translation if you pick a language, and Google ads. <a href="/cookies/">See what we use</a>.</p>
-      <button type="button" id="cookie-ok">Got it</button>
-    </div>
+    {showBar && (
+      <aside id="sponsor-bar" class="sponsor-bar" aria-label="Sponsors and community notices" hidden>
+        <ul class="sponsor-items">
+          {barItems.map((it, i) => (
+            <li class="sponsor-item" data-paid={it.paid ? '1' : '0'} hidden={i !== 0}>
+              <span class="sponsor-tag">{it.label}</span>
+              <span class="sponsor-text">{it.text}</span>
+              <a class="sponsor-link" href={it.href} rel={it.paid ? 'sponsored noopener' : undefined}>{it.cta}</a>
+            </li>
+          ))}
+        </ul>
+        <button type="button" id="sponsor-close" class="sponsor-close" aria-label="Hide this bar">Hide</button>
+      </aside>
+    )}
     <style is:inline>
-      .cookie-note { position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; display: flex; gap: 1rem; align-items: center; justify-content: center; flex-wrap: wrap; padding: 0.8rem 1rem; background: #13203a; color: #faf6ea; font-size: 0.95rem; box-shadow: 0 -2px 10px rgba(0,0,0,0.25); }
-      .cookie-note[hidden] { display: none; }
-      .cookie-note p { margin: 0; max-width: 46rem; }
-      .cookie-note a { color: #e8c75a; text-decoration: underline; }
-      .cookie-note button { font: inherit; font-weight: 700; padding: 0.55rem 1.4rem; border: 2px solid #c9a227; background: #c9a227; color: #13203a; border-radius: 4px; cursor: pointer; }
-      .cookie-note button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+      .sponsor-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 55; background: #faf6ea; color: #13203a; border-top: 3px solid #c9a227; box-shadow: 0 -3px 12px rgba(0,0,0,0.18); display: flex; align-items: center; gap: 0.8rem; padding: 0.55rem 1rem; }
+      .sponsor-bar[hidden] { display: none; }
+      .sponsor-items { list-style: none; margin: 0; padding: 0; flex: 1; min-width: 0; }
+      .sponsor-item { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem 0.8rem; }
+      .sponsor-item[hidden] { display: none; }
+      .sponsor-tag { background: #13203a; color: #fff; font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; padding: 0.15rem 0.5rem; border-radius: 3px; }
+      .sponsor-item[data-paid="1"] .sponsor-tag { background: #8a6d00; }
+      .sponsor-text { font-size: 1rem; }
+      .sponsor-link { font-weight: 700; color: #13203a; text-decoration: underline; }
+      .sponsor-close { font: inherit; font-size: 0.9rem; padding: 0.35rem 0.8rem; border: 2px solid #13203a; background: transparent; color: #13203a; border-radius: 4px; cursor: pointer; }
+      .sponsor-close:focus-visible, .sponsor-link:focus-visible { outline: 3px solid #c9a227; outline-offset: 2px; }
+      body.has-sponsor-bar { padding-bottom: 4.2rem; }
+      @media (max-width: 600px) { .sponsor-text { font-size: 0.95rem; } body.has-sponsor-bar { padding-bottom: 6rem; } }
     </style>
     <script is:inline>
       (function () {
+        var bar = document.getElementById('sponsor-bar');
+        if (!bar) return;
+        try { if (sessionStorage.getItem('mb-sponsor-closed') === '1') return; } catch (e) {}
+        var items = bar.querySelectorAll('.sponsor-item');
+        function place() {
+          var note = document.getElementById('cookie-note');
+          var h = (note && !note.hidden) ? note.offsetHeight : 0;
+          bar.style.bottom = h + 'px';
+        }
+        bar.hidden = false;
+        document.body.classList.add('has-sponsor-bar');
+        place();
+        window.addEventListener('resize', place); window.addEventListener('load', place); setTimeout(place, 150);
+        document.addEventListener('click', function (e) { if (e.target && e.target.closest && e.target.closest('#cookie-note')) setTimeout(place, 0); if (e.target && e.target.id === 'cookie-reopen') setTimeout(place, 0); });
+        document.getElementById('sponsor-close').addEventListener('click', function () {
+          bar.hidden = true;
+          document.body.classList.remove('has-sponsor-bar');
+          try { sessionStorage.setItem('mb-sponsor-closed', '1'); } catch (e) {}
+        });
+        var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (reduce || items.length < 2) return;
+        var i = 0, paused = false;
+        bar.addEventListener('mouseenter', function () { paused = true; });
+        bar.addEventListener('mouseleave', function () { paused = false; });
+        bar.addEventListener('focusin', function () { paused = true; });
+        bar.addEventListener('focusout', function () { paused = false; });
+        setInterval(function () {
+          if (paused) return;
+          items[i].hidden = true;
+          i = (i + 1) % items.length;
+          items[i].hidden = false;
+        }, 9000);
+      })();
+    </script>
+
+    <div id="cookie-note" class="cookie-note" role="region" aria-label="Cookie choices" hidden>
+      <div class="cookie-main">
+        <p><strong>Your cookie choices.</strong> We always use a few basics: your text-size choice and a visit count that uses no cookies. Google ads use cookies, so we only turn them on if you say yes. <a href="/cookies/">What we use</a>.</p>
+        <div class="cookie-buttons">
+          <button type="button" id="cookie-accept">Accept</button>
+          <button type="button" id="cookie-deny" class="alt">Deny</button>
+          <button type="button" id="cookie-prefs" class="alt" aria-expanded="false" aria-controls="cookie-panel">Preferences</button>
+        </div>
+      </div>
+      <div id="cookie-panel" class="cookie-panel" hidden>
+        <label><input type="checkbox" checked disabled /> <span><strong>Basics (always on).</strong> Text size and contrast, and a visit counter with no cookies.</span></label>
+        <label><input type="checkbox" id="cookie-ads-box" /> <span><strong>Google ads.</strong> Ads help pay for this newsletter. Google may use cookies for them.</span></label>
+        <button type="button" id="cookie-save">Save my choices</button>
+      </div>
+    </div>
+    <style is:inline>
+      .cookie-note { position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; padding: 0.8rem 1rem; background: #13203a; color: #faf6ea; font-size: 0.95rem; box-shadow: 0 -2px 10px rgba(0,0,0,0.25); max-height: 80vh; overflow: auto; }
+      .cookie-note[hidden], .cookie-panel[hidden] { display: none; }
+      .cookie-main { display: flex; gap: 1rem; align-items: center; justify-content: center; flex-wrap: wrap; }
+      .cookie-note p { margin: 0; max-width: 46rem; }
+      .cookie-note a { color: #e8c75a; text-decoration: underline; }
+      .cookie-buttons { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+      .cookie-note button { font: inherit; font-weight: 700; padding: 0.55rem 1.3rem; border: 2px solid #c9a227; background: #c9a227; color: #13203a; border-radius: 4px; cursor: pointer; }
+      .cookie-note button.alt { background: transparent; color: #faf6ea; }
+      .cookie-note button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+      .cookie-panel { max-width: 46rem; margin: 0.8rem auto 0; display: grid; gap: 0.6rem; }
+      .cookie-panel label { display: flex; gap: 0.6rem; align-items: flex-start; }
+      .cookie-panel input { width: 1.3rem; height: 1.3rem; margin-top: 0.15rem; }
+      .cookie-panel button { justify-self: start; }
+    </style>
+    <script is:inline>
+      (function () {
+        var KEY = 'mb-consent';
         var note = document.getElementById('cookie-note');
-        var ok = document.getElementById('cookie-ok');
-        if (!note || !ok) return;
-        try { if (localStorage.getItem('mb-cookie-ok') === '1') return; } catch (e) {}
-        note.hidden = false;
-        ok.addEventListener('click', function () {
+        if (!note) return;
+        function get() { try { return JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) { return null; } }
+        function save(ads) {
+          try { localStorage.setItem(KEY, JSON.stringify({ ads: !!ads, at: new Date().toISOString().slice(0, 10) })); } catch (e) {}
           note.hidden = true;
-          try { localStorage.setItem('mb-cookie-ok', '1'); } catch (e) {}
+          if (ads && window.mbLoadAds) window.mbLoadAds();
+        }
+        var c = get();
+        if (c && c.ads && window.mbLoadAds) window.mbLoadAds();
+        if (!c) note.hidden = false;
+        var panel = document.getElementById('cookie-panel');
+        var box = document.getElementById('cookie-ads-box');
+        document.getElementById('cookie-accept').addEventListener('click', function () { save(true); });
+        document.getElementById('cookie-deny').addEventListener('click', function () { save(false); });
+        document.getElementById('cookie-save').addEventListener('click', function () { save(box.checked); });
+        var prefs = document.getElementById('cookie-prefs');
+        prefs.addEventListener('click', function () {
+          var open = panel.hidden;
+          panel.hidden = !open;
+          prefs.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+        // Lets a "Change my cookie choices" button on the Cookies page reopen this.
+        document.addEventListener('click', function (e) {
+          if (e.target && e.target.id === 'cookie-reopen') {
+            var cur = get();
+            box.checked = !!(cur && cur.ads);
+            note.hidden = false;
+            panel.hidden = false;
+            prefs.setAttribute('aria-expanded', 'true');
+          }
         });
       })();
     </script>
