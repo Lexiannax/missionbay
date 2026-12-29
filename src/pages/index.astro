@@ -13,7 +13,7 @@ const sorted = [...articles].sort(
   (a, b) => Number(b.data.pinned) - Number(a.data.pinned) || b.data.date.getTime() - a.data.date.getTime(),
 );
 const [featured, ...rest] = sorted;
-const more = rest.slice(0, 3);
+const more = rest.slice(0, 4);
 const pinned = articles.find((a) => a.data.pinned);
 const issues = (await getCollection('newsletters')).length;
 // Maintenance mode only applies to the published site, so the real home page can still be previewed with `npm run dev`.
