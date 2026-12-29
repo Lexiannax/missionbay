@@ -58,6 +58,7 @@ After you press **Publish** in the editor, the live site updates in about 5 minu
 - Keep it calm, practical and checked. Say where a fact came from and link the source.
 - If something is one person's account and not confirmed, say so.
 - Don't name a resident or use their photo without their OK and the editor's.
+- **Every photo, map or picture from somewhere else needs a credit and a source link:** who made it, who holds it, where you found it, and why we may use it (public domain, a license or permission). Use the Photo credit and Photo source boxes, or a caption under the picture. If you cannot find who owns it, do not use it.
 - Every photo needs a short description for people who can't see it (the editor has a box for it).
 - Plain language helps everyone, including neighbors who read English as a second language.
 

@@ -11,7 +11,8 @@ export async function getStaticPaths() {
 
 const { article } = Astro.props;
 const { Content } = await render(article);
-const { title, date, summary, category, image, imageAlt } = article.data;
+const { title, date, summary, category, image, imageAlt, imageCredit, imageSource } = article.data;
+const credit = imageCredit || (image?.startsWith('/photos/') ? 'the editor' : '');
 ---
 
 <Base title={title} description={summary} image={image}>
@@ -19,6 +20,9 @@ const { title, date, summary, category, image, imageAlt } = article.data;
     <p class="meta"><span class="tag" data-cat={category}>{category}</span>{formatDay(date)}</p>
     <h1>{title}</h1>
     {image && <img class="article-image" src={image} alt={imageAlt} />}
+    {image && credit && (
+      <p class="photo-credit">Photo: {credit}{imageSource && <>. <a href={imageSource} rel="noopener">See the source</a></>}</p>
+    )}
     <ReadAloud target="article-text" />
     <div class="article-body" id="article-text">
       <Content />
@@ -26,3 +30,7 @@ const { title, date, summary, category, image, imageAlt } = article.data;
   </article>
   <p><a class="more-link" href="/articles/">← All Mission Bay news</a></p>
 </Base>
+
+<style>
+  .photo-credit { margin: 0.4rem 0 1rem; font-size: 0.92rem; font-style: italic; color: var(--muted); }
+</style>

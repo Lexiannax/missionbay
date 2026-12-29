@@ -20,6 +20,9 @@ const articles = defineCollection({
     category: z.enum(CATEGORIES).default('Community'),
     image: z.string().optional(),
     imageAlt: z.string().default(''),
+    // Who made the picture and where it came from. Photos in /photos/ are credited to the editor automatically.
+    imageCredit: z.string().optional(),
+    imageSource: z.string().url().optional().or(z.literal('')),
     pinned: z.boolean().default(false),
     draft: z.boolean().default(false),
   }),

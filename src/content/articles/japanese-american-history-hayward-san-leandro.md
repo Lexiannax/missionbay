@@ -4,12 +4,14 @@ date: 2026-12-29
 summary: There is a free Japanese garden in Hayward. Behind it is a bigger story. Japanese American families grew flowers in San Leandro and Hayward until they were forced out in 1942. Here is the history, with photos, archives and places you can visit.
 image: /uploads/san-leandro-greenhouse-1942-dorothea-lange.jpg
 imageAlt: "A smiling man in a knit cap and glasses leans over rows of potted white flowers in a San Leandro greenhouse in April 1942"
+imageCredit: "Dorothea Lange, April 5, 1942. War Relocation Authority, U.S. National Archives, photo 537479, by way of Wikimedia Commons. Public domain. We trimmed the black border"
+imageSource: "https://catalog.archives.gov/id/537479"
 category: Community
 pinned: false
 draft: false
 ---
 
-*Photo: a greenhouse in San Leandro, April 5, 1942, just weeks before Japanese American families here were forced to leave. The caption does not give his name. Dorothea Lange, National Archives, public domain.*
+*Above: a greenhouse in San Leandro, just weeks before Japanese American families here were forced to leave. The caption does not give his name.*
 
 ## The short answer
 

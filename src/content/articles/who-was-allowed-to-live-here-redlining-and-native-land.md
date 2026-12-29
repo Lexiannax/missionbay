@@ -36,7 +36,7 @@ In 1937 a federal agency, the Home Owners' Loan Corporation, graded East Bay nei
 
 [![Close-up of the 1937 federal map. San Leandro's red area, D19, is a triangle south of San Leandro Creek. Blue and yellow areas are to the north and east.](/uploads/redlining-map-san-leandro-1937.jpg)](/uploads/redlining-map-san-leandro-1937.jpg)
 
-*San Leandro on the 1937 map. The red triangle marked D19 is the part graded lowest. The creek runs along its top edge. Tap the map to make it bigger.*
+*San Leandro on the 1937 map. The red triangle marked D19 is the part graded lowest. The creek runs along its top edge. Tap the map to make it bigger. Map: Home Owners' Loan Corporation, 1937, U.S. National Archives, from the scan shared by [Mapping Inequality, University of Richmond](https://dsl.richmond.edu/panorama/redlining/data/CA-Oakland). Public domain. We cropped it to San Leandro.*
 
 ![The map's color key: green is first grade, blue is second, yellow is third and red is fourth. Dated June 15, 1937.](/uploads/redlining-map-legend-1937.jpg)
 
