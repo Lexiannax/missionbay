@@ -11,13 +11,13 @@ The printed newsletter and this website are kept separate for now, so the rules 
 
 | | Printed newsletter | This website |
 |---|---|---|
-| **Neighbors' notices** (for sale, wanted, free, lost, found) | **Free** | Small fee |
+| **Neighbors' notices** (for sale, wanted, free, lost, found, and neighbor help such as house cleaning, shopping or pet sitting) | **Free** | Small fee |
 | **Tradesmen and businesses** | Not through us. Ask the publisher, MHB | Small fee |
 | **Who decides** | The publisher's rule | The website editor |
 
-**Why the difference?** MHB, the company that publishes the printed newsletter, sells ads to tradesmen and businesses. That is how it pays to print the paper. So it asks us not to print those ads free, and that includes tradesmen who live here. Other notices from neighbors are free. This website is separate, so that rule does not apply here.
+**Why the difference?** MHB, the company that publishes the printed newsletter, sells ads to tradesmen and businesses. That is how it pays to print the paper. So it asks us not to print those ads free, and that includes tradesmen who live here. Other notices from neighbors are free. That includes neighbors offering help such as house cleaning, shopping, elder care or pet sitting. This website is separate, so that rule does not apply here.
 
-**Not sure which one you are?** If you are selling a trade or a business service, it is a business ad. If you are not sure, [ask us](/contact/) first.
+**Not sure which one you are?** A trade, such as handyman work, or a company's service is a business ad. A neighbor offering everyday help is a free notice in the printed newsletter. If you are not sure, [ask us](/contact/) first.
 
 **What the website fee is for.** It helps cover the small costs of running the website and the time it takes to keep it up. It does not pay for the printed newsletter.
 
