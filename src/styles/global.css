@@ -338,3 +338,6 @@ html[data-contrast="high"] img { filter: contrast(1.05); }
 @media (min-width: 48.01rem) { .main-nav a { padding: 0.9rem 0.75rem; letter-spacing: 0.08em; } }
 /* Long web addresses wrap instead of running off a phone screen. */
 .resource-list li, .prose, main p, main li { min-width: 0; overflow-wrap: anywhere; }
+/* Pictures and maps inside a page shrink to fit the screen. */
+.prose img { max-width: 100%; }
+.prose a > img { height: auto; }
