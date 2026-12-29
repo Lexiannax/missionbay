@@ -14,6 +14,12 @@ const years = [...new Set(open.map((i) => i.data.issueDate.getUTCFullYear()))].s
   <h1>Newsletter Archive</h1>
   <p class="lede">Every monthly issue of Mission Bay News is kept in a private library for Mission Bay residents.</p>
 
+  <div class="framed">
+    <h2 style="margin-top:0">Read the December 2026 issue online</h2>
+    <p>Turn the pages, make them bigger, or read as large text. This web edition leaves out neighbors' names and phone numbers.</p>
+    <p><a class="button dark" href="/newsletter/december-2026/">Read the web edition</a></p>
+  </div>
+
   {latest && (
     <div class="framed">
       <h2 style="margin-top:0">Latest issue: {formatMonth(latest.data.issueDate)}</h2>

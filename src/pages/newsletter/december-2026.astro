@@ -1,0 +1,126 @@
+---
+import Base from '../../layouts/Base.astro';
+const pdf = '/newsletters/mission-bay-news-2026-12-public.pdf';
+---
+
+<Base title="Read the December 2026 issue (web edition)" description="Read the December 2026 issue of Mission Bay News page by page, or as large text. Includes the flood facts, Who to Call, and the senior resource guide." searchable={false}>
+  <div class="reader" id="reader" data-pdf={pdf}>
+    <h1>Mission Bay News, December 2026</h1>
+    <p class="lede">This web edition leaves out neighbors' names and phone numbers. Turn the pages, make them bigger, or switch to plain large text. <a href={pdf} download>Download the PDF</a> to print it.</p>
+
+    <div class="rd-bar" role="toolbar" aria-label="Reader controls">
+      <button type="button" id="rd-prev">&larr; Back</button>
+      <span class="rd-count">Page <input id="rd-page" type="number" min="1" value="1" aria-label="Page number" /> of <span id="rd-total">?</span></span>
+      <button type="button" id="rd-next">Next &rarr;</button>
+      <button type="button" id="rd-zoomout" aria-label="Smaller">A&minus;</button>
+      <button type="button" id="rd-zoomin" aria-label="Bigger">A+</button>
+      <button type="button" id="rd-mode" aria-pressed="false">Read as text</button>
+    </div>
+
+    <div id="rd-pages" class="rd-pages" aria-live="polite"><p class="meta" id="rd-loading">Loading the issue&hellip;</p></div>
+    <div id="rd-text" class="rd-text" hidden></div>
+
+    <noscript><p>This reader needs JavaScript. <a href={pdf}>Open the PDF instead</a>.</p></noscript>
+    <p class="meta">If a page does not show, <a href={pdf}>open the PDF</a>. Mission Bay News is written by volunteer residents and is not affiliated with park management.</p>
+  </div>
+</Base>
+
+<style>
+  .reader { max-width: 1100px; margin: 0 auto; }
+  .rd-bar { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin: 1rem 0; position: sticky; top: 0; background: var(--paper, #fff); padding: 0.5rem 0; z-index: 5; }
+  .rd-bar button { font: inherit; font-size: 1.1rem; padding: 0.6rem 1rem; min-height: 48px; border: 1px solid var(--navy, #14213d); background: #fff; color: var(--navy, #14213d); cursor: pointer; }
+  .rd-bar button:hover, .rd-bar button[aria-pressed="true"] { background: var(--navy, #14213d); color: #fff; }
+  .rd-count { font-size: 1.1rem; }
+  .rd-count input { width: 4.2rem; font: inherit; font-size: 1.1rem; padding: 0.45rem; min-height: 48px; }
+  .rd-pages { display: flex; gap: 0.5rem; justify-content: center; align-items: flex-start; touch-action: pan-y; overflow-x: auto; }
+  .rd-pages canvas { max-width: 100%; height: auto; box-shadow: 0 2px 14px rgba(0,0,0,0.25); background: #fff; }
+  .rd-text { font-size: 1.25rem; line-height: 1.6; max-width: 46rem; margin: 0 auto; white-space: pre-wrap; }
+  .rd-text h2 { margin-top: 2rem; }
+</style>
+
+<script>
+  const root = document.getElementById('reader') as HTMLElement;
+  const url = root.dataset.pdf as string;
+  const $ = (id: string) => document.getElementById(id) as HTMLElement;
+  const pagesEl = $('rd-pages'), textEl = $('rd-text'), pageIn = $('rd-page') as HTMLInputElement;
+  let pdfDoc: any, current = 1, scale = 1.4, textMode = false, texts: string[] | null = null;
+  const wide = () => window.matchMedia('(min-width: 1000px)').matches;
+
+  async function render() {
+    if (!pdfDoc) return;
+    const pagesToShow = wide() && current > 1 && current < pdfDoc.numPages ? [current, current + 1] : [current];
+    pagesEl.replaceChildren();
+    for (const n of pagesToShow) {
+      const page = await pdfDoc.getPage(n);
+      const avail = Math.min(root.clientWidth, 1100) / pagesToShow.length - 8;
+      const base = page.getViewport({ scale: 1 });
+      const fit = Math.min(avail / base.width, (window.innerHeight * 0.8) / base.height);
+      const s = Math.min(fit, 3) * (scale / 1.4);
+      const vp = page.getViewport({ scale: s * (window.devicePixelRatio || 1) });
+      const c = document.createElement('canvas');
+      c.width = vp.width; c.height = vp.height;
+      c.style.width = (vp.width / (window.devicePixelRatio || 1)) + 'px';
+      c.setAttribute('role', 'img'); c.setAttribute('aria-label', 'Page ' + n);
+      pagesEl.appendChild(c);
+      await page.render({ canvasContext: c.getContext('2d'), viewport: vp }).promise;
+    }
+    pageIn.value = String(current);
+  }
+  async function loadTexts() {
+    if (texts) return texts;
+    texts = [];
+    for (let n = 1; n <= pdfDoc.numPages; n++) {
+      const tc = await (await pdfDoc.getPage(n)).getTextContent();
+      let out = '', lastY: number | null = null;
+      for (const it of tc.items as any[]) {
+        const y = it.transform[5];
+        if (lastY !== null && Math.abs(y - lastY) > 4) out += '\n';
+        out += it.str + (it.hasEOL ? '\n' : ' ');
+        lastY = y;
+      }
+      texts.push(out.replace(/[ \t]+\n/g, '\n').trim());
+    }
+    return texts;
+  }
+  async function showText() {
+    const t = await loadTexts();
+    textEl.replaceChildren();
+    t.forEach((s, i) => { const h = document.createElement('h2'); h.textContent = 'Page ' + (i + 1); const p = document.createElement('div'); p.textContent = s; textEl.append(h, p); });
+  }
+  const go = (n: number) => { if (!pdfDoc) return; current = Math.max(1, Math.min(pdfDoc.numPages, n)); render(); };
+  const step = () => (wide() && current > 1 ? 2 : 1);
+  $('rd-prev').onclick = () => go(current - (current <= 2 ? 1 : step()));
+  $('rd-next').onclick = () => go(current + (current === 1 ? 1 : step()));
+  $('rd-zoomin').onclick = () => { scale = Math.min(scale * 1.25, 3.5); render(); };
+  $('rd-zoomout').onclick = () => { scale = Math.max(scale / 1.25, 0.6); render(); };
+  pageIn.onchange = () => go(parseInt(pageIn.value, 10) || 1);
+  $('rd-mode').onclick = async (e) => {
+    textMode = !textMode;
+    (e.currentTarget as HTMLElement).setAttribute('aria-pressed', String(textMode));
+    (e.currentTarget as HTMLElement).textContent = textMode ? 'Show pages' : 'Read as text';
+    pagesEl.hidden = textMode; textEl.hidden = !textMode;
+    if (textMode) await showText();
+  };
+  document.addEventListener('keydown', (e) => {
+    if ((e.target as HTMLElement).tagName === 'INPUT') return;
+    if (e.key === 'ArrowRight') $('rd-next').click();
+    if (e.key === 'ArrowLeft') $('rd-prev').click();
+  });
+  let sx = 0;
+  pagesEl.addEventListener('touchstart', (e) => { sx = e.touches[0].clientX; }, { passive: true });
+  pagesEl.addEventListener('touchend', (e) => { const dx = e.changedTouches[0].clientX - sx; if (Math.abs(dx) > 70) $(dx < 0 ? 'rd-next' : 'rd-prev').click(); });
+  window.addEventListener('resize', () => { if (!textMode) render(); });
+
+  (async () => {
+    try {
+      const pdfjs: any = await import(/* @vite-ignore */ '/vendor/pdfjs/pdf.min.mjs');
+      pdfjs.GlobalWorkerOptions.workerSrc = '/vendor/pdfjs/pdf.worker.min.mjs';
+      pdfDoc = await pdfjs.getDocument(url).promise;
+      $('rd-total').textContent = String(pdfDoc.numPages);
+      pageIn.max = String(pdfDoc.numPages);
+      await render();
+    } catch (err) {
+      pagesEl.innerHTML = '<p>Sorry, the reader could not load. <a href="' + url + '">Open the PDF instead</a>.</p>';
+    }
+  })();
+</script>
