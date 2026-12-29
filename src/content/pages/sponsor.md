@@ -17,7 +17,7 @@ Home and garden services, health and senior services, local shops and restaurant
 
 ## What sponsorship looks like
 
-- **A sponsor message in the floating bar** at the bottom of every page, shown in rotation and always marked **Sponsored**.
+- **A sponsor message in the floating bar** at the bottom of every page, scrolling along like a ticker tape with a Pause button, and always marked **Sponsored**.
 - **A sponsor listing** with your name, a short description, your contact details and a link to your website.
 - A neighbor special, if you would like to offer one.
 

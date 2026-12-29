@@ -1,1 +1,9 @@
-[]
+[
+  {
+    "text": "The editor's own website: alexandramckeever.com",
+    "href": "https://alexandramckeever.com",
+    "cta": "Visit",
+    "label": "Editor's site",
+    "paid": false
+  }
+]
