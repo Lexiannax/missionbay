@@ -1,0 +1,79 @@
+---
+title: "Why Mission Bay matters: the historical record"
+date: 2026-12-29
+summary: Mission Bay has been here since 1971 and holds about four in ten of San Leandro's mobile home spaces. City records show that its rent agreement was the example for the law that now covers parks across the city.
+image: /photos/entrance-arch.jpg
+imageAlt: "The white arched walkway at the Mission Bay entrance, with roses beside the path"
+category: Community
+pinned: false
+draft: false
+---
+
+Most of us know Mission Bay as home. It is also part of San Leandro's history, and much of that history has never been put in one place. This is what the public record shows so far, where it came from, and what we still need to find.
+
+## The short answer
+
+Mission Bay matters for three reasons that can be checked in public records:
+
+- **Its size.** San Leandro has nine mobile home parks with about 855 spaces. Mission Bay has 366 homes, or about 43 percent of them.
+- **Its example.** When the City planned a rent law for all its mobile home parks, its housing plan pointed to the agreement already in place at Mission Bay.
+- **Its people.** This is a 55+ community. City policy calls mobile home parks an important source of affordable housing for seniors and people with low incomes.
+
+## Before the park
+
+The land has a longer story, told in our [short history of San Leandro](/articles/san-leandro-history-ohlone-to-cherry-city/). Our stretch of shoreline has its own chapter.
+
+Near the mouth of San Lorenzo Creek was **Roberts Landing**, founded in 1850 as a place to ship farm goods across the bay. In 1906 an explosives factory, the **Trojan Powder Works**, opened there. Explosions in 1907, 1910 and 1922 killed workers. The factory closed in 1964, seven years before Mission Bay was established. In the 1990s, part of that land was approved for housing and much of the rest was set aside as marsh and open space. Our companion article covers [Heron Bay, the Marina, Oyster Bay and other places around us](/articles/shoreline-history-heron-bay-marina-oyster-bay/).
+
+## A timeline of Mission Bay
+
+**1971.** The community is established. City hearing records say the sound wall along Santa Ynez, beside the railroad, was built around the same time. The same document also gives 1976, so the exact year is not settled.
+
+**1970s to 1980s.** One resident of more than 40 years told the group MHAction that her parents' space rent was $250 when they moved in. She remembered exercise classes, card groups and social events. This is one person's account.
+
+**Before 2019.** Mission Bay has its own rent agreement while San Leandro has no rent law for mobile home parks. The City's housing plan says to consider a law "similar to the agreement currently in effect for Mission Bay."
+
+**2017.** On September 28, an early morning fire in the park kills a couple in their home. We remember them.
+
+**2019.** After talks that began in July 2018, the City Council adopts the Mobilehome Space Rent Stabilization Ordinance on June 3. It limits yearly space rent increases to 4 percent or the rise in the cost of living, whichever is lower.
+
+**2021.** The City creates a special zone for its mobile home parks. The land in that zone can be used only for a mobile home park. That gives every park, including ours, more protection from being replaced by something else.
+
+**2021 to 2023.** The park owner asks to charge residents for repairing the sound wall. The City approves it, and residents appeal with help from Bay Area Legal Aid. On February 3, 2023, the hearing officer sides with the owner and allows up to $10.90 a month per space for 15 years. The charge must end when the 15 years are over.
+
+**2025.** Our residents' association asks the City Council to rewrite the 2019 law, saying residents have waited years. The City's yearly housing report lists changing the law as a Council priority for 2025.
+
+**2026.** The yearly cap on space rent increases is 2.2 percent.
+
+## Why the rent agreement is important
+
+Most of us own our homes but rent the land under them. Moving a home is costly and often not possible. If the space rent rises too fast, a homeowner cannot simply pack up and go.
+
+San Leandro's rent law grew out of that problem, and the City looked to Mission Bay when it planned an answer. The law now covers homeowners in other parks too. In a separate case, an appeals court ruled for residents of Bayshore Commons and upheld the City's decision to refuse a large rent increase there.
+
+There is another side. At the City's 2019 meetings, park owners opposed a permanent law. They said the rules would be hard to follow and might not give them a fair return. Some preferred a shorter agreement directly with the City.
+
+## The water beside us
+
+Our place on the bay is part of the record too. The City's safety plan names the western edge of Mission Bay as a place where a sea wall would be needed to take homes out of the flood zone on federal maps. See our [flood map page](/flood-map/) for what that means today.
+
+## What we still need to find
+
+- **The original rent agreement.** Who signed it, when, and what did it promise? The City Clerk may have a copy.
+- **The opening.** Who built Mission Bay, and what stood on the land just before 1971?
+- **The early residents.** Who moved in first, and what was it like?
+
+Do you have an old lease, a photo, a brochure or a newsletter from the early years? [Tell the editor](/contact/). We will not print a name or photo without permission.
+
+## Sources
+
+- City of San Leandro: [2019 staff report on the rent law](https://sanleandro.legistar.com/LegislationDetail.aspx?ID=3871744&GUID=A1D09837-78BC-4511-B666-BBAD7AFD1381&FullText=1), [ordinance adopted June 3, 2019](https://sanleandro.legistar.com/LegislationDetail.aspx?From=RSS&ID=3963696&GUID=20E52CBA-4E48-4C35-BB11-A3B8717B0D90) and [housing plan review](https://sanleandro.org/DocumentCenter/View/8266/Appendix-C-Review-of-Past-Accomplishments?bidId=)
+- City of San Leandro: [nine parks, 855 spaces and the 2021 zone](https://www.sanleandro.org/DocumentCenter/View/8260/3-Housing-Constraints?bidId=), [2025 housing report](https://www.sanleandro.org/DocumentCenter/View/15418/2025-Housing-Element-APR) and [Environmental Hazards plan](https://sanleandro.org/DocumentCenter/View/1283/Chapter-7-Environmental-Hazards-Element-PDF-Nov-17-2025?bidId=)
+- [Mission Bay appeal decision, February 3, 2023 (PDF)](/uploads/mission-bay-appeal-decision-2023.pdf)
+- [Public Interest Law Project on the Bayshore Commons ruling](https://www.pilpca.org/postings/appellate-court-decision-protects-residents-from-unlawful-rent-increases-at-san-leandro-mobilehome-park)
+- [Report on the February 18, 2025 City Council meeting](https://citizenportal.ai/articles/6666166/california/alameda-county/san-leandro/mission-bay-residents-urge-san-leandro-to-act-on-mobile-home-rent-stabilization-rewrite)
+- [A longtime resident's story, MHAction](https://www.mhaction.org/stories-blog/joan-cirillo)
+- [CBS News on the 2017 fire](https://www.cbsnews.com/sanfrancisco/news/two-die-in-san-leandro-mobile-home-fire/)
+- [Wikipedia: Roberts Landing](https://en.wikipedia.org/wiki/Roberts_Landing,_California)
+
+*Written for Mission Bay News, which is run by residents and is not affiliated with park management. The 43 percent figure is our own math: 366 divided by 855. The City's count is approximate. If you see a mistake, [tell us](/contact/) and we will fix it.*
