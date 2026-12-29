@@ -4,7 +4,7 @@ import Base from '../layouts/Base.astro';
 
 <Base title="Search" description="Search Mission Bay Community News." searchable={false} showAds={false}>
   <h1>Search the site</h1>
-  <p class="lede">Type a word or two, such as <em>rent</em>, <em>newsletter</em> or <em>bingo</em>.</p>
+  <p class="lede">Type a word or two, such as <em>rent</em>, <em>newsletter</em> or <em>bingo</em>. Or see <a href="/find/">all the main pages in one list</a>.</p>
 
   <link href="/pagefind/pagefind-ui.css" rel="stylesheet" />
   <div id="search"></div>
@@ -17,7 +17,9 @@ import Base from '../layouts/Base.astro';
         document.getElementById('search').innerHTML = '<p class="empty">Search is only available on the published site.</p>';
         return;
       }
-      new PagefindUI({ element: '#search', showImages: false, showSubResults: false, resetStyles: false, autofocus: true });
+      var ui = new PagefindUI({ element: '#search', showImages: false, showSubResults: false, resetStyles: false, autofocus: true });
+      var q = new URLSearchParams(location.search).get('q');
+      if (q) ui.triggerSearch(q);
     });
   </script>
 </Base>

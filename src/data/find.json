@@ -1,0 +1,54 @@
+[
+ {"id":"help","title":"Emergencies and safety","items":[
+  {"t":"Emergency plans","h":"/emergency-plans/","d":"All the plans in one place","k":"earthquake disaster fire evacuate"},
+  {"t":"Flood and storm plan","h":"/emergency-plans/flood-and-storm-plan/","d":"What to do before, during and after","k":"rain water wind king tide"},
+  {"t":"Power outage plan","h":"/emergency-plans/power-outage-plan/","d":"Food, medicine and medical devices","k":"electricity blackout pge oxygen"},
+  {"t":"Extreme heat plan","h":"/emergency-plans/extreme-heat-plan/","d":"Staying cool and safe","k":"hot summer"},
+  {"t":"Household plan and Go Bag lists","h":"/emergency-plans/household-plan/","d":"Lists you can print","k":"kit supplies"},
+  {"t":"Flood map","h":"/flood-map/","d":"Is my street in a flood zone?","k":"fema zone insurance"},
+  {"t":"Hazards where you live","h":"/know-your-hazards/","d":"Flood, earthquake and shoreline risks","k":"risk contamination pollution"},
+  {"t":"Report storm damage","h":"/storm-reports/","d":"Tell us what you saw","k":"flooding photo"},
+  {"t":"Buddies and street helpers","h":"/buddies/","d":"Someone to check on you","k":"check neighbor alone"}]},
+ {"id":"rent","title":"Rent, bills and your home","items":[
+  {"t":"Your rent rights","h":"/rights/","d":"The yearly limit and how to question a charge","k":"space rent law ordinance cap dispute"},
+  {"t":"Got a rent increase notice?","h":"/articles/rent-increase-notice-checklist-2026/","d":"Five things to check","k":"raise letter"},
+  {"t":"Utility bills","h":"/utility-bills-your-rights/","d":"What a bill must show and who to call","k":"gas electric water pge"},
+  {"t":"Help paying bills","h":"/articles/senior-bill-help-whats-real/","d":"Which senior programs are real","k":"money discount scam"},
+  {"t":"Selling or buying a home here","h":"/selling-your-home/","d":"Steps and rules","k":"realtor move"},
+  {"t":"Rents at local parks","h":"/park-data/","d":"Compare parks","k":"data prices"}]},
+ {"id":"care","title":"Help for seniors","items":[
+  {"t":"Phone numbers and resources","h":"/resources/","d":"Tap a number to call","k":"contacts agencies medical"},
+  {"t":"Senior resource guide","h":"/resources/#seniors","d":"Food, health, rides and money help","k":"meals medicare"},
+  {"t":"Help at home","h":"/articles/help-at-home-ihss-and-senior-resources/","d":"IHSS and home care","k":"caregiver ihss aide"},
+  {"t":"Meals, rides and winter help","h":"/articles/winter-help-for-seniors-meals-rides-bills/","d":"Free and low-cost services","k":"food shuttle"},
+  {"t":"Getting around without a car","h":"/articles/getting-around-mission-bay-without-a-car/","d":"Shuttle, bus and rides","k":"transport flex paratransit"},
+  {"t":"Hearing and language help","h":"/accessibility/","d":"Larger text, relay calls and more","k":"deaf blind accessibility"},
+  {"t":"En su idioma / 您的語言","h":"/in-your-language/","d":"Help in other languages","k":"spanish chinese tagalog vietnamese translate"},
+  {"t":"If immigration agents come","h":"/immigration-agents/","d":"Know your rights","k":"ice immigration"}]},
+ {"id":"news","title":"News and newsletter","items":[
+  {"t":"Mission Bay news","h":"/articles/","d":"Every story, newest first","k":"articles stories"},
+  {"t":"Newsletter issues","h":"/newsletter/","d":"Monthly issues","k":"pdf archive"},
+  {"t":"Local headlines","h":"/news/","d":"San Leandro and the East Bay","k":"times city council"},
+  {"t":"Get news by email","h":"/subscribe/","d":"Free email list","k":"sign up subscribe"},
+  {"t":"Birthdays and anniversaries","h":"/birthdays/","d":"Celebrate a neighbor","k":"anniversary"}]},
+ {"id":"doing","title":"Things to do","items":[
+  {"t":"Events and clubhouse calendar","h":"/events/","d":"What is on this month","k":"bingo clubs activities"},
+  {"t":"Walks and places to go","h":"/out-and-about/","d":"Bay Trail, dog parks and more","k":"park dog trail"},
+  {"t":"Puzzles","h":"/puzzles/","d":"Word search, crossword and Sudoku","k":"games print"},
+  {"t":"Photos","h":"/photos/","d":"Around Mission Bay","k":"pictures gallery"}]},
+ {"id":"history","title":"History","items":[
+  {"t":"Mission Bay: the historical record","h":"/articles/why-mission-bay-matters-historical-record/","d":"Native people, the ranchos, 1971 and the rent law","k":"ohlone governor alvarado estudillo rancho park"},
+  {"t":"The shoreline around us","h":"/articles/shoreline-history-heron-bay-marina-oyster-bay/","d":"Trojan explosives, Heron Bay, the Marina and Oyster Bay","k":"war powder works oysters landfill wicks railroad"},
+  {"t":"San Leandro's story","h":"/articles/san-leandro-history-ohlone-to-cherry-city/","d":"From Ohlone homeland to the Cherry City","k":"portuguese cherry peralta"}]},
+ {"id":"people","title":"Neighbors and contact","items":[
+  {"t":"Contact the editor","h":"/contact/","d":"Send a story, photo or correction","k":"email write"},
+  {"t":"Start here","h":"/faq/","d":"Common questions answered","k":"faq new help"},
+  {"t":"Residents area","h":"/residents/","d":"The private newsletter library","k":"password login members"},
+  {"t":"Join the residents area","h":"/join/","d":"Ask for access","k":"sign up register"},
+  {"t":"Ask your neighbors","h":"/ask-neighbors/","d":"Questions and answers","k":"question"},
+  {"t":"Neighbors connect","h":"/neighbors-connect/","d":"Meet and help each other","k":"friends"},
+  {"t":"Your voice","h":"/your-voice/","d":"Tell us what to cover","k":"survey opinion vote"},
+  {"t":"Living at Mission Bay","h":"/why-mission-bay/","d":"A neighbor's view","k":"new resident move"},
+  {"t":"About us","h":"/about/","d":"Who runs this site","k":"who"},
+  {"t":"Advertise","h":"/sponsor/","d":"Reach Mission Bay neighbors","k":"advertising sponsor ads company"}]}
+]

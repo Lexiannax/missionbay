@@ -3,6 +3,7 @@ import '../styles/global.css';
 import ads from '../data/ads.json';
 import sponsors from '../data/sponsors.json';
 import hold from '../data/review-hold.json';
+import groups from '../data/find.json';
 import ChatHelper from '../components/ChatHelper.astro';
 
 interface Props {
@@ -30,14 +31,13 @@ const showBar = !path.startsWith('/residents/library');
 
 const nav = [
   { href: '/', label: 'Home' },
-  { href: '/articles/', label: 'Mission Bay News' },
-  { href: '/news/', label: 'Local News' },
+  { href: '/find/', label: 'Find it' },
+  { href: '/articles/', label: 'News' },
   { href: '/events/', label: 'Events' },
-  { href: '/out-and-about/', label: 'Out & About' },
   { href: '/newsletter/', label: 'Newsletter' },
-  { href: '/residents/', label: 'Residents' },
-  { href: '/resources/', label: 'Resources' },
-  { href: '/emergency-plans/', label: 'Emergency Plans' },
+  { href: '/rights/', label: 'Rent & Rights' },
+  { href: '/resources/', label: 'Phone Numbers' },
+  { href: '/emergency-plans/', label: 'Emergency' },
 ];
 const isCurrent = (href: string) => (href === '/' ? path === '/' : path.startsWith(href));
 const canonical = new URL(path, Astro.site);
@@ -128,6 +128,22 @@ const ogImage = image ? new URL(image, Astro.site).href : undefined;
         </a>
       </div>
 
+      <div class="phone-bar">
+        <details class="phone-menu">
+          <summary>☰ Menu</summary>
+          <nav aria-label="Menu">
+            <p class="pm-quick"><a href="/">Home</a><a href="/find/">Find it: all pages</a><a href="/residents/">Residents</a></p>
+            {groups.map((g) => (
+              <details>
+                <summary>{g.title}</summary>
+                <ul>{g.items.map((i) => <li><a href={i.h}>{i.t}</a></li>)}</ul>
+              </details>
+            ))}
+          </nav>
+        </details>
+        <a class="phone-find" href="/find/">Find it</a>
+      </div>
+
       <nav class="main-nav" aria-label="Main">
         <ul>
           {nav.map((n) => (
@@ -152,7 +168,7 @@ const ogImage = image ? new URL(image, Astro.site).href : undefined;
       <p>Not affiliated with park management. Content is for general information only.</p>
       <p class="footer-hoh"><strong>Deaf or hard of hearing?</strong> In an emergency, text 911 if you can't call. Dial 711 to reach any phone number on this site through the free California Relay Service. <a href="/accessibility/">More hearing and language help</a></p>
       <p>
-        <a href="/search/">Search</a> &middot; <a href="/faq/">Start here</a> &middot; <a href="/about/">About</a> &middot; <a href="/privacy/">Privacy</a> &middot; <a href="/cookies/">Cookies</a> &middot; <a href="/photos/">Photos</a> &middot; <a href="/flood-map/">Flood info</a> &middot; <a href="/accessibility/">Accessibility</a> &middot; <a href="/in-your-language/" lang="es">En su idioma</a> {showLink('/civic-watch/') && <Fragment>&middot; <a href="/civic-watch/">Civic Watch</a> </Fragment>}{showLink('/crime-corridor-map/') && <Fragment>&middot; <a href="/crime-corridor-map/">Crime Corridor</a> </Fragment>}
+        <a href="/find/">Find any page</a> &middot; <a href="/search/">Search</a> &middot; <a href="/faq/">Start here</a> &middot; <a href="/about/">About</a> &middot; <a href="/privacy/">Privacy</a> &middot; <a href="/cookies/">Cookies</a> &middot; <a href="/photos/">Photos</a> &middot; <a href="/flood-map/">Flood info</a> &middot; <a href="/accessibility/">Accessibility</a> &middot; <a href="/in-your-language/" lang="es">En su idioma</a> {showLink('/civic-watch/') && <Fragment>&middot; <a href="/civic-watch/">Civic Watch</a> </Fragment>}{showLink('/crime-corridor-map/') && <Fragment>&middot; <a href="/crime-corridor-map/">Crime Corridor</a> </Fragment>}
       </p>
     </footer>
 

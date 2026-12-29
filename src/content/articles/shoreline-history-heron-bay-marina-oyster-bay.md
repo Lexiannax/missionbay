@@ -21,6 +21,14 @@ From 1906 to 1964 the Trojan Powder Works made explosives here. That story has i
 
 In the 1990s, channels were opened to bring the tide back to the marsh. The project built small islands for the **salt marsh harvest mouse**, an endangered animal found only around San Francisco Bay. When you walk the Bay Trail here, you are walking through that repair work.
 
+## Who was Wicks?
+
+Our street shares its name with **Moses Wicks**. In 1853 he and three partners, including Thomas Mulford, started a boat landing a little north of here. It was first called **Wicks Landing**, and later Mulford Landing. The state's landmark record says Wicks is supposed to have been the first to bring young oysters by ship around South America and plant them in the San Leandro beds. He is buried in the San Lorenzo Pioneer Cemetery. We have not yet found a record that says Wicks Boulevard was named for him, but it seems likely.
+
+## The railroad
+
+In 1877 and 1878 a narrow railroad, the **South Pacific Coast**, was built along the shoreline between Newark and Alameda. A stop called Robert took its name from Roberts Landing. Trains took much of the trade away from the landings. The Southern Pacific took the line over in 1887 and later rebuilt it with standard, wider tracks. The trains that pass Mission Bay today appear to use this same route. We would like to confirm that with an old map.
+
 ## The Trojan Powder Works and the wars
 
 **What it made.** Trojan powder was a blasting explosive made from nitrated starch, not nitroglycerin. It did not freeze and was sold as a safer choice for mining, tunnels and quarries. The company's powder was also used in digging the Panama Canal. Our plant was the company's only one in the West for many years, and its products left by train from San Lorenzo station.
@@ -34,6 +42,8 @@ In the 1990s, channels were opened to bring the tide back to the marsh. The proj
 **World War I.** The Army needed something to use in place of TNT, which was in short supply. It chose Trojan's starch-based explosive to fill American hand grenades and mortar shells. That work was done mainly at the company's plant near Allentown, Pennsylvania.
 
 **World War II.** The War Department hired Trojan in December 1940 to run a huge new factory in Ohio, the Plum Brook Ordnance Works. It opened just after the attack on Pearl Harbor and made about one billion pounds of explosives, including TNT. NASA later used the same land to test rockets.
+
+**War workers next door.** In 1944, under a contract with the Navy, builder David Bohannon began **San Lorenzo Village**, just south of here, to house people working in the East Bay's war industries. Its homes were first sold to white families only, under rules written into the deeds.
 
 **What about San Leandro?** The company clearly supplied both wars. We have not yet found a record showing that the plant here made explosives for the military. Its known products were for blasting. Company or Army records may give the answer.
 
@@ -79,6 +89,9 @@ Do you remember the old harbor, the powder works or the landfill? Did someone in
 ## Sources
 
 - [Wikipedia: Roberts Landing](https://en.wikipedia.org/wiki/Roberts_Landing,_California), [City Bay Trail guide](https://weblink.sanleandro.org/PublicWeblink8/0/doc/354270/Page29.aspx) and [Heron Bay district records](https://weblink.sanleandro.org/PublicWeblink8/0/doc/250658/Page9.aspx)
+- [California landmark record: San Leandro Oyster Beds](https://ohp.parks.ca.gov/ListedResources/Detail/824) and [Wikipedia: Mulford Landing](https://en.wikipedia.org/wiki/Mulford,_San_Leandro,_California)
+- [Alameda Post on the South Pacific Coast Railroad](https://alamedapost.com/history/south-pacific-coast-narrow-gauge-railroad-once-traversed-alameda/) and [Hayward Area Historical Society: railroads](https://www.haywardareahistory.org/railroads-of-hayward)
+- [National Park Service on San Lorenzo Village (PDF)](https://www.nps.gov/crps/CRMJournal/Summer2005/article1.pdf) and [Wikipedia: San Lorenzo](https://en.wikipedia.org/wiki/San_Lorenzo,_California)
 - [Wikipedia: Trojan Powder Company](https://en.wikipedia.org/wiki/Trojan_Powder_Company), which cites the San Francisco Call of February 18, 1910 and other period sources
 - [Science History Institute: Trojan's World War I grenade powder plant](https://digital.sciencehistory.org/works/w3jl9q5)
 - [Plum Brook Ordnance Works records, Sandusky Library](https://snaccooperative.org/view/65189049) and [NASA on the Plum Brook site](https://www.nasa.gov/?p=388310)
@@ -91,6 +104,6 @@ Do you remember the old harbor, the powder works or the landfill? Did someone in
 - [Wikipedia: Oyster Bay Regional Shoreline](https://en.wikipedia.org/wiki/Oyster_Bay_Regional_Shoreline) and [Regional Water Board report on the landfill (PDF)](https://www.waterboards.ca.gov/rwqcb2/board_info/agendas/2019/December/6a_ssr.pdf)
 - [Alta Mira Club marker](https://www.hmdb.org/m.asp?m=26471), [Little Brown Church marker](https://www.hmdb.org/m.asp?m=26396), [Casa Peralta marker](https://www.hmdb.org/m.asp?m=26398) and [San Leandro Patch on the city's historic buildings](https://patch.com/california/sanleandro/historic-buildings-san-leandro)
 
-**Updated December 29, 2026:** added the history of the Trojan Powder Works and its part in the two world wars.
+**Updated December 29, 2026:** added Moses Wicks, the railroad, San Lorenzo Village, and the history of the Trojan Powder Works and its part in the two world wars.
 
 *Written for Mission Bay News, which is run by residents and is not affiliated with park management. Dates differ slightly between sources, so we have used general wording where they disagree. If you see a mistake, [tell us](/contact/) and we will fix it.*

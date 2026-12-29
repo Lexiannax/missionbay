@@ -44,22 +44,16 @@ const gallery = [
   { slug: 'tidal-creek', alt: 'A tidal creek winding through the marsh at sunset', caption: 'The marsh at sunset' },
 ];
 
-const guides = [
-  { color: 'teal', icon: 'wave', href: '/emergency-plans/flood-and-storm-plan/', title: 'Flood and storm plan', text: 'Before, during and after a storm.' },
-  { color: 'gold', icon: 'bolt', href: '/emergency-plans/power-outage-plan/', title: 'Power outage plan', text: 'Food, medicine and devices.' },
-  { color: 'plum', icon: 'key', href: '/rights/', title: 'Your rent rights', text: 'The 2026 cap and notice rules.' },
-  { color: 'coral', icon: 'phone', href: '/resources/#seniors', title: 'Senior resource guide', text: '58 tap-to-call numbers.' },
-  { color: 'sage', icon: 'bag', href: '/emergency-plans/household-plan/', title: 'Household plan', text: 'Go Bag and Stay Box lists.' },
-  { color: 'sky', icon: 'paper', href: '/newsletter/', title: 'Newsletter archive', text: `${issues} issues since 2022.` },
+const needs = [
+  { href: '/emergency-plans/', title: 'Emergency plans', text: 'Flood, power cut, earthquake' },
+  { href: '/rights/', title: 'Rent and rights', text: 'Limits, notices, disputes' },
+  { href: '/resources/', title: 'Phone numbers', text: 'Tap to call for help' },
+  { href: '/events/', title: 'Events', text: 'What is on at the clubhouse' },
+  { href: '/newsletter/', title: 'Newsletter', text: `${issues} issues since 2022` },
+  { href: '/find/#care', title: 'Help for seniors', text: 'Meals, rides, care at home' },
+  { href: '/find/#history', title: 'Our history', text: 'Mission Bay and the shoreline' },
+  { href: '/contact/', title: 'Contact us', text: 'Stories, photos, corrections' },
 ];
-const icons: Record<string, string> = {
-  wave: 'M2 15c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2M2 20c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2M12 3v7M8.5 6.5 12 10l3.5-3.5',
-  bolt: 'M13 2 4 14h7l-1 8 9-12h-7z',
-  key: 'M15 7a4 4 0 1 1-3.5 6L4 20.5V22h3v-2h2v-2h2l1.5-1.5A4 4 0 0 1 15 7zM16 9h.01',
-  phone: 'M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z',
-  bag: 'M5 8h14l-1 13H6zM9 8V5a3 3 0 0 1 6 0v3',
-  paper: 'M5 3h11l3 3v15H5zM8 9h8M8 13h8M8 17h5',
-};
 ---
 
 {maintenance ? <Maintenance /> : (
@@ -76,6 +70,21 @@ const icons: Record<string, string> = {
       </div>
     </div>
     <svg class="splash-wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 C 240 0 480 0 720 30 S 1200 60 1440 20 V60 H0Z" fill="var(--gold)" /></svg>
+  </section>
+
+  <section class="need" aria-labelledby="need-h">
+    <h2 id="need-h">What do you need?</h2>
+    <form action="/search/" method="get" role="search">
+      <label for="home-q" class="sr-only">Search the site</label>
+      <input id="home-q" name="q" type="search" placeholder="Search, such as rent or bus" />
+      <button type="submit">Search</button>
+    </form>
+    <ul>
+      {needs.map((n) => (
+        <li><a href={n.href}><strong>{n.title}</strong><span>{n.text}</span></a></li>
+      ))}
+    </ul>
+    <p><a class="more-link" href="/find/">See all the main pages in one list →</a></p>
   </section>
 
   <section class="now" aria-labelledby="now-h">
@@ -138,25 +147,6 @@ const icons: Record<string, string> = {
       <a class="more-link" href="/articles/">All Mission Bay news →</a>
     </section>
   )}
-
-  <section class="rights" aria-labelledby="rights-h">
-    <h2 id="rights-h">Know your rights and your risks</h2>
-    <p class="rights-lead">Plain-language guides for Mission Bay neighbors.</p>
-    <div class="rights-grid">
-      <a class="rights-card" href="/utility-bills-your-rights/">
-        <strong>Utility bills in the park</strong>
-        <span>What every bill must show, a letter you can copy, and who to call if a bill looks wrong.</span>
-      </a>
-      <a class="rights-card" href="/know-your-hazards/">
-        <strong>Know the hazards where you live</strong>
-        <span>Flood, earthquake and shoreline risks for our area, and who to ask for help.</span>
-      </a>
-      <a class="rights-card" href="/your-voice/">
-        <strong>Your voice</strong>
-        <span>Tell us what to cover and what you want answered. Answers are published without names.</span>
-      </a>
-    </div>
-  </section>
 
   <section class="signup" aria-labelledby="signup-h">
     <div>
@@ -228,22 +218,6 @@ const icons: Record<string, string> = {
     </div>
   </section>
 
-  <section class="guides">
-    <h2>Guides for residents</h2>
-    <ul class="guide-tiles">
-      {guides.map((g) => (
-        <li class={`t-${g.color}`}>
-          <a href={g.href}>
-            <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={icons[g.icon]} /></svg>
-            <strong>{g.title}</strong>
-            <span>{g.text}</span>
-          </a>
-        </li>
-      ))}
-    </ul>
-    <a class="more-link" href="/news/">Regional headlines and the San Leandro Times →</a>
-  </section>
-
   <div class="duo">
     <div class="band navy">
       <p class="band-label">Residents</p>
@@ -270,6 +244,24 @@ const icons: Record<string, string> = {
 )}
 
 <style>
+  .need { margin: 1.5rem 0 0; }
+  .need h2 { margin-top: 0; }
+  .need form { display: flex; gap: 0.5rem; }
+  .need input { flex: 1; min-width: 0; font: inherit; font-size: 1.1rem; padding: 0.75rem 1rem; border: 3px solid var(--navy); border-radius: 6px; background: #fff; color: var(--ink); }
+  .need button { font: inherit; font-weight: 700; padding: 0 1.2rem; border: 0; border-radius: 6px; background: var(--navy); color: #fff; cursor: pointer; }
+  .need ul { list-style: none; margin: 1rem 0; padding: 0; display: grid; gap: 0.7rem; grid-template-columns: repeat(4, 1fr); }
+  .need li a { display: block; height: 100%; padding: 0.9rem 1rem; background: var(--paper); border: 2px solid var(--navy); border-radius: 6px; text-decoration: none; color: var(--ink); }
+  .need li a:hover { background: var(--alert-bg); }
+  .need li strong { display: block; font-size: 1.15rem; color: var(--navy); line-height: 1.25; }
+  .need li span { font-size: 0.95rem; color: var(--muted); line-height: 1.35; display: block; margin-top: 0.2rem; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  @media (max-width: 48rem) {
+    .need ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .need li a { padding: 0.8rem 0.7rem; overflow-wrap: anywhere; }
+    .splash.splash { min-height: 0; }
+    .splash .splash-actions { display: none; }
+    .splash .splash-text { padding: 1.4rem 1.25rem 2.4rem; }
+  }
   .rights { margin: 2.5rem 0 1rem; }
   .rights-lead { margin: 0.2rem 0 1rem; color: #444; }
   .rights-grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); }
@@ -279,7 +271,7 @@ const icons: Record<string, string> = {
   .rights-card:hover, .rights-card:focus-visible { background: #1c2f55; }
   .rights-card:focus-visible { outline: 3px solid #c9a227; outline-offset: 2px; }
   /* Full-width photo splash */
-  .splash { position: relative; width: 100vw; margin: -2.25rem calc(50% - 50vw) 0; min-height: min(78vh, 40rem); display: grid; align-items: end; overflow: hidden; background: var(--navy-deep); }
+  .splash { position: relative; width: 100vw; margin: -2.25rem calc(50% - 50vw) 0; min-height: min(46vh, 25rem); display: grid; align-items: end; overflow: hidden; background: var(--navy-deep); }
   .splash-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
   .splash::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(13,23,44,0.05) 20%, rgba(13,23,44,0.55) 55%, rgba(13,23,44,0.9) 100%); }
   .splash-text { position: relative; z-index: 1; max-width: 64rem; width: 100%; margin: 0 auto; padding: 2rem 1.25rem 2.75rem; color: #fff; }
