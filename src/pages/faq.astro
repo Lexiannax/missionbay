@@ -1,0 +1,97 @@
+---
+import Base from '../layouts/Base.astro';
+import Sponsor from '../components/Sponsor.astro';
+
+// Each answer has plain text (used for Google's FAQ markup) and the same text with links (shown on the page).
+const faqs = [
+  {
+    q: 'Who runs this website?',
+    text: 'Mission Bay Community News is written and run by volunteer residents. We are not affiliated with park management. The editor is Alexandra McKeever.',
+    html: 'Mission Bay Community News is written and run by volunteer residents. <strong>We are not affiliated with park management.</strong> The editor is Alexandra McKeever. <a href="/about/">More about us</a>.',
+  },
+  {
+    q: 'What do I do in an emergency?',
+    text: 'Call 9-1-1. If you cannot call, you can text 911 anywhere in California: send your address first (15333 Wicks Blvd, San Leandro, plus your space number), then what is happening. Dial 711 for the free California Relay Service.',
+    html: 'Call <strong>9-1-1</strong>. If you cannot call, you can <strong>text 911</strong> anywhere in California: send your address first (15333 Wicks Blvd, San Leandro, plus your space number), then what is happening. Dial 711 for the free California Relay Service. See the <a href="/emergency-plans/">Emergency Plans</a> and the <a href="/accessibility/">hearing and language help</a> page.',
+  },
+  {
+    q: 'Where can I read the newsletter?',
+    text: 'Mission Bay News is a monthly newsletter. The Newsletter page lists the issues, and recent issues are kept in a private library for Mission Bay residents. Residents can ask to join the Residents Area and a volunteer will send the password by email.',
+    html: 'Mission Bay News is a monthly newsletter. The <a href="/newsletter/">Newsletter page</a> lists the issues, and recent issues are kept in a private library for Mission Bay residents. Residents can <a href="/join/">ask to join the Residents Area</a>, and a volunteer will send the password by email.',
+  },
+  {
+    q: 'How do I join the Residents Area?',
+    text: 'Joining is voluntary and takes about a minute. You do not have to join to read the public pages of this site. We use your answers only to confirm that you live here and to send you access. We never sell or share them.',
+    html: 'Joining is voluntary and takes about a minute. <a href="/join/">Start on the Join page</a>. You do not have to join to read the public pages of this site. We use your answers only to confirm that you live here and to send you access. We never sell or share them. Details are in the <a href="/privacy/">privacy notice</a>.',
+  },
+  {
+    q: 'How do I send in a story, photo, club news or a correction?',
+    text: 'Send it to the editor by the 10th of the month for the next month\'s issue, or leave a note in the MissionBayNews box at the MB Center. If we got a name, date or fact wrong, tell us and we will fix it. Please make sure anyone you can recognize in a photo is happy to be shown.',
+    html: 'Use the <a href="/contact/">contact page</a> by the <strong>10th of the month</strong> for the next month\'s issue, or leave a note in the MissionBayNews box at the MB Center. If we got a name, date or fact wrong, tell us and we will fix it. Please make sure anyone you can recognize in a photo is happy to be shown.',
+  },
+  {
+    q: 'Can I post something for sale, free, wanted, lost or found?',
+    text: 'Yes. Send items for sale, wanted, free, lost or found, and neighbor services, to the editor with a name and a phone number or email. We do not print tradesman ads.',
+    html: 'Yes. Send items for sale, wanted, free, lost or found, and neighbor services, through the <a href="/contact/">contact page</a> with a name and a phone number or email. We do not print tradesman ads.',
+  },
+  {
+    q: 'I got a rent increase notice. Where do I start?',
+    text: 'For homeowners under the City of San Leandro\'s mobilehome space rent law, the 2026 space rent cap is 2.2% and management must give 90 days\' written notice. To dispute a charge call 510-577-6006. Free counseling is at 510-581-9380.',
+    html: 'For homeowners under the City of San Leandro\'s mobilehome space rent law, the 2026 space rent cap is <strong>2.2%</strong> and management must give <strong>90 days\' written notice</strong>. To dispute a charge call <span class="phone">510-577-6006</span>. Free counseling: <span class="phone">510-581-9380</span>. Read <a href="/rights/">Know your rights</a> and <a href="/articles/rent-increase-notice-checklist-2026/">Got a rent increase notice? Five things to check</a>.',
+  },
+  {
+    q: 'Where are the storm, flood and power outage plans?',
+    text: 'The Emergency Plans section has a flood and storm plan, a power outage plan and a household plan with Go Bag and Stay Box lists.',
+    html: 'The <a href="/emergency-plans/">Emergency Plans</a> section has a <a href="/emergency-plans/flood-and-storm-plan/">flood and storm plan</a>, a <a href="/emergency-plans/power-outage-plan/">power outage plan</a> and a <a href="/emergency-plans/household-plan/">household plan</a> with Go Bag and Stay Box lists.',
+  },
+  {
+    q: 'Who do I call about park repairs or office business?',
+    text: 'The park office. We are volunteers and are not park management, so we cannot fix repairs or answer office questions.',
+    html: 'The park office. We are volunteers and are not park management, so we cannot fix repairs or answer office questions. For senior services and tap-to-call numbers, see the <a href="/resources/#seniors">senior resource guide</a>.',
+  },
+  {
+    q: 'Is there a version in my language?',
+    text: 'Yes. The site can be shown in Spanish and Chinese using automatic Google translation, which can make mistakes. Text size and high contrast buttons are at the top of every page.',
+    html: 'Yes. The site can be shown in Spanish and Chinese using automatic Google translation, which can make mistakes. Text size and high contrast buttons are at the top of every page. See <a href="/in-your-language/">In your language</a> and <a href="/accessibility/">hearing and language help</a>.',
+  },
+  {
+    q: 'Can my business advertise here?',
+    text: 'Yes. Mission Bay News reaches Mission Bay households. Advertisers and sponsors have no say in what we write. Contact the editor to reserve a spot.',
+    html: 'Yes. Mission Bay News reaches Mission Bay households. Advertisers and sponsors have no say in what we write. <a href="/contact/">Contact the editor</a> to reserve a spot.',
+  },
+];
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.text },
+  })),
+};
+---
+
+<Base title="Start here: questions neighbors ask" description="Quick answers about Mission Bay News: who we are, emergencies, the newsletter, joining, sending a story, rent notices and more.">
+  <div class="prose">
+    <h1>Start here: questions neighbors ask</h1>
+    <p class="lede">Quick answers for new neighbors, family members and anyone who is not sure where to begin. Can't find yours? <a href="/contact/">Ask the editor</a>.</p>
+
+    <nav aria-label="Questions on this page">
+      <ul>
+        {faqs.map((f, i) => <li><a href={`#q${i + 1}`}>{f.q}</a></li>)}
+      </ul>
+    </nav>
+
+    {faqs.map((f, i) => (
+      <section>
+        <h2 id={`q${i + 1}`}>{f.q}</h2>
+        <p set:html={f.html} />
+      </section>
+    ))}
+
+    <p class="meta">In an emergency, call 9-1-1. Content is for general information only.</p>
+  </div>
+  <Sponsor />
+  <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+</Base>
