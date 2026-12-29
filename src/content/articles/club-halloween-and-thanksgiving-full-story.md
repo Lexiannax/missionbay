@@ -9,7 +9,7 @@ pinned: false
 draft: false
 ---
 
-*From the Men's and Women's Club.* The club apologizes for the incomplete articles in the December newsletter. Here are the complete write-ups.
+*By Sara Quintero, Men's and Women's Club.* The club apologizes for the incomplete articles in the December newsletter. Here are the complete write-ups.
 
 ## Halloween potluck dinner
 
