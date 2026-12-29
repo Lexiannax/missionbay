@@ -1,0 +1,72 @@
+---
+import Base from '../layouts/Base.astro';
+import Sponsor from '../components/Sponsor.astro';
+---
+
+<Base title="Why neighbors love living at Mission Bay, San Leandro" image="/photos/clubhouse-pond.jpg" description="A koi pond, a pool, a friendly clubhouse, the Bay Trail down the road and a city that looks after its older neighbors. A neighbor's look at living at Mission Bay in San Leandro.">
+  <section class="why-hero">
+    <div>
+      <p class="why-eyebrow">Established 1971 · San Leandro, California</p>
+      <h1>Come home to the pond.</h1>
+      <p class="lede">Mission Bay is a close, friendly community with a clubhouse, a pool and a koi pond, a short trip from the Bay Trail, in a city that looks after its neighbors. This is what living here is like, written by a resident.</p>
+      <p><a class="button dark" href="#visit">How to come and see it</a></p>
+    </div>
+    <figure>
+      <img src="/photos/clubhouse-pond.jpg" width="720" height="430" alt="The clubhouse with its tile roof, seen across the pond and its rock-lined edge" fetchpriority="high" />
+      <figcaption>The clubhouse across the pond. Photo: Alexandra McKeever</figcaption>
+    </figure>
+  </section>
+
+  <div class="prose">
+    <h2>Water, flowers and quiet mornings</h2>
+    <p>Walk through the white arched entrance, past the roses, and you are in a community built around its own pond. Koi swim at the edge, a fountain plays, and the lawns and dahlias are looked after by people who care how the place looks.</p>
+    <div class="why-photos">
+      <img src="/photos/koi-pair-thumb.jpg" width="720" height="430" alt="A pale koi and an orange koi swimming together in the pond" loading="lazy" />
+      <img src="/photos/pool-loungers-thumb.jpg" width="720" height="430" alt="Lounge chairs beside the pool, with the clubhouse roof behind" loading="lazy" />
+      <img src="/photos/dahlias-orange-thumb.jpg" width="720" height="430" alt="Bright orange and red dahlias in bloom" loading="lazy" />
+    </div>
+
+    <h2>A clubhouse that fills the calendar</h2>
+    <p>The clubhouse and pool are the center of things. Over the past few years neighbors have shared pancake breakfasts, ice cream socials, a July 4 flag ceremony and barbecue, potlucks, a Thanksgiving dinner and a holiday party. There is a monthly newsletter that tells you what is on. See the <a href="/events/">events page</a> and the <a href="/newsletter/">newsletter</a>.</p>
+
+    <h2>Neighbors who look out for each other</h2>
+    <p>Mission Bay has a residents' association, clubs run by volunteers, and a resident-led emergency preparedness group that has run earthquake drills here for years. See the <a href="/emergency-plans/">emergency plans</a>. When something goes wrong, people here help.</p>
+
+    <h2>Room to walk, and the bay at the end of the road</h2>
+    <p>Stenzel Park is on our own street. Dog parks, the Bay Trail and the San Leandro shoreline are a short trip away, with flat paths, marsh birds and evening light over the bay. Our <a href="/out-and-about/">Out and About guide</a> lists places to walk, sit and take the dog.</p>
+    <div class="why-photos">
+      <img src="/photos/shore-trail-thumb.jpg" width="720" height="542" alt="The shoreline trail and green marsh grass in the evening light" loading="lazy" />
+      <img src="/photos/sunset-trail-thumb.jpg" width="720" height="542" alt="Sunset over San Francisco Bay from the shoreline trail" loading="lazy" />
+    </div>
+
+    <h2>A city that looks after its older neighbors</h2>
+    <p>San Leandro has a Senior Community Center (13909 E. 14th Street, 510-577-3462), a main library with free classes, a downtown with a yearly Cherry Festival and holiday tree lighting, and mobilehome space rent rules written into city law. Our <a href="/resources/">resource guide</a> lists the phone numbers. See <a href="/rights/">Know your rights</a> for the rent rules.</p>
+
+    <h2>Easy weather</h2>
+    <p>Breezes off the bay keep summer afternoons a few degrees cooler than inland East Bay towns such as Walnut Creek, and winters are mild.</p>
+
+    <h2>What it costs</h2>
+    <p>Most neighbors own their home and rent the space under it. Space rent here runs about <strong>$1,200 to $1,440 a month</strong>. Rent increases are limited by San Leandro's mobilehome rent law (the 2026 cap is 2.2%, with 90 days' written notice). Ask the park office what the rent includes and what it is today, in writing, because rents change.</p>
+
+    <h2 id="visit">Come and see it</h2>
+    <ol>
+      <li>Read <a href="/selling-your-home/">Selling or buying a home</a> and the <a href="/faq/">Start here</a> page.</li>
+      <li>Ask the park office for the current rules, space rent and what the rent includes, in writing. We are volunteers and are not park management, so the office is the source for these.</li>
+      <li>Check the city's rent rules on the <a href="/rights/">rights page</a>.</li>
+      <li>Visit. Walk the pond path and say hello to a neighbor. People here like to talk.</li>
+    </ol>
+    <p class="meta">Mission Bay Community News is written by volunteer residents and is not affiliated with park management. This page gives one neighbor's view and general information. Check rent, prices, rules and age requirements with the park office before you decide.</p>
+  </div>
+  <Sponsor />
+</Base>
+
+<style>
+  .why-hero { display: grid; grid-template-columns: 1.1fr 1fr; gap: 3rem; align-items: center; margin-bottom: 2.5rem; }
+  .why-hero h1 { font-size: clamp(2.8rem, 7vw, 4.6rem); line-height: 1; }
+  .why-eyebrow { font-family: var(--label); font-size: 0.85rem; letter-spacing: 0.08em; color: var(--gold-ink); margin: 0 0 0.75rem; }
+  .why-hero img { width: 100%; height: auto; }
+  .why-hero figcaption { color: var(--muted); font-size: 0.9rem; margin-top: 0.4rem; }
+  .why-photos { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0.75rem; margin: 1.25rem 0; }
+  .why-photos img { width: 100%; height: auto; display: block; }
+  @media (max-width: 760px) { .why-hero { grid-template-columns: 1fr; gap: 1.5rem; } }
+</style>
