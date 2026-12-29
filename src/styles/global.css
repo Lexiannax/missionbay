@@ -341,3 +341,8 @@ html[data-contrast="high"] img { filter: contrast(1.05); }
 /* Pictures and maps inside a page shrink to fit the screen. */
 .prose img { max-width: 100%; }
 .prose a > img { height: auto; }
+
+/* Keep whole words together in table cells; only links may break. */
+.prose th, .prose td { overflow-wrap: normal; word-break: normal; }
+.prose td a { overflow-wrap: anywhere; }
+@media (max-width: 640px) { .prose th, .prose td { padding-left: 0.5rem; padding-right: 0.5rem; hyphens: auto; } .prose th { letter-spacing: 0.02em; } }
