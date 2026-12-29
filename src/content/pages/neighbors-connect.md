@@ -34,6 +34,8 @@ Write to missionbaynews@gmail.com with:
 - what you would enjoy (a walk, coffee, cards, a phone chat),
 - and the best way to reach you.
 
+Want a buddy to check on you, or a small group of neighbors who look out for each other in an emergency? See [Buddies and blocks](/buddies/).
+
 ## Meeting someone new: a few safe habits
 
 - Meet in the clubhouse or another public place the first time.
