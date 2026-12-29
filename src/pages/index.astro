@@ -143,6 +143,14 @@ const icons: Record<string, string> = {
     </div>
   </section>
 
+  <section class="signup" aria-labelledby="signup-h">
+    <div>
+      <h2 id="signup-h">Get Mission Bay News by email</h2>
+      <p>A short note when new stories, safety information and resources are posted. Free. Leave any time.</p>
+    </div>
+    <a class="signup-btn" href="/subscribe/">Join the email list</a>
+  </section>
+
   {hasActivities && (
     <section class="week">
       <h2>This week at the clubhouse</h2>
@@ -383,4 +391,9 @@ const icons: Record<string, string> = {
     .guide-tiles { grid-template-columns: 1fr 1fr; }
     .duo { grid-template-columns: 1fr; }
   }
+  .signup { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; margin: 2rem 0; padding: 1.2rem 1.4rem; background: #13203a; color: #faf6ea; border-radius: 6px; border-bottom: 4px solid #c9a227; }
+  .signup h2 { margin: 0 0 0.3rem; color: #fff; border: 0; font-size: 1.5rem; }
+  .signup p { margin: 0; }
+  .signup-btn { background: #c9a227; color: #13203a; font-weight: 700; padding: 0.7rem 1.4rem; border-radius: 4px; text-decoration: none; }
+  .signup-btn:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
 </style>

@@ -1,0 +1,20 @@
+---
+import { getEntry, render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+
+const page = await getEntry('pages', 'subscribe');
+if (!page) throw new Error('Missing content page: src/content/pages/subscribe.md');
+const { Content } = await render(page);
+---
+
+<Base title={page.data.title} description={page.data.description}>
+  <div class="prose">
+    <h1>{page.data.title}</h1>
+    <Content />
+  </div>
+</Base>
+
+<style is:global>
+  .subscribe-btn { display: inline-block; background: #13203a; color: #fff !important; padding: 0.85rem 1.6rem; border-radius: 4px; font-weight: 700; text-decoration: none !important; border-bottom: 3px solid #c9a227; font-size: 1.1rem; }
+  .subscribe-btn:focus-visible { outline: 3px solid #c9a227; outline-offset: 2px; }
+</style>
