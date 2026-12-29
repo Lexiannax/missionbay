@@ -1,13 +1,15 @@
 ---
-title: "Sponsor Mission Bay News"
-description: "Local businesses and services can sponsor Mission Bay News, the community newsletter for Mission Bay in San Leandro since 1971."
+title: "Advertise on Mission Bay News"
+description: "Local businesses and services can sponsor the Mission Bay News website, written by a Mission Bay resident for neighbors in San Leandro."
 ---
 
-Mission Bay News has served the Mission Bay community in San Leandro since 1971. It is written by a resident, read by neighbors, and now also lives online. Sponsoring it puts your name in front of people who live here, in the place where they look for local news, events and help.
+The Mission Bay News website is written by a Mission Bay resident for neighbors: local news, events, resources, safety information and ways to help each other. Sponsoring the website puts your name in front of people who live here, at the moment they look for local help.
+
+*This page is about advertising on this website only. The monthly printed newsletter is published separately. To advertise in the printed newsletter, contact its publisher.*
 
 ## Who reads it
 
-Mission Bay is a 55+ community of about 366 homes beside a pond on the San Leandro shoreline. Readers are neighbors who care about their community, local services and the people who serve them.
+Mission Bay is a 55+ community of about 366 homes beside a pond on the San Leandro shoreline. Readers are neighbors, and their families, who care about their community, local services and the people who serve them.
 
 ## Good fits
 
@@ -15,11 +17,11 @@ Home and garden services, health and senior services, local shops and restaurant
 
 ## What sponsorship looks like
 
-- A short "Sponsored" listing in the monthly newsletter, and a place on this website.
-- A few lines about your business: what you do, how to reach you, and a special for Mission Bay neighbors if you like.
-- Every sponsor item is clearly marked **Sponsored**, so readers always know what is an advertisement and what is news.
+- **A sponsor message in the floating bar** at the bottom of every page, shown in rotation and always marked **Sponsored**.
+- **A sponsor listing** with your name, a short description, your contact details and a link to your website.
+- A neighbor special, if you would like to offer one.
 
-Rates and options are shared when you ask, because they depend on the size and length you want. Write to us and we will send them.
+Rates and options are shared when you ask, because they depend on how long you want to sponsor. Write to us and we will send them.
 
 ## Our promises to readers
 
@@ -32,4 +34,4 @@ Rates and options are shared when you ask, because they depend on the size and l
 
 Write to **missionbaynews@gmail.com** with your business name, what you offer, and what you have in mind. A volunteer reads every message, and we will reply with rates and the next steps. You can also [contact the editor](/contact/).
 
-*This website also shows Google ads. Those are separate from sponsor listings, which are chosen by us and always labeled "Sponsored."*
+*This website also shows Google ads, only for visitors who accept them. Those are separate from sponsor messages, which are chosen by us and always labeled "Sponsored."*

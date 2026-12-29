@@ -32,4 +32,4 @@ Newsletter contributors: Brenda Gianni (calendar), Peter Cleaveland (VIEU), Sara
 
 ## Advertising
 
-Reach Mission Bay households by advertising in Mission Bay News. See [how to sponsor](/sponsor/) or [contact the editor](/contact/) to reserve a spot.
+Reach Mission Bay neighbors by advertising on this website. See [how to advertise](/sponsor/) or [contact the editor](/contact/) to reserve a spot.
