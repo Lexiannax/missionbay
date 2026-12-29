@@ -42,7 +42,7 @@ Neighbors have reported that the park's north and south emergency vehicle gates 
 2. Gate recording sheet, with the known gates already listed: the main entrance, the pedestrian gate from the 2010 map, and three gates reported as locked or blocked
 3. Volunteer sign-up sheet for the walk
 
-Questions about emergency preparedness: **Peter Cleaveland, VIEU, [510-351-1742](tel:5103511742).** See also: [Street Buddy System](/emergency-plans/street-buddy-system/) and [what neighbors pointed out at the November 15 meeting](/articles/emergency-preparedness-meeting-november-15/).
+Questions about emergency preparedness: **contact VIEU through the [contact page](/contact/) or leave a note at the clubhouse office.** See also: [Street Buddy System](/emergency-plans/street-buddy-system/) and [what neighbors pointed out at the November 15 meeting](/articles/emergency-preparedness-meeting-november-15/).
 
 ---
 

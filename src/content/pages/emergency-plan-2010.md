@@ -11,7 +11,7 @@ description: The Mission Bay Mobilehome Community Emergency Preparedness and Eva
 
 *Source: the clubhouse copy of the plan. The original pages and the evacuation map were photographed by Deborah Acosta, Mission Bay Residents Association (MBRA).*
 
-**Questions about emergency preparedness? Contact Peter Cleaveland, VIEU: <a href="tel:5103511742">510-351-1742</a>.**
+**Questions about emergency preparedness? Contact VIEU through the [contact page](/contact/) or leave a note at the clubhouse office.**
 
 **Jump to:**
 
@@ -42,7 +42,7 @@ description: The Mission Bay Mobilehome Community Emergency Preparedness and Eva
 
 ### Park contacts (as printed in 2010)
 
-For a current contact, see Peter Cleaveland, VIEU, at 510-351-1742. The contacts below are as printed in 2010.
+For a current contact, ask VIEU through the [contact page](/contact/) or at the clubhouse office. The contacts below are as printed in 2010.
 
 - Park office: 510-352-4433
 - Park Administrator: Shannon Howard

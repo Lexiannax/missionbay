@@ -13,7 +13,7 @@ A plan for 366 homes can't rest on a few volunteers. It works when every street 
 
 ## How it works
 
-- **One street captain per street,** plus a **backup captain.** Work with your VIEU block captain, so there is one plan and not two. VIEU contact: **Peter Cleaveland, [510-351-1742](tel:5103511742).**
+- **One street captain per street,** plus a **backup captain.** Work with your VIEU block captain, so there is one plan and not two. VIEU contact: **through the [contact page](/contact/) or the clubhouse office.**
 - **Everyone who wants one has a buddy,** a neighbor close by who checks on them and whom they check on. Pairs are best. Make a group of three if needed so nobody is left out.
 - **Volunteers** sign up on the street sheet and say how they can help: check on neighbors, carry things, drive, make phone calls, speak another language, or take notes.
 - **The street captain keeps a private help list** for neighbors who choose to be on it. It says who may need extra help and who their buddy is.

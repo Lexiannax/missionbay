@@ -98,7 +98,7 @@ Just take a few steps each week, at your own pace.
 
 ## Help your neighbors
 
-Check on neighbors who live alone, use a wheelchair or walker, rely on power for medical equipment, don't read English, or have pets. Your VIEU block captain can help. Block captains wear signs in their front windows. Questions about emergency preparedness: **Peter Cleaveland, VIEU, [510-351-1742](tel:5103511742).**
+Check on neighbors who live alone, use a wheelchair or walker, rely on power for medical equipment, don't read English, or have pets. Your VIEU block captain can help. Block captains wear signs in their front windows. Questions about emergency preparedness: **contact VIEU through the [contact page](/contact/) or leave a note at the clubhouse office.**
 
 More: the full [Disaster Ready Guide (PDF)](https://www.listoscalifornia.org/wp-content/uploads/2020/07/508_LIS_DRG_19pp_1_45_EN_50520.pdf) has fill-in contact forms to print, and the [Disaster Ready Card](https://www.listoscalifornia.org/wp-content/uploads/2020/12/508_LIS_112_090320_DRC_web_EN_dAf.pdf) is a wallet card for each person.
 

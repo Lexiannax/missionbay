@@ -152,10 +152,10 @@ export const TOPICS = [
   {
     id: 'emergency', kw: ['emergenc*', '911', '9 1 1', 'urgent', 'danger*', 'emergencia*', 'urgente', 'peligro', '緊急', '紧急', '急救', '危險', '危险'],
     answer: T(
-      `If anyone is hurt or in danger, call 9-1-1 now. For park emergency questions, the volunteer emergency unit (VIEU) can help: Peter Cleaveland, 510-351-1742. Our Emergency Plans page has guides you can read now, before you need them.`,
-      `Si alguien está herido o en peligro, llame al 9-1-1 ahora. Para preguntas sobre emergencias en el parque, la unidad voluntaria de emergencias (VIEU) puede ayudar: Peter Cleaveland, 510-351-1742. La página de Planes de Emergencia tiene guías que puede leer antes de necesitarlas.`,
-      `如果有人受傷或有危險，請立刻撥打 9-1-1。有關園區緊急事務的問題，志願緊急小組（VIEU）可以協助：Peter Cleaveland，510-351-1742。「緊急計畫」頁面有您可以事先閱讀的指南。`,
-      `如果有人受伤或有危险，请立刻拨打 9-1-1。有关园区紧急事务的问题，志愿紧急小组（VIEU）可以协助：Peter Cleaveland，510-351-1742。“紧急计划”页面有您可以事先阅读的指南。`
+      `If anyone is hurt or in danger, call 9-1-1 now. For park emergency questions, the volunteer emergency unit (VIEU) can help: use the contact page or leave a note at the clubhouse office. Our Emergency Plans page has guides you can read now, before you need them.`,
+      `Si alguien está herido o en peligro, llame al 9-1-1 ahora. Para preguntas sobre emergencias en el parque, la unidad voluntaria de emergencias (VIEU) puede ayudar: use la página de contacto o deje una nota en la oficina del clubhouse. La página de Planes de Emergencia tiene guías que puede leer antes de necesitarlas.`,
+      `如果有人受傷或有危險，請立刻撥打 9-1-1。有關園區緊急事務的問題，志願緊急小組（VIEU）可以協助：請使用聯絡頁面，或在會所辦公室留言。「緊急計畫」頁面有您可以事先閱讀的指南。`,
+      `如果有人受伤或有危险，请立刻拨打 9-1-1。有关园区紧急事务的问题，志愿紧急小组（VIEU）可以协助：请使用联络页面，或在会所办公室留言。“紧急计划”页面有您可以事先阅读的指南。`
     ),
     links: [L('/emergency-plans/', 'Emergency Plans', 'Planes de Emergencia', '緊急計畫', '紧急计划')],
   },
@@ -395,10 +395,10 @@ export const TOPICS = [
   {
     id: 'volunteer', kw: ['volunteer*', 'help out', 'vieu', 'mbra', 'association*', 'voluntari*', 'ayudar', 'asociacion', '義工', '义工', '志願', '志愿', '協會', '协会'],
     answer: T(
-      `Volunteers are always welcome. Contact MBRA (Mission Bay Residents Association) at mbhoasl@gmail.com, or VIEU's Peter Cleaveland at 510-351-1742, or email the editor at missionbaynews@gmail.com.`,
-      `Los voluntarios siempre son bienvenidos. Contacte a MBRA (Asociación de Residentes de Mission Bay) en mbhoasl@gmail.com, a Peter Cleaveland de VIEU al 510-351-1742, o escriba a la editora en missionbaynews@gmail.com.`,
-      `歡迎隨時加入志工。請聯絡 MBRA（Mission Bay 住戶協會）mbhoasl@gmail.com，或 VIEU 的 Peter Cleaveland（510-351-1742），也可寄信給編輯 missionbaynews@gmail.com。`,
-      `欢迎随时加入志工。请联络 MBRA（Mission Bay 住户协会）mbhoasl@gmail.com，或 VIEU 的 Peter Cleaveland（510-351-1742），也可寄信给编辑 missionbaynews@gmail.com。`
+      `Volunteers are always welcome. Contact MBRA (Mission Bay Residents Association) at mbhoasl@gmail.com, or VIEU (leave a note at the clubhouse office), or email the editor at missionbaynews@gmail.com.`,
+      `Los voluntarios siempre son bienvenidos. Contacte a MBRA (Asociación de Residentes de Mission Bay) en mbhoasl@gmail.com, a VIEU (deje una nota en la oficina del clubhouse), o escriba a la editora en missionbaynews@gmail.com.`,
+      `歡迎隨時加入志工。請聯絡 MBRA（Mission Bay 住戶協會）mbhoasl@gmail.com，或 VIEU（請在會所辦公室留言），也可寄信給編輯 missionbaynews@gmail.com。`,
+      `欢迎随时加入志工。请联络 MBRA（Mission Bay 住户协会）mbhoasl@gmail.com，或 VIEU（请在会所办公室留言），也可寄信给编辑 missionbaynews@gmail.com。`
     ),
     links: [L('/contact/', 'Contact the editor', 'Contactar a la editora', '聯絡編輯', '联络编辑')],
   },

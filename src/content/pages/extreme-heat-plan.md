@@ -47,7 +47,7 @@ Several days and nights of hot weather in a row can be very dangerous. Getting t
 2. Write each other's phone numbers and a family contact on a card.
 3. Agree on what you will do if no one answers: knock, call the family contact, and call 9-1-1 if you see signs of heat stroke.
 
-Your VIEU block captain can help you find a buddy. Questions: **Peter Cleaveland, VIEU, [510-351-1742](tel:5103511742).**
+Your VIEU block captain can help you find a buddy. Questions: **contact VIEU through the [contact page](/contact/) or leave a note at the clubhouse office.**
 
 More: [Heat Ready CA](https://heatready.ca.gov/). See also the [Power Outage Plan](/emergency-plans/power-outage-plan/) if the heat comes with an outage.
 

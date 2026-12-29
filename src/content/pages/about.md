@@ -28,7 +28,7 @@ Mission Bay Community News is a resident-run newsletter and information site for
 
 [Contact the editor, Alexandra McKeever](/contact/).
 
-Newsletter contributors: Brenda Gianni (calendar), Peter Cleaveland (VIEU, 510-351-1742), Sara & Eddy Quintero (clubs), Deborah Acosta (MBRA).
+Newsletter contributors: Brenda Gianni (calendar), Peter Cleaveland (VIEU), Sara & Eddy Quintero (clubs), Deborah Acosta (MBRA).
 
 ## Advertising
 

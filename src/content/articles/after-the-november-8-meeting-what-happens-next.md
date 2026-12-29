@@ -46,4 +46,4 @@ We need more volunteers for everything, including VIEU and the block captain tea
 - Put your OK / NEED HELP sign in your window.
 - Choose an emergency contact outside the park, and keep a week of food and water at home.
 
-To volunteer, contact MBRA or VIEU's Peter Cleaveland at <a href="tel:+15103511742">510-351-1742</a>, or leave a note at the clubhouse office. See also [Emergency Plans](/emergency-plans/) and the [flood map](/flood-map/).
+To volunteer, contact MBRA or VIEU through the [contact page](/contact/), or leave a note at the clubhouse office. See also [Emergency Plans](/emergency-plans/) and the [flood map](/flood-map/).

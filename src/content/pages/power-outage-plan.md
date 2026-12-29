@@ -44,7 +44,7 @@ Planning ahead is the best way to keep everyone safe until the lights come back 
 
 ## Check on your neighbors
 
-In a long outage, older neighbors and people on oxygen or other equipment may need help first. Your VIEU block captain can help. Questions: **Peter Cleaveland, VIEU, [510-351-1742](tel:5103511742).**
+In a long outage, older neighbors and people on oxygen or other equipment may need help first. Your VIEU block captain can help. Questions: **contact VIEU through the [contact page](/contact/) or leave a note at the clubhouse office.**
 
 More: [FlexAlert.org](https://www.flexalert.org/) has information on saving energy. See also the [Household Plan](/emergency-plans/household-plan/) for your Stay Box.
 
