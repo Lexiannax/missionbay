@@ -84,6 +84,20 @@
     "map": "https://ebparks.org/maps/martin-luther-king"
   },
   {
+    "name": "Hayward Japanese Gardens",
+    "group": "A longer outing",
+    "address": "22373 North Third Street, Hayward, CA 94541",
+    "text": "A quiet garden with a koi pond, a teahouse, shaped trees and big stones, near downtown Hayward. It is next to the Hayward Senior Center.",
+    "facts": [
+      "Free to enter",
+      "Listed hours: every day 8:30 am to 4 pm, closed Christmas Day",
+      "Phone: 510-881-6700"
+    ],
+    "note": "Call first to check the hours and ask about steps and paths.",
+    "link": "https://najga.org/hayward-japanese-gardens/",
+    "linkText": "About the garden"
+  },
+  {
     "name": "Lake Chabot Regional Park",
     "group": "A longer outing",
     "address": "Lake Chabot Marina, off Lake Chabot Road",
