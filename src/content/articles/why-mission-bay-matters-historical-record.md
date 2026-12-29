@@ -63,6 +63,17 @@ Near the mouth of San Lorenzo Creek was **Roberts Landing**, founded in 1850 as 
 
 **2026.** The yearly cap on space rent increases is 2.2 percent. In February, the Council adopts a separate rent law for apartments, which starts in January 2027. Changing the mobile home law is put off. At a July 13 work session, City staff said community outreach would begin in March 2027, public hearings would start near the end of 2027, and a draft would come forward in 2028 if there is funding. Two speakers told the Council that was too long to wait.
 
+## Who built it and who owns it
+
+Records point to one San Jose company, **Brandenburg, Staedler & Moore**.
+
+- **The company.** Lee Brandenburg and Rudy Staedler formed their partnership in 1968. John V. Moore joined in 1972.
+- **What it built.** Brandenburg Properties, a related company, says the partners developed 17 mobile home communities and that 14 remain in their ownership.
+- **Mission Bay.** The company's website lists Mission Bay among its communities and says it opened in 1971.
+- **The owner on record.** The City's 2022 decision on the sound wall names the applicant as "Brandenburg, Staedler & Moore, Mission Bay, LP." A business directory that copies state filings lists a partnership called Brandenburg-Staedler-Mission Bay, L.P., filed on January 1, 2005.
+
+We have not found a record that says in plain words who built the park, so we treat that as very likely, not proven. The building permit and the county deed would confirm the builder and the exact legal owner. We welcome any correction from the company.
+
 ## Why the rent agreement is important
 
 Most of us own our homes but rent the land under them. Moving a home is costly and often not possible. If the space rent rises too fast, a homeowner cannot simply pack up and go.
@@ -78,7 +89,7 @@ Our place on the bay is part of the record too. The City's safety plan names the
 ## What we still need to find
 
 - **The original rent agreement.** Who signed it, when, and what did it promise? The City Clerk may have a copy.
-- **The opening.** Who designed and built Mission Bay, and what stood on the land just before 1971? Was it really the first double-wide park in the county?
+- **The opening.** Who designed Mission Bay, who sold the land, and what stood on the land just before 1971? Was it really the first double-wide park in the county?
 - **The early residents.** Who moved in first, and what was it like?
 
 Do you have an old lease, a photo, a brochure or a newsletter from the early years? [Tell the editor](/contact/). We will not print a name or photo without permission.
@@ -93,6 +104,7 @@ Do you have an old lease, a photo, a brochure or a newsletter from the early yea
 - [July 13, 2026 City Council work session, meeting transcript](https://public-meetings.burke.services/san-leandro/2026-07-13-city-council-work-session.html)
 - [City of San Leandro: Rent program history](https://www.sanleandro.org/1684/Program-History)
 - [Mission Bay page on the park owner's website, BSM](https://bsmcommunities.com/comms/missbay/index.htm)
+- [City decision on the sound wall request, 2022](https://www.sanleandro.org/DocumentCenter/View/7019/Capital-Replacement-Rent-Increase-Decision_Mission-Bay_RRO_051622), [Brandenburg Properties: company history](https://www.brandenburg-properties.com/about), [Lee Brandenburg obituary, Mercury News](https://legacy.com/obituaries/mercurynews/obituary.aspx?pid=187721295) and [business filing summary](https://www.bizprofile.net/ca/san-jose/brandenburg-staedler-mission-bay)
 - [Wikipedia: Marina High School](https://en.wikipedia.org/wiki/Marina_High_School_(San_Leandro,_California))
 - [A longtime resident's story, MHAction](https://www.mhaction.org/stories-blog/joan-cirillo)
 - [San Leandro Historical Society](https://www.sanleandrohistory.org/san-leandro-history.html), [San Francisco Estuary Institute: San Lorenzo Creek history (PDF)](https://www.sfei.org/sites/default/files/biblio_files/SLor_geog_hist_final_w_11x17_map_2.pdf) and [Cal State East Bay cultural resources study (PDF)](https://www.csueastbay.edu/facilities-design/files/docs/master-plan-docs/environmental-impact-reports/volumei/4_4_cultres110708.pdf)
@@ -103,6 +115,6 @@ Do you have an old lease, a photo, a brochure or a newsletter from the early yea
 - [CBS News on the 2017 fire](https://www.cbsnews.com/sanfrancisco/news/two-die-in-san-leandro-mobile-home-fire/)
 - [Wikipedia: Roberts Landing](https://en.wikipedia.org/wiki/Roberts_Landing,_California)
 
-**Updated December 29, 2026:** added the 2026 timeline for changing the rent law, the owner's description of the 1971 opening, the Marina High School history, and the history of the native people, the missions and the Mexican land grant.
+**Updated December 29, 2026:** added the 2026 timeline for changing the rent law, the owner's description of the 1971 opening, the Marina High School history, the company behind the park, and the history of the native people, the missions and the Mexican land grant.
 
 *Written for Mission Bay News, which is run by residents and is not affiliated with park management. The 43 percent figure is our own math: 366 divided by 855. The City's count is approximate. If you see a mistake, [tell us](/contact/) and we will fix it.*
