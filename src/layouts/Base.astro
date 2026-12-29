@@ -146,7 +146,7 @@ const ogImage = image ? new URL(image, Astro.site).href : undefined;
     <footer class="site-footer">
       <p class="footer-name">Mission Bay Community News</p>
       <p>15333 Wicks Blvd, San Leandro CA 94579</p>
-      <p>Editor: Alexandra McKeever · <a href="/contact/">Contact the editor</a></p>
+      <p>Mission Bay News editor · <a href="/contact/">Contact the editor</a></p>
       <p>Follow us on Facebook: <a href="https://www.facebook.com/profile.php?id=100086248158622" rel="noopener">Mission Bay Gardens and Owners</a></p>
       <p>Not affiliated with park management. Content is for general information only.</p>
       <p class="footer-hoh"><strong>Deaf or hard of hearing?</strong> In an emergency, text 911 if you can't call. Dial 711 to reach any phone number on this site through the free California Relay Service. <a href="/accessibility/">More hearing and language help</a></p>
@@ -184,7 +184,7 @@ const ogImage = image ? new URL(image, Astro.site).href : undefined;
           </div>
         </div>
         <button type="button" id="tape-pause" class="tape-btn" aria-pressed="false">Pause</button>
-        <button type="button" id="sponsor-close" class="tape-btn" aria-label="Hide this bar">Hide</button>
+        <button type="button" id="sponsor-close" class="tape-btn" aria-label="Stop and hide this banner for 7 days">Stop banner</button>
       </aside>
     )}
     <style is:inline>
@@ -215,6 +215,8 @@ const ogImage = image ? new URL(image, Astro.site).href : undefined;
       (function () {
         var bar = document.getElementById('sponsor-bar');
         if (!bar) return;
+        document.addEventListener('click', function (e) { var t = e.target; if (t && t.id === 'tape-restore') { try { localStorage.removeItem('mb-sponsor-off'); sessionStorage.removeItem('mb-sponsor-closed'); } catch (x) {} location.reload(); } });
+        try { var off = parseInt(localStorage.getItem('mb-sponsor-off') || '0', 10); if (off && Date.now() - off < 7 * 86400000) return; } catch (e) {}
         try { if (sessionStorage.getItem('mb-sponsor-closed') === '1') return; } catch (e) {}
         function place() {
           var note = document.getElementById('cookie-note');
@@ -232,7 +234,7 @@ const ogImage = image ? new URL(image, Astro.site).href : undefined;
           bar.hidden = true;
           document.body.classList.remove('has-sponsor-bar');
           place();
-          try { sessionStorage.setItem('mb-sponsor-closed', '1'); } catch (e) {}
+          try { sessionStorage.setItem('mb-sponsor-closed', '1'); localStorage.setItem('mb-sponsor-off', String(Date.now())); } catch (e) {}
         });
         var tape = document.getElementById('sponsor-tape');
         var pb = document.getElementById('tape-pause');

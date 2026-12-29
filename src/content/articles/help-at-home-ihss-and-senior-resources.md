@@ -48,4 +48,4 @@ If you or a neighbor depends on a caregiver, make your plan together before bad 
 
 Our [Resources page](/resources/) has the full list. Hours and phone numbers change, so please call before you go. This is general information only. In an emergency, call 911.
 
-*By Alexandra McKeever, Editor. Sources: Alameda County Social Services Agency, Public Authority for IHSS, City of San Leandro. Main IHSS numbers checked December 29, 2026. Hours and numbers change, so please call first.*
+*By the Editor. Sources: Alameda County Social Services Agency, Public Authority for IHSS, City of San Leandro. Main IHSS numbers checked December 29, 2026. Hours and numbers change, so please call first.*

@@ -37,7 +37,7 @@ const noDirections = ['Here at Mission Bay'];
     </div>
     <figure>
       <img src="/photos/marsh-timbers.jpg" width="1080" height="1440" alt="Weathered timbers lying in still blue water at the edge of the marsh, with the bay and hills beyond" fetchpriority="high" />
-      <figcaption>Old timbers at the edge of the marsh. Photo: Alexandra McKeever</figcaption>
+      <figcaption>Old timbers at the edge of the marsh. Photo: the editor</figcaption>
     </figure>
   </section>
 
@@ -61,7 +61,7 @@ const noDirections = ['Here at Mission Bay'];
             {p.photo && (
               <figure class="oa-wide">
                 <img src={p.photo.src} width="1080" height="1440" alt={p.photo.alt} loading="lazy" decoding="async" />
-                <figcaption>{p.photo.caption} Photo: Alexandra McKeever</figcaption>
+                <figcaption>{p.photo.caption} Photo: the editor</figcaption>
               </figure>
             )}
             {p.note && <p class="oa-note"><strong>Good to know:</strong> {p.note}</p>}

@@ -30,4 +30,4 @@ Many of our neighbors are seniors, live alone, use a walker or wheelchair, or do
 
 If you or a neighbor depends on a caregiver, you can find local help in [Help at home: how IHSS works and where seniors can find support](/articles/help-at-home-ihss-and-senior-resources/). For a buddy or a small block that checks on each other, see [Buddies and blocks](/buddies/). For a fuller plan, see our [Emergency Plans](/emergency-plans/) and the [Flood and Storm Plan](/emergency-plans/flood-and-storm-plan/).
 
-*By Alexandra McKeever, Editor. Sources: NOAA National Weather Service, Cal OES, Alameda County.*
+*By the Editor. Sources: NOAA National Weather Service, Cal OES, Alameda County.*

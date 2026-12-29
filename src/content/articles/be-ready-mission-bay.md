@@ -41,4 +41,4 @@ It is a calm evening. Your bag is by the door, your pantry is stocked, your phon
 
 The Alameda County Fire Department offers a two-hour Personal Emergency Preparedness workshop and a longer volunteer emergency response (CERT) course. To ask about classes, call (510) 632-3473 ext. 1721 or email cert@alamedacountyfire.gov. For ways to look out for each other, see [Buddies and blocks](/buddies/).
 
-*By Alexandra McKeever, Editor. Sources: NOAA National Weather Service, Cal OES and Listos California, UC Berkeley MyShake. In an emergency, call 911.*
+*By the Editor. Sources: NOAA National Weather Service, Cal OES and Listos California, UC Berkeley MyShake. In an emergency, call 911.*

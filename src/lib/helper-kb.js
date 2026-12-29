@@ -311,10 +311,10 @@ export const TOPICS = [
   {
     id: 'contact', kw: ['contact*', 'editor*', 'email*', 'e mail', 'message*', 'write to', 'talk to', 'contacto', 'contactar', 'editora', 'correo*', 'escribir', '聯絡', '联络', '聯繫', '联系', '編輯', '编辑', '電郵', '电邮'],
     answer: T(
-      `Use the Contact the Editor page, or email missionbaynews@gmail.com. The editor is Alexandra McKeever, a volunteer.`,
-      `Use la página Contactar a la Editora, o escriba a missionbaynews@gmail.com. La editora es Alexandra McKeever, voluntaria.`,
-      `請使用「聯絡編輯」頁面，或寄信至 missionbaynews@gmail.com。編輯是志工 Alexandra McKeever。`,
-      `请使用“联络编辑”页面，或寄信至 missionbaynews@gmail.com。编辑是志工 Alexandra McKeever。`
+      `Use the Contact the Editor page, or email missionbaynews@gmail.com. The editor is a volunteer.`,
+      `Use la página Contactar a la Editora, o escriba a missionbaynews@gmail.com. La editora es voluntaria.`,
+      `請使用「聯絡編輯」頁面，或寄信至 missionbaynews@gmail.com。編輯是志工。`,
+      `请使用“联络编辑”页面，或寄信至 missionbaynews@gmail.com。编辑是志工。`
     ),
     links: [L('/contact/', 'Contact the editor', 'Contactar a la editora', '聯絡編輯', '联络编辑')],
   },
@@ -416,10 +416,10 @@ export const TOPICS = [
   {
     id: 'about', kw: ['about', 'who are you', 'who runs', 'affiliat*', 'management', 'independent*', 'acerca', 'quienes son', 'administracion', 'independiente', '關於', '关于', '你們是誰', '你们是谁', '管理處', '管理处', '獨立', '独立'],
     answer: T(
-      `Mission Bay News is a volunteer-run community newsletter and website for residents of Mission Bay in San Leandro. It is not affiliated with park management. The editor is Alexandra McKeever.`,
-      `Mission Bay News es un boletín y sitio web comunitario dirigido por voluntarios para los residentes de Mission Bay en San Leandro. No está afiliado con la administración del parque. La editora es Alexandra McKeever.`,
-      `Mission Bay News 是由志工經營的社區通訊與網站，服務 San Leandro Mission Bay 的住戶，與園區管理處無關。編輯是 Alexandra McKeever。`,
-      `Mission Bay News 是由志工经营的社区通讯与网站，服务 San Leandro Mission Bay 的住户，与园区管理处无关。编辑是 Alexandra McKeever。`
+      `Mission Bay News is a volunteer-run community newsletter and website for residents of Mission Bay in San Leandro. It is not affiliated with park management. The editor is a volunteer.`,
+      `Mission Bay News es un boletín y sitio web comunitario dirigido por voluntarios para los residentes de Mission Bay en San Leandro. No está afiliado con la administración del parque. La editora es voluntaria.`,
+      `Mission Bay News 是由志工經營的社區通訊與網站，服務 San Leandro Mission Bay 的住戶，與園區管理處無關。編輯是志工。`,
+      `Mission Bay News 是由志工经营的社区通讯与网站，服务 San Leandro Mission Bay 的住户，与园区管理处无关。编辑是志工。`
     ),
     links: [L('/about/', 'About', 'Acerca de', '關於我們', '关于我们')],
   },

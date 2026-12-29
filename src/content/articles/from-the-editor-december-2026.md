@@ -30,4 +30,4 @@ Send articles, photos, notices, recipes and letters through the [contact page](/
 A printed copy is delivered to every household. So far, our publisher prints it free of charge, but we want to be mindful of the costs. If you would rather not receive a printed copy, just let us know through the [contact page](/contact/) or the MissionBayNews box. No offense taken. It saves costs and our volunteers' time.
 
 Sincerely,
-Alexandra McKeever, editor
+The Editor

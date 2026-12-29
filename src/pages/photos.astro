@@ -3,16 +3,16 @@ import Base from '../layouts/Base.astro';
 import photos from '../data/photos.json';
 ---
 
-<Base title="Photos" description="Photos and a short plants video from Mission Bay and the San Leandro shoreline, by resident Alexandra McKeever.">
+<Base title="Photos" description="Photos and a short plants video from Mission Bay and the San Leandro shoreline, by a resident.">
   <h1>Around Mission Bay</h1>
-  <p class="lede">The pond and koi, the clubhouse, the flowers, and the shoreline just beyond our wall. All photos by Alexandra McKeever.</p>
+  <p class="lede">The pond and koi, the clubhouse, the flowers, and the shoreline just beyond our wall. All photos by the editor.</p>
 
   <section class="video-block" aria-labelledby="plants-video">
     <h2 id="plants-video">Watch: Plants Story</h2>
     <div class="video-frame">
       <iframe src="https://www.youtube-nocookie.com/embed/arRwTh-ruuA?cc_load_policy=1" title="Plants Story" loading="lazy" allowfullscreen></iframe>
     </div>
-    <p class="video-credit">A short video of plants and gardens, by Alexandra McKeever. <a href="https://www.youtube.com/watch?v=arRwTh-ruuA" rel="noopener">Watch on YouTube</a>. Captions: press <strong>CC</strong> on the video.</p>
+    <p class="video-credit">A short video of plants and gardens, by the editor. <a href="https://www.youtube.com/watch?v=arRwTh-ruuA" rel="noopener">Watch on YouTube</a>. Captions: press <strong>CC</strong> on the video.</p>
   </section>
 
   <ul class="photo-grid">
@@ -21,7 +21,7 @@ import photos from '../data/photos.json';
         <a href={`/photos/${p.slug}.jpg`} target="_blank" rel="noopener" aria-label={`${p.alt} (opens the full-size photo in a new tab)`}>
           <img src={`/photos/${p.slug}-thumb.jpg`} alt={p.alt} width={p.w} height={p.h} loading="lazy" decoding="async" />
         </a>
-        <p>{p.alt}<span class="credit">Photo: Alexandra McKeever</span></p>
+        <p>{p.alt}<span class="credit">Photo: the editor</span></p>
       </li>
     ))}
   </ul>
