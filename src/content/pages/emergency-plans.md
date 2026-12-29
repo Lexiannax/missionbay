@@ -7,6 +7,8 @@ In an emergency, call 9-1-1. These are copies of printed documents. The brochure
 
 **Questions about emergency preparedness? Contact VIEU through the [contact page](/contact/) or leave a note at the clubhouse office.**
 
+Wondering how exposed our ground is? See [Know the hazards where you live](/know-your-hazards/), with the state hazard map.
+
 For official alerts, shelters, warming and cooling centers, and training, see the [Disaster and Emergency Resources](/resources/#disaster) on the Resources page.
 
 <ul class="resource-list">
