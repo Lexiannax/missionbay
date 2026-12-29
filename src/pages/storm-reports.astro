@@ -6,7 +6,7 @@ const page = await getEntry('pages', 'storm-reports');
 if (!page) throw new Error('Missing content page: src/content/pages/storm-reports.md');
 const { Content } = await render(page);
 // Paste the Google Form "Responder link" between the quotes to show a button.
-const formUrl = '';
+const formUrl = 'https://docs.google.com/forms/d/e/1FAIpQLSdq3C3amWohc4n7Y1X-_eZpnchcN0GyFC_KQelk0A6nIYYf_A/viewform';
 ---
 
 <Base title={page.data.title} description={page.data.description}>
