@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import links from '../data/resident-links.json';
 ---
 
-<Base title="Residents" description="The private area for Mission Bay residents: recent newsletters and resources.">
+<Base title="Residents Area: newsletters, help and how to join" description="The Residents Area for Mission Bay neighbors in San Leandro: the private newsletter library, how to ask for access, and the most-used public pages in one place.">
   <h1>Residents Area</h1>
   <p class="lede">A private space for the people who live in Mission Bay. It is run by volunteers and is not connected to park management.</p>
 
@@ -29,16 +29,31 @@ import links from '../data/resident-links.json';
           : <a class="button dark" href="/contact/">Offer to help</a>}
       </p>
     </div>
-    <div class="card">
-      <h3>Resident survey</h3>
-      <p>Tell us what the community needs. The survey is anonymous.</p>
-      <p>
-        {links.surveyUrl
-          ? <a class="button dark" href={links.surveyUrl} rel="noopener">Take the survey</a>
-          : <span class="meta">Coming soon.</span>}
-      </p>
-    </div>
+    {links.surveyUrl ? (
+      <div class="card">
+        <h3>Resident survey</h3>
+        <p>Tell us what the community needs. The survey is anonymous.</p>
+        <p><a class="button dark" href={links.surveyUrl} rel="noopener">Take the survey</a></p>
+      </div>
+    ) : (
+      <div class="card">
+        <h3>Share a story or idea</h3>
+        <p>Have club news, a photo, a correction or a neighbor who deserves a thank-you? Send it to the editor.</p>
+        <p><a class="button dark" href="/contact/">Contact the editor</a></p>
+      </div>
+    )}
   </div>
+
+  <h2>Useful pages for every neighbor</h2>
+  <p>You do not need a password for these.</p>
+  <ul>
+    <li><a href="/faq/">Start here: questions neighbors ask</a></li>
+    <li><a href="/emergency-plans/">Emergency plans</a> for earthquakes, floods, storms and power outages</li>
+    <li><a href="/rights/">Know your rights</a> as a mobilehome owner in San Leandro</li>
+    <li><a href="/resources/">Resource guide</a> with phone numbers for seniors and free help</li>
+    <li><a href="/selling-your-home/">Selling or buying a home</a> at Mission Bay</li>
+    <li><a href="/puzzles/">Printable puzzles</a></li>
+  </ul>
 
   <h2>How to get in</h2>
   <ol>
