@@ -8,8 +8,13 @@ const { Content } = await render(page);
 ---
 
 <Base title={page.data.title} description={page.data.description}>
+  <img class="page-banner" src="/banners/utility-bills.jpg" width="1200" height="600" alt="Illustration of a water meter, gas flame, lightbulb and water drop beside a utility bill and magnifying glass, with the Mission Bay News emblem" decoding="async" />
   <div class="prose">
     <h1>{page.data.title}</h1>
     <Content />
   </div>
 </Base>
+
+<style>
+  .page-banner { display: block; width: 100%; max-width: 62rem; height: auto; margin: 0 auto 1.5rem; border-radius: 6px; }
+</style>
