@@ -31,5 +31,3 @@ A printed copy is delivered to every household. So far, our publisher prints it 
 
 Sincerely,
 Alexandra McKeever, editor
-
-*The Mission Bay Residents Association is running a safety survey. It is run by MBRA, not Mission Bay News. Find it at forms.gle/u8KTAd922ZrVEH398.*
