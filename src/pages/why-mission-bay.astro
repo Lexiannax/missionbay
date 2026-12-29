@@ -17,6 +17,13 @@ import Sponsor from '../components/Sponsor.astro';
     </figure>
   </section>
 
+  <div class="numbers" role="group" aria-label="Mission Bay by the numbers">
+    <div><strong>366</strong><span>homes beside a pond on the bay</span></div>
+    <div><strong>1971</strong><span>year the community was established</span></div>
+    <div><strong>1 in 3</strong><span>San Leandro residents is 55 or older (31.7%, about 27,800 people)</span></div>
+  </div>
+  <p class="numbers-source">Home count from the park and public park listings. Age figures: U.S. Census Bureau, American Community Survey 5-year estimates, 2020 to 2024. Estimates are approximate.</p>
+
   <div class="prose">
     <h2>Water, flowers and quiet mornings</h2>
     <p>Walk through the white arched entrance, past the roses, and you are in a community built around its own pond. Koi swim at the edge, a fountain plays, and the lawns and dahlias are looked after by people who care how the place looks.</p>
@@ -61,6 +68,11 @@ import Sponsor from '../components/Sponsor.astro';
 </Base>
 
 <style>
+.numbers { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1rem; margin: 1.6rem 0 0.4rem; }
+.numbers div { background: var(--paper, #faf6ea); border-top: 3px solid var(--gold, #c9a227); padding: 0.9rem 1rem; text-align: center; }
+.numbers strong { display: block; font-size: 2.2rem; line-height: 1.1; color: var(--navy, #13203a); font-family: Georgia, serif; }
+.numbers span { display: block; font-size: 0.98rem; margin-top: 0.3rem; }
+.numbers-source { font-size: 0.85rem; color: #555; margin: 0.4rem 0 1rem; }
   .why-hero { display: grid; grid-template-columns: 1.1fr 1fr; gap: 3rem; align-items: center; margin-bottom: 2.5rem; }
   .why-hero h1 { font-size: clamp(2.8rem, 7vw, 4.6rem); line-height: 1; }
   .why-eyebrow { font-family: var(--label); font-size: 0.85rem; letter-spacing: 0.08em; color: var(--gold-ink); margin: 0 0 0.75rem; }
