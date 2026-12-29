@@ -17,9 +17,27 @@ All of this shoreline is Ohlone homeland. Our [short history of San Leandro](/ar
 
 Captain William Roberts ran a busy shipping point near the mouth of San Lorenzo Creek from the early 1850s. A City trail guide calls it the site of Alameda County's first shipping venture. Flat-bottomed sailing boats came in at high tide to carry hay, fruit and vegetables to San Francisco. The railroad later took most of that trade.
 
-From 1906 to 1964 the Trojan Powder Works made explosives here. The soil had to be cleaned before the land could be used again.
+From 1906 to 1964 the Trojan Powder Works made explosives here. That story has its own section next.
 
 In the 1990s, channels were opened to bring the tide back to the marsh. The project built small islands for the **salt marsh harvest mouse**, an endangered animal found only around San Francisco Bay. When you walk the Bay Trail here, you are walking through that repair work.
+
+## The Trojan Powder Works and the wars
+
+**What it made.** Trojan powder was a blasting explosive made from nitrated starch, not nitroglycerin. It did not freeze and was sold as a safer choice for mining, tunnels and quarries. The company's powder was also used in digging the Panama Canal. Our plant was the company's only one in the West for many years, and its products left by train from San Lorenzo station.
+
+**The workers who died.** The work was still very dangerous.
+
+- **1907:** Henry Jorgensen was killed. He is buried in the San Lorenzo Pioneer Cemetery.
+- **February 17, 1910:** An explosion shortly before 11 in the morning killed eight men. It broke windows at a school two miles away. A possible cause was a spark from a box dragged across a concrete floor.
+- **1922:** Two explosions killed four workers and injured four more.
+
+**World War I.** The Army needed something to use in place of TNT, which was in short supply. It chose Trojan's starch-based explosive to fill American hand grenades and mortar shells. That work was done mainly at the company's plant near Allentown, Pennsylvania.
+
+**World War II.** The War Department hired Trojan in December 1940 to run a huge new factory in Ohio, the Plum Brook Ordnance Works. It opened just after the attack on Pearl Harbor and made about one billion pounds of explosives, including TNT. NASA later used the same land to test rockets.
+
+**What about San Leandro?** The company clearly supplied both wars. We have not yet found a record showing that the plant here made explosives for the military. Its known products were for blasting. Company or Army records may give the answer.
+
+**Afterward.** The plant closed in 1964. In 1964 and 1965 the company tried and failed to win approval for a waterfront community on the land. Neighbors and marsh defenders argued over the site for years. The developer who finally built there spent more than $1 million on cleaning the soil.
 
 ## Heron Bay
 
@@ -56,11 +74,14 @@ Opening days change, so check with the City before you go.
 
 Our shoreline was a place of food and trade, then a place for things people did not want near them: explosives and garbage. Since the 1970s it has slowly become a place for homes, birds and walking. Mission Bay arrived near the start of that change.
 
-Do you remember the old harbor, the powder works or the landfill? [Tell the editor](/contact/). We will not print a name or photo without permission.
+Do you remember the old harbor, the powder works or the landfill? Did someone in your family work at Trojan? [Tell the editor](/contact/). We will not print a name or photo without permission.
 
 ## Sources
 
 - [Wikipedia: Roberts Landing](https://en.wikipedia.org/wiki/Roberts_Landing,_California), [City Bay Trail guide](https://weblink.sanleandro.org/PublicWeblink8/0/doc/354270/Page29.aspx) and [Heron Bay district records](https://weblink.sanleandro.org/PublicWeblink8/0/doc/250658/Page9.aspx)
+- [Wikipedia: Trojan Powder Company](https://en.wikipedia.org/wiki/Trojan_Powder_Company), which cites the San Francisco Call of February 18, 1910 and other period sources
+- [Science History Institute: Trojan's World War I grenade powder plant](https://digital.sciencehistory.org/works/w3jl9q5)
+- [Plum Brook Ordnance Works records, Sandusky Library](https://snaccooperative.org/view/65189049) and [NASA on the Plum Brook site](https://www.nasa.gov/?p=388310)
 - [Heron Bay Homeowners Association v. City of San Leandro (2018)](https://law.justia.com/cases/california/court-of-appeal/2018/a143985.html)
 - [City of San Leandro: History and vision of the shoreline](https://www.sanleandro.org/657/History-Vision-of-the-Shoreline-Developm)
 - [Bay Conservation and Development Commission: Monarch Bay report (PDF)](https://www.bcdc.ca.gov/wp-content/uploads/sites/354/2023/08/08-07-Monarch-Bay-Shoreline-Development-in-the-City-of-San-Leandro-Alameda-County.pdf)
@@ -69,5 +90,7 @@ Do you remember the old harbor, the powder works or the landfill? [Tell the edit
 - [Alameda County Flood Control District: Marina watersheds](https://acfloodcontrol.org/resources/explore-watersheds/oyster-point-and-san-leandro-marina-watersheds/)
 - [Wikipedia: Oyster Bay Regional Shoreline](https://en.wikipedia.org/wiki/Oyster_Bay_Regional_Shoreline) and [Regional Water Board report on the landfill (PDF)](https://www.waterboards.ca.gov/rwqcb2/board_info/agendas/2019/December/6a_ssr.pdf)
 - [Alta Mira Club marker](https://www.hmdb.org/m.asp?m=26471), [Little Brown Church marker](https://www.hmdb.org/m.asp?m=26396), [Casa Peralta marker](https://www.hmdb.org/m.asp?m=26398) and [San Leandro Patch on the city's historic buildings](https://patch.com/california/sanleandro/historic-buildings-san-leandro)
+
+**Updated December 29, 2026:** added the history of the Trojan Powder Works and its part in the two world wars.
 
 *Written for Mission Bay News, which is run by residents and is not affiliated with park management. Dates differ slightly between sources, so we have used general wording where they disagree. If you see a mistake, [tell us](/contact/) and we will fix it.*
