@@ -17,6 +17,8 @@ If the park bills you from its master meter and your own submeter (Civil Code 79
 
 ## Water: only your own share
 
+The law was changed on purpose. When AB 1061 was signed in 2021, its author said it was meant to stop parks from profiting off the water they pass on to residents, and a residents' group (GSMOL) supported it because many parks were adding duplicate charges.
+
 When a park bills water this way (Civil Code 798.40):
 
 - You pay your share of the water company's bill, based on your submeter.
@@ -44,6 +46,7 @@ These are public decisions about other park owners. They are here so you know th
 
 - **A California Court of Appeal decision (De Anza Santa Cruz Mobile Estates).** A park began billing residents separately for water and collected more from residents than the park paid the city. The city's hearing officer ordered refunds, and the court upheld that. The court said the park could pass on only the actual water cost, a share of the fixed charge, and tax.
 - **A 2001 decision of the California Public Utilities Commission.** After tenants complained, the Commission agreed with them and ordered a park owner to refund tenants, with interest, going back three years before the complaint was filed.
+- **An Arizona park (2025).** After a state investigation into water submetering, the Arizona Attorney General announced that the park's operator would credit residents for water bills issued from 2017 to June 2025 that did not follow the water district's billing format. Some credits were over $1,000. This is another state and its own law, but it shows the same kind of problem and the same kind of fix. (Arizona Attorney General news release, August 28, 2025.)
 - **Hillsboro Properties v. Public Utilities Commission (Court of Appeal).** The court backed the Commission's authority under Public Utilities Code 739.5 to stop a park owner from recovering utility costs through rent increases.
 
 What these have in common: residents compared their bills with the published rates, asked in writing, and took the problem to the city, the Commission or legal aid. Laws and decisions can change, so ask legal aid how they apply to your situation.
@@ -109,4 +112,4 @@ California law protects residents' right to **peacefully assemble and freely com
 
 For questions about this page, write to missionbaynews@gmail.com. We will not name anyone who asks us not to.
 
-*Sources: California Civil Code sections 798.40, 798.41, 798.43, 798.43.1, 798.50 and 798.51; California Civil Code section 798.56; California Public Utilities Code section 739.5. The water rules come from AB 1061 (2021, in effect January 1, 2022) and were updated by AB 604 (2024). Laws change. Check the current text at leginfo.legislature.ca.gov.*
+*Sources: California Civil Code sections 798.40, 798.41, 798.43, 798.43.1, 798.50 and 798.51; California Civil Code section 798.56; California Public Utilities Code section 739.5. The water rules come from AB 1061 (2021, in effect January 1, 2022; see the [Assemblymember's news release](https://lee.asmdc.org/press-releases/20211022-lees-bill-protect-mobile-home-residents-unfair-water-service-charges-signed)) and were updated by AB 604 (2024). Laws change. Check the current text at leginfo.legislature.ca.gov.*
