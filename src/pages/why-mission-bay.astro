@@ -19,11 +19,11 @@ import Sponsor from '../components/Sponsor.astro';
 
   <div class="numbers" role="group" aria-label="Mission Bay by the numbers">
     <div><strong>366</strong><span>homes beside a pond on the bay</span></div>
+    <div><strong>55+</strong><span>a community for residents 55 and older</span></div>
     <div><strong>1971</strong><span>year the community was established</span></div>
     <div><strong>4x+</strong><span>the size of the typical California mobile home park (80 spaces)</span></div>
-    <div><strong>1 in 3</strong><span>San Leandro residents is 55 or older (31.7%, about 27,800 people)</span></div>
   </div>
-  <p class="numbers-source">Home count from the park and public park listings. Age figures: U.S. Census Bureau, American Community Survey 5-year estimates, 2020 to 2024. California park size: California Department of Housing and Community Development, 2026. Estimates are approximate.</p>
+  <p class="numbers-source">Why it matters here: about 1 in 3 San Leandro residents is 55 or older (31.7%, roughly 27,800 people), so you are in good company, and the city has a Senior Community Center nearby. Home count from the park and public park listings. Age figures: U.S. Census Bureau, American Community Survey 5-year estimates, 2020 to 2024. California park size: California Department of Housing and Community Development, 2026. Estimates are approximate.</p>
 
   <div class="prose">
     <h2>Water, flowers and quiet mornings</h2>
@@ -73,6 +73,7 @@ import Sponsor from '../components/Sponsor.astro';
 .numbers div { background: var(--paper, #faf6ea); border-top: 3px solid var(--gold, #c9a227); padding: 0.9rem 1rem; text-align: center; }
 .numbers strong { display: block; font-size: 2.2rem; line-height: 1.1; color: var(--navy, #13203a); font-family: Georgia, serif; }
 .numbers span { display: block; font-size: 0.98rem; margin-top: 0.3rem; }
+@media (max-width: 600px) { .numbers { grid-template-columns: 1fr 1fr; gap: 0.7rem; } .numbers strong { font-size: 1.8rem; } .numbers span { font-size: 0.9rem; } }
 .numbers-source { font-size: 0.85rem; color: #555; margin: 0.4rem 0 1rem; }
   .why-hero { display: grid; grid-template-columns: 1.1fr 1fr; gap: 3rem; align-items: center; margin-bottom: 2.5rem; }
   .why-hero h1 { font-size: clamp(2.8rem, 7vw, 4.6rem); line-height: 1; }
