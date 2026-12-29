@@ -68,6 +68,7 @@ const ogImage = image ? new URL(image, Astro.site).href : undefined;
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Josefin+Sans:wght@400;600&family=Lora:ital,wght@0,400;0,700;1,400&display=swap"
     />
+    {ads.publisherId && <meta name="google-adsense-account" content={ads.publisherId} />}
     {ads.publisherId && showAds && (
       <script is:inline define:vars={{ adsClient: ads.publisherId }}>
         // Google ads load only after the visitor says yes (see the cookie banner).
