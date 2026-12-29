@@ -49,6 +49,10 @@ export const UI = {
     `我找不到。您可以使用搜尋頁面，或寫信給編輯 missionbaynews@gmail.com。`,
     `我找不到。您可以使用搜索页面，或写信给编辑 missionbaynews@gmail.com。`
   ),
+  teach: T('Send this question to the editor so Bay Buddy can learn the answer', 'Enviar esta pregunta a la editora para que Bay Buddy aprenda la respuesta', '把這個問題寄給編輯，讓 Bay Buddy 學會答案', '把这个问题寄给编辑，让 Bay Buddy 学会答案'),
+  teachNote: T('This opens your email with your question filled in. Nothing is sent until you press Send, and you do not need to add your name.', 'Esto abre su correo con su pregunta escrita. No se envía nada hasta que usted presione Enviar, y no necesita poner su nombre.', '這會開啟您的電子郵件並填入問題。按「傳送」前不會寄出任何內容，也不需要留名。', '这会打开您的电子邮件并填入问题。按“发送”前不会寄出任何内容，也不需要留名。'),
+  teachWrong: T('Not what you meant? Tell the editor', '¿No es lo que quería? Avise a la editora', '不是您要的答案？告訴編輯', '不是您要的答案？告诉编辑'),
+  teachSubject: T('Bay Buddy question', 'Pregunta para Bay Buddy', 'Bay Buddy 問題', 'Bay Buddy 问题'),
   searching: T('Looking…', 'Buscando…', '搜尋中…', '搜索中…'),
   ask: T('What do you need today? Tap one, or type your question.', '¿Qué necesita hoy? Toque una opción o escriba su pregunta.', '您今天需要什麼？請點選一項，或輸入您的問題。', '您今天需要什么？请点选一项，或输入您的问题。'),
   nudge: T('Hi! I am Bay Buddy. Do you need help, or have a question?', '¡Hola! Soy Bay Buddy. ¿Necesita ayuda o tiene una pregunta?', '您好！我是 Bay Buddy。您需要幫助，或有問題嗎？', '您好！我是 Bay Buddy。您需要帮助，或有问题吗？'),

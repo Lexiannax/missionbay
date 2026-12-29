@@ -85,6 +85,8 @@
   .bb-links { display: flex; flex-direction: column; gap: 0.4rem; margin-top: 0.6rem; }
   .bb-linkbtn { display: block; text-align: center; background: var(--gold, #d4af37); color: var(--navy, #13203a) !important; font-weight: 700; text-decoration: none !important; border-radius: 6px; padding: 0.55rem 0.7rem; min-height: 44px; }
   .bb-linkbtn:hover { background: #c19f2e; }
+  .bb-teachlink { display: inline-block; margin-top: 0.4rem; font-size: 0.85rem; text-decoration: underline; color: inherit; opacity: 0.85; }
+  .bb-teachnote { font-size: 0.8rem; opacity: 0.8; margin: 0.35rem 0 0; }
   .bb-quick { display: flex; flex-wrap: wrap; gap: 0.4rem; padding: 0 0.9rem 0.5rem; }
   .bb-chip { background: #fff; border: 1px solid var(--navy, #13203a); color: var(--navy, #13203a); border-radius: 999px; padding: 0.35rem 0.8rem; font-size: 1rem; cursor: pointer; min-height: 40px; }
   .bb-chip:hover { background: #f1ead2; }
@@ -202,6 +204,7 @@
       const b = document.createElement('button'); b.type = 'button'; b.className = 'bb-chip'; b.textContent = tr(item.label);
       b.addEventListener('click', () => {
         add('user', (el) => (el.textContent = tr(item.label)));
+        lastQuestion = '';
         const t = TOPICS.find((x) => x.id === item.topic)!;
         answerTopics([t], item.topic === 'emergency');
       });
@@ -209,6 +212,7 @@
     }
   }
 
+  let lastQuestion = '';
   function answerTopics(topics: typeof TOPICS, emergency: boolean) {
     if (emergency) add('bot', (el) => para(el, tr(UI.emergency)), true);
     add('bot', (el) => {
@@ -216,7 +220,22 @@
       const links = topics.flatMap((t) => t.links);
       const seen = new Set<string>();
       linkButtons(el, links.filter((l) => (seen.has(l.href) ? false : (seen.add(l.href), true))));
+      if (lastQuestion && !emergency) teachButton(el, lastQuestion, true);
     });
+  }
+
+  // Lets a person send a question Bay Buddy could not answer to the editor, so it can be added to the knowledge base.
+  // Nothing is sent by the page: it only opens the person's own email app with the question filled in.
+  function teachButton(el: HTMLElement, question: string, wrong = false) {
+    const subject = encodeURIComponent('Bay Buddy question');
+    const body = encodeURIComponent('Question: ' + question + '\n\n(You do not need to add your name. Add it only if you would like a reply.)');
+    const a = document.createElement('a');
+    a.className = wrong ? 'bb-teachlink' : 'bb-linkbtn';
+    a.href = 'mailto:missionbaynews@gmail.com?subject=' + subject + '&body=' + body;
+    a.textContent = wrong ? tr(UI.teachWrong) : tr(UI.teach) + ' →';
+    const box = document.createElement('div'); box.className = 'bb-links'; box.append(a);
+    el.append(box);
+    if (!wrong) { const note = document.createElement('p'); note.className = 'bb-teachnote'; note.textContent = tr(UI.teachNote); el.append(note); }
   }
 
   async function searchSite(text: string) {
@@ -236,6 +255,7 @@
     const clean = text.trim();
     if (!clean) return;
     add('user', (el) => (el.textContent = clean));
+    lastQuestion = clean;
     // follow the language the person typed
     const typed = detectLang(clean);
     if (typed === 'zh' && lang !== 'tw' && lang !== 'cn') { lang = 'tw'; renderChrome(); renderQuick(); }
@@ -253,9 +273,10 @@
         const box = document.createElement('div'); box.className = 'bb-links';
         for (const f of found) { const a = document.createElement('a'); a.className = 'bb-linkbtn'; a.href = f.href; a.textContent = f.title + ' →'; box.append(a); }
         el.append(box);
+        teachButton(el, clean);
       });
     } else {
-      add('bot', (el) => { para(el, tr(UI.nothing)); linkButtons(el, [{ href: '/search/', label: { en: 'Search the site', es: 'Buscar en el sitio', tw: '搜尋網站', cn: '搜索网站' } }, { href: '/contact/', label: { en: 'Contact the editor', es: 'Contactar a la editora', tw: '聯絡編輯', cn: '联络编辑' } }]); });
+      add('bot', (el) => { para(el, tr(UI.nothing)); linkButtons(el, [{ href: '/search/', label: { en: 'Search the site', es: 'Buscar en el sitio', tw: '搜尋網站', cn: '搜索网站' } }, { href: '/contact/', label: { en: 'Contact the editor', es: 'Contactar a la editora', tw: '聯絡編輯', cn: '联络编辑' } }]); teachButton(el, clean); });
     }
   }
 
