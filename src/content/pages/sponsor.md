@@ -11,13 +11,15 @@ The printed newsletter and this website are kept separate for now, so the rules 
 
 | | Printed newsletter | This website |
 |---|---|---|
-| **Neighbors' notices** (for sale, wanted, free, lost, found, and neighbor help such as house cleaning, shopping or pet sitting) | **Free** | Small fee |
-| **Tradesmen and businesses** | Not through us. Ask the publisher, MHB | Small fee |
+| **Neighbors' notices** (for sale, wanted, free, lost, found, and neighbor help such as house cleaning, shopping or pet sitting) | **Free** | **Free for now.** Later, pay what you can |
+| **Tradesmen and businesses** | Not through us. Ask the publisher, MHB | A fee, higher than for residents |
 | **Who decides** | The publisher's rule | The website editor |
 
 **Why the difference?** MHB, the company that publishes the printed newsletter, sells ads to tradesmen and businesses. That is how it pays to print the paper. So it asks us not to print those ads free, and that includes tradesmen who live here. Other notices from neighbors are free. That includes neighbors offering help such as house cleaning, shopping, elder care or pet sitting. This website is separate, so that rule does not apply here.
 
 **Not sure which one you are?** A trade, such as handyman work, or a company's service is a business ad. A neighbor offering everyday help is a free notice in the printed newsletter. If you are not sure, [ask us](/contact/) first.
+
+**We are still working out the website prices.** For now, residents can post notices on the website free. Later we expect to ask residents to pay what they can, and tradesmen and companies to pay more. We will post the prices here once they are set, and we will tell you before any charge starts.
 
 **What the website fee is for.** It helps cover the small costs of running the website and the time it takes to keep it up. It does not pay for the printed newsletter.
 
@@ -37,7 +39,7 @@ Home and garden services, health and senior services, local shops and restaurant
 - **A sponsor listing** with your name, a short description, your contact details and a link to your website.
 - A neighbor special, if you would like to offer one.
 
-Rates and options are shared when you ask, because they depend on how long you want to sponsor. Write to us and we will send them.
+We are still working out rates for businesses. Write to us with what you have in mind and how long you want to sponsor, and we will talk it through with you.
 
 ## Our promises to readers
 
@@ -48,6 +50,6 @@ Rates and options are shared when you ask, because they depend on how long you w
 
 ## How to get started
 
-Write to **missionbaynews@gmail.com** with your business name, what you offer, and what you have in mind. A volunteer reads every message, and we will reply with rates and the next steps. You can also [contact the editor](/contact/).
+Write to **missionbaynews@gmail.com** with your business name, what you offer, and what you have in mind. A volunteer reads every message, and we will reply with the next steps. You can also [contact the editor](/contact/).
 
 *This website also shows Google ads, only for visitors who accept them. Those are separate from sponsor messages, which are chosen by us and always labeled "Sponsored."*
