@@ -95,6 +95,20 @@ FEMA's National Flood Hazard Layer also places the park in a Special Flood Hazar
 
 Before the rain returned, sandbags were stacked behind the perimeter wall near the chain-link fence and the orange cones. We do not yet know who placed them. Preparing is not enough on its own. Water has reached the same low ground before, and the City and park management need to plan for it.
 
+## One way out, and locked gates
+
+Look at the park map. Our homes are laid out in blocks, and every route in or out of the park runs to one place: Wicks Boulevard. That is the only vehicle exit on the map. The pedestrian gate at the Heron Bay shoreline is locked and has no vehicle access. Residents describe it as an emergency exit. We have not yet confirmed that status with the Fire Department.
+
+Residents who have walked the gates describe the rest of the picture. The vehicle gates are locked with large chains and need a key to open. Residents say that, without a key, a hammer would be needed to break the locks, and that the locks cannot be opened quickly.
+
+![A locked wooden double gate at the park](/images/flood-2026-12-29/gate-wooden-double-gate.jpg)
+
+*A locked wooden gate at the park. Photo by a resident.*
+
+Our park gates have already been discussed in public. At the November 15 preparedness meeting, the north and south emergency vehicle gates were described as padlocked, and the question of who holds the keys was left open. [Source: the November 15 preparedness meeting article on this site.] On November 9, Deputy Chief Paige Bowie of Alameda County Fire wrote that the Fire Department supports Knox Boxes (secure key boxes) at both park gates, which give firefighters a standard way to open them. [Source: the November 8 meeting follow-up article on this site.] We are asking the park owner to install them, and to tell residents how they will get access.
+
+A gate that only the owners can open, and a single road out, is not a plan. It is a bottleneck. We need the gates opened for emergencies before the next flood, not after.
+
 ## Why this matters to everyone in Mission Bay
 
 This is not only about a wet street. The same drainage, the same maintenance budget and the same City response affect the whole park, not just the homes closest to the water.
