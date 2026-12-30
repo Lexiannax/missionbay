@@ -91,6 +91,20 @@ The official flood map for 503 Santa Ynez places the location in a **1% annual c
 
 FEMA's National Flood Hazard Layer also places the park in a Special Flood Hazard Area labeled **Zone AE, base flood elevation 10 feet**, on effective map panel 06001C0266H (December 21, 2018). Source: [FEMA Flood Map Service Center](https://msc.fema.gov/portal/home). We are also checking whether FEMA has issued a newer panel.
 
+## What the weather service warned, and when
+
+The National Weather Service (NWS) issued these warnings for the East Bay on December 29:
+
+- **6:48 PM:** a Flood Advisory for Alameda County, for urban and small stream flooding. It named Oakland, Fremont, Hayward, Concord, Berkeley and Richmond.
+- **9:25 PM:** a Flash Flood Warning that names San Leandro, and says flash flooding was already happening.
+- **Coastal flooding:** the NWS warned of coastal flooding in low-lying areas near the bay shoreline, with up to 2.2 feet of inundation possible, from 1 AM to 9 AM on December 30. We have not yet confirmed that Mission Bay falls in the zone named in that warning.
+
+NOAA's tide predictions for the San Francisco gauge show the water at its lowest of the evening at about 9:39 PM, the same time the residents' fire call began. The next predicted high tide is at 4:49 AM on December 30. Predictions do not include storm surge, and the NWS forecast added about 2.2 feet on top of that high tide.
+
+One plausible explanation, which we have not confirmed: the rain was the first trigger, and the low ground had the most trouble draining while the bay was still low. The next high tide, early on December 30, is the one residents should watch. The City has not yet said what caused the water to rise where it did.
+
+Sources: [NWS Bay Area forecast office](https://www.weather.gov/mtr) and [NOAA tide predictions, San Francisco station 9414290](https://tidesandcurrents.noaa.gov/stationhome.html?id=9414290).
+
 ## Sandbags were in place, but not enough
 
 Before the rain returned, sandbags were stacked behind the perimeter wall near the chain-link fence and the orange cones. We do not yet know who placed them. Preparing is not enough on its own. Water has reached the same low ground before, and the City and park management need to plan for it.
