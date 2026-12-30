@@ -4,7 +4,7 @@ date: 2026-12-19
 summary: A word of thanks, a few ways you can help, and an invitation to tell us what you would like to see in the newsletter and on this website.
 category: Community
 pinned: false
-draft: true
+draft: false
 ---
 
 Dear neighbors,

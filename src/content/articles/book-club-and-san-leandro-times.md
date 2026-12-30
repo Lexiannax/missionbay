@@ -4,7 +4,7 @@ date: 2027-01-05
 summary: The Book and Social Club meets on the second Thursday of each month at 1 pm. Plus, how to get your copy of the San Leandro Times now that it is no longer dropped off in the park.
 category: Events & Clubs
 pinned: false
-draft: true
+draft: false
 ---
 
 Two small notices for January that can make the month a little friendlier.
