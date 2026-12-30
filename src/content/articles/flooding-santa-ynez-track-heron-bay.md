@@ -61,7 +61,7 @@ The photos below were taken on the night of December 29 and shared with us by ne
 
 ## The firefighters came, but residents had to make the call
 
-A resident called the Alameda County Fire Department between 9:39 and 9:49 PM. A fire truck was dispatched to the park, and firefighters were on scene by 9:49 PM. Crews waded through standing water to check homes along the flooded street, with flashlights and headlamps in the dark. The photos above show them at work.
+A resident called the Alameda County Fire Department between 9:39 and 9:49 PM. A fire truck was dispatched to the park, and firefighters were on scene by 9:49 PM. The fire department logged the call as Incident # 342650398.
 
 Residents thank them. But the residents of this park should not have been the ones who had to make that call, and the firefighters should not have been the only ones we could count on. When park management did not answer, the fire department was who came.
 
