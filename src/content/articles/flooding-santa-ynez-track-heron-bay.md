@@ -75,7 +75,7 @@ Residents did not expect to have to call the county for help, and we are publish
 
 ## What the mayor has said so far
 
-On the evening of December 29, a resident who had spoken with Mayor Gonzalez reported to neighbors, at about 10:42 PM, that the mayor found the residents' photos "helpful." The same resident asked the others whether the mayor understood how dangerous the flooding is. Later that evening, the resident wrote that after all this time the mayor was "wondering about the water systems that are supposed to protect us." Another resident replied that he "doesn't get it yet."
+On the evening of December 29, a resident who had spoken with Mayor Gonzalez reported to neighbors, at about 10:42 PM, that the mayor found the residents' photos "helpful." The same resident asked the others whether the mayor understood how dangerous the flooding is. Later that evening, the same resident summarized the mayor's concern this way: after all this time, he is "wondering about the water systems that are supposed to protect us." Another resident replied that he "doesn't get it yet."
 
 These accounts are second-hand, reported from a neighborhood group chat. We have not yet confirmed these remarks with the mayor's office, and we have not received an on-record statement from the mayor.
 
