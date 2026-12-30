@@ -73,6 +73,12 @@ The most important fact in this story is simple: several residents called Missio
 
 Residents did not expect to have to call the county for help, and we are publishing this as a record of what happened when they called.
 
+## What the City's reporting system recorded
+
+The City's My-SL reporting system (SeeClickFix) logged the flooding that night. At 9:39 PM on December 29, a report titled "Urgent: Marsh Inundation & Flooding on Santa Ynez / Near Track (No Answer by Phone)" was filed for 503 Santa Ynez. It describes active flooding from the marsh, flooding near the track, and the Heron Bay retention pond "equally high with floodwater." The report says the writer tried calling the City and "no one is answering the phone." The City assigned it to a staff member at 9:39 PM. It was still listed as open in the screenshots we have.
+
+Other reports from that evening show flooding elsewhere in San Leandro. A report at 7:49 PM described significant flooding again at Haas and Lee, with a photo. A report at 8:52 PM described flooded streets and clogged storm drains on Quebec Avenue, and the City assigned it to Public Works Maintenance Division.
+
 ## What the mayor has said so far
 
 On the evening of December 29, a resident who had spoken with Mayor Gonzalez reported to neighbors, at about 10:42 PM, that the mayor found the residents' photos "helpful." The same resident asked the others whether the mayor understood how dangerous the flooding is. Later that evening, the same resident summarized the mayor's concern this way: after all this time, he is "wondering about the water systems that are supposed to protect us." Another resident replied that he "doesn't get it yet."
@@ -102,7 +108,7 @@ We need the City and park management to test the evacuation with a real drill, a
 Every household can help tonight, even if you are not on the flooded street. Pick one thing from this list, do it, then tell a neighbor.
 
 - **Take photos or short videos** from a safe spot, with the time shown. Capture standing water on Santa Ynez Street, near the track, in the marsh and at the Heron Bay pond.
-- **Report each problem yourself** through the City's reporting system, one report per location, so there is a time-stamped record.
+- **Report each problem yourself** through the City's My-SL reporting system (SeeClickFix), one report per location, so there is a time-stamped record.
 - **Stay out of moving or standing water.** Six inches can knock an adult off their feet. Do not drive through it. Keep away from downed power lines and call PG&E at 1-800-743-5000 to report one. In an emergency, call 911.
 - **Check on a neighbor** who is older, lives alone, or needs help getting out. If someone needs a warm place or help, call **211**.
 - **Contact park management yourself.** Do not leave it to a few neighbors. Each household should send its own written complaint to park management, with the date, the time, and what you saw or what went unanswered. Copy the City when you can. Many separate messages are harder to ignore than one.
