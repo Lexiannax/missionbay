@@ -3,6 +3,7 @@ import '../styles/global.css';
 import ads from '../data/ads.json';
 import sponsors from '../data/sponsors.json';
 import hold from '../data/review-hold.json';
+import extra from '../data/extra-alert.json';
 import groups from '../data/find.json';
 import ChatHelper from '../components/ChatHelper.astro';
 
@@ -95,6 +96,20 @@ const ogImage = image ? new URL(image, Astro.site).href : undefined;
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to main content</a>
+    {extra.on && (
+      <aside class="extra-strip" role="region" aria-label="Extra update">
+        <span class="extra-tag">{extra.label}</span>
+        <span class="extra-text">{extra.text}</span>
+        <a class="extra-link" href={extra.href}>{extra.cta}</a>
+      </aside>
+    )}
+    <style is:inline>
+      .extra-strip { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 0.75rem; background: #9b1c1c; color: #fff; padding: 0.55rem 1rem; font-size: 1rem; line-height: 1.35; border-bottom: 3px solid #c9a227; }
+      .extra-tag { background: #c9a227; color: #13203a; font-weight: 700; letter-spacing: 0.08em; padding: 0.15rem 0.5rem; border-radius: 2px; text-transform: uppercase; }
+      .extra-text { flex: 1 1 18rem; }
+      .extra-link { color: #fff; font-weight: 700; text-decoration: underline; white-space: nowrap; }
+      .extra-link:focus-visible { outline: 3px solid #c9a227; outline-offset: 2px; }
+    </style>
     <header class="site-header">
       <div class="utility">
         <div class="utility-inner">
