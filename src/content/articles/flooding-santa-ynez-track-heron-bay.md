@@ -11,7 +11,7 @@ draft: false
 
 *Updated December 30, 2026, at 12:12 AM. We will add a new time each time this story changes.*
 
-**Floodwater covered parts of Santa Ynez Street, the area near the track and the marsh beside our homes on the night of December 29. Residents had to call Alameda County Fire for help, and park management's phone line went to voicemail.**
+**Floodwater covered parts of Santa Ynez Street, the area near the track and the marsh beside our homes on the night of December 29. Residents had to call Alameda County Fire for help. Several residents called park management that night, and no one answered.**
 
 Rain returned to Mission Bay on December 29, and the low ground of our park took on water quickly. Standing water spread over Santa Ynez Street and the area near the track. The marsh beside our homes was flooded, and the Heron Bay retention pond was very high. Other shoreline neighborhoods around the Bay also reported problems.
 
@@ -69,7 +69,7 @@ Residents also reported an Alameda County flood alert for western Alameda County
 
 ## Park management did not answer
 
-Residents called Mission Bay park management on the evening of December 29. The call went to voicemail. As of this update, we have no reply or callback to report.
+The most important fact in this story is simple: several residents called Mission Bay park management on the evening of December 29, and no one answered. Each call went to voicemail. As of this update, we have no reply or callback to report.
 
 Residents did not expect to have to call the county for help, and we are publishing this as a record of what happened when they called.
 
