@@ -17,7 +17,7 @@ Rain returned to Mission Bay on December 29, and the low ground of our park took
 
 Many of our neighbors are seniors, live alone, use a walker or wheelchair, or depend on power for medical equipment. Flooding can cut off access and utilities quickly, so the people who most need help are often the hardest to reach.
 
-## Background: the earlier flooding, December 11 to 26
+## Background: the earlier flooding, December 11 to 26, 2026
 
 This was not the first time water has come up in the park this month. Neighbors photographed the earlier flooding on December 11 and December 26.
 
