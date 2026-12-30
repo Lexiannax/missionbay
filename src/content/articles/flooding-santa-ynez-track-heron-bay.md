@@ -126,6 +126,20 @@ If the water or fire gets worse, many of us may need to leave at the same time. 
 
 Practice it. Once a month, set a timer for 10 minutes and see whether your bag and your car are ready. If it takes longer, fix what slowed you down.
 
+## Who can help right now
+
+If you need help, or can offer it, these numbers are the best place to start:
+
+- **Emergency, any hazard:** 911.
+- **Help, a warm place, and local services:** dial 211.
+- **Alameda County emergency alerts:** sign up free at AC Alert, and help a neighbor sign up.
+- **Adult Protective Services, local 24-hour line:** (510) 577-3500, for an older adult who may be unsafe or unable to get help.
+- **Area Agency on Aging:** (510) 577-3530, for older adults who need support at home.
+- **Crisis support, 24 hours:** (800) 309-2131.
+- **Power outages and medical equipment:** PG&E at 1-800-743-5000. Ask about the Medical Baseline program if someone at home needs power for a medical device.
+
+Neighbors who can drive, check on people, or lend a hand are the first line of help in a flood. If you are willing to help, or you need help, tell us through the [contact page](/contact/). We will share volunteer and help lists only with the agreement of the people on them.
+
 ## What we are asking for
 
 We are asking the City of San Leandro's City Manager and Mayor to:
