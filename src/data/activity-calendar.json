@@ -132,6 +132,130 @@
           "Card Game 12:30-4"
         ]
       }
+    },
+    {
+      "month": "2027-01",
+      "label": "January 2027",
+      "days": {
+        "1": [
+          "Exercise Class 9:30-10:30",
+          "Pokeeno 5-7:00"
+        ],
+        "2": [
+          "Tai Chi 10-11",
+          "Recycle (holiday)"
+        ],
+        "3": [],
+        "4": [
+          "Exercise Class 9:30-10:30",
+          "Line Dancing 5:30-6:30"
+        ],
+        "5": [
+          "Card Game 12:30-4"
+        ],
+        "6": [
+          "Exercise Class 9:30-10:30",
+          "Tai Chi 10:30-11",
+          "Mex Train 1:30-3:30",
+          "Poker 12-3:30"
+        ],
+        "7": [
+          "Tai Chi 10:30-11",
+          "Card Game 12-4:30",
+          "Card Game 12:30-4"
+        ],
+        "8": [
+          "Exercise Class 9:30-10:30",
+          "Pokeeno 5-7:00"
+        ],
+        "9": [
+          "Tai Chi 10-11",
+          "MBRA Mtg 10-11"
+        ],
+        "10": [],
+        "11": [
+          "Exercise Class 9:30-10:30",
+          "Line Dancing 5:30-6:30"
+        ],
+        "12": [
+          "Card Game 12:30-4"
+        ],
+        "13": [
+          "Exercise Class 9:30-10:30",
+          "Tai Chi 10:30-11",
+          "Mex Train 1:30-3:30",
+          "Poker 12-3:30"
+        ],
+        "14": [
+          "Tai Chi 10:30-11",
+          "Card Game 12-4:30",
+          "Card Game 12:30-4",
+          "Book Club 1 pm (Crafts Rm)"
+        ],
+        "15": [
+          "Exercise Class 9:30-10:30",
+          "Pokeeno 5-7:00",
+          "Bible Study 6:30 pm (Crafts Rm)",
+          "Recycle"
+        ],
+        "16": [
+          "Tai Chi 10-11"
+        ],
+        "17": [],
+        "18": [
+          "Exercise Class 9:30-10:30",
+          "Line Dancing 5:30-6:30"
+        ],
+        "19": [
+          "Card Game 12:30-4"
+        ],
+        "20": [
+          "Exercise Class 9:30-10:30",
+          "Tai Chi 10:30-11",
+          "Mex Train 1:30-3:30",
+          "Poker 12-3:30"
+        ],
+        "21": [
+          "Tai Chi 10:30-11",
+          "Card Game 12-4:30",
+          "Card Game 12:30-4"
+        ],
+        "22": [
+          "Exercise Class 9:30-10:30",
+          "Pokeeno 5-7:00"
+        ],
+        "23": [
+          "Tai Chi 10-11"
+        ],
+        "24": [],
+        "25": [
+          "Exercise Class 9:30-10:30",
+          "Line Dancing 5:30-6:30"
+        ],
+        "26": [
+          "Card Game 12:30-4"
+        ],
+        "27": [
+          "Exercise Class 9:30-10:30",
+          "Tai Chi 10:30-11",
+          "Mex Train 1:30-3:30",
+          "Poker 12-3:30"
+        ],
+        "28": [
+          "Tai Chi 10:30-11",
+          "Card Game 12-4:30",
+          "Card Game 12:30-4"
+        ],
+        "29": [
+          "Exercise Class 9:30-10:30",
+          "Pokeeno 5-7:00",
+          "Recycle"
+        ],
+        "30": [
+          "Tai Chi 10-11"
+        ],
+        "31": []
+      }
     }
   ],
   "note": "Events on the same day are separate groups. Rooms are not always listed, because a group may move if its room is needed. To add an event, check with the Front Desk first, then ask to have it put on the calendar."

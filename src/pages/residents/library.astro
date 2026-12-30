@@ -25,6 +25,7 @@ import Base from '../../layouts/Base.astro';
         <a class="button dark" id="viewer-open" href="#" target="_blank" rel="noopener">Open in a new tab</a>
         <a class="button secondary" id="viewer-download" href="#">Save to my device</a>
       </p>
+      <iframe id="hv-frame" title="Interactive guide" hidden sandbox="allow-scripts allow-modals allow-popups" style="width:100%;height:85vh;border:1px solid #ccc;background:#fff"></iframe>
       <div class="pv-bar" role="toolbar" aria-label="Reader controls">
         <button type="button" class="button secondary" id="pv-prev" aria-label="Previous page">&larr; Back</button>
         <span id="pv-page" class="pv-page" aria-live="polite">Page 1 of 1</span>
@@ -70,6 +71,7 @@ import Base from '../../layouts/Base.astro';
   const msg = $('msg');
   const go = $('go') as HTMLButtonElement;
   let state: { key: CryptoKey; issues: { id: string; label: string; file: string; kind?: string }[] } | null = null;
+  const isDoc = (i: { kind?: string }) => i.kind === 'doc' || i.kind === 'html';
   let blobUrl = '';
 
   ($('show') as HTMLInputElement).addEventListener('change', (e) => {
@@ -179,6 +181,8 @@ import Base from '../../layouts/Base.astro';
     pagesBox.innerHTML = '';
     if (task) { task.destroy(); task = null; }
     doc = null;
+    ($('hv-frame') as HTMLIFrameElement).src = 'about:blank';
+    $('hv-frame').hidden = true;
     $('viewer').hidden = true;
   }
 
@@ -204,14 +208,22 @@ import Base from '../../layouts/Base.astro';
       if (!res.ok) throw new Error('missing');
       const pdf = await decryptFile(state.key, new Uint8Array(await res.arrayBuffer()));
       closeViewer();
-      blobUrl = URL.createObjectURL(new Blob([pdf], { type: 'application/pdf' }));
+      const html = issue.kind === 'html';
+      blobUrl = URL.createObjectURL(new Blob([pdf], { type: html ? 'text/html' : 'application/pdf' }));
+      document.querySelectorAll('#viewer .pv-bar, #pv-pages, #pv-status, #viewer .meta').forEach((el) => ((el as HTMLElement).style.display = html ? 'none' : ''));
       ($('viewer-title') as HTMLElement).textContent = issue.label;
       ($('viewer-open') as HTMLAnchorElement).href = blobUrl;
       const dl = $('viewer-download') as HTMLAnchorElement;
       dl.href = blobUrl;
-      dl.download = issue.kind === 'doc' ? `${issue.id}.pdf` : `mission-bay-news-${issue.id}.pdf`;
+      dl.download = html ? `${issue.id}.html` : issue.kind === 'doc' ? `${issue.id}.pdf` : `mission-bay-news-${issue.id}.pdf`;
       $('viewer').hidden = false;
       $('viewer').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      if (html) {
+        const fr = $('hv-frame') as HTMLIFrameElement;
+        fr.src = blobUrl;
+        fr.hidden = false;
+        return;
+      }
       zoom = 1;
       lastW = pagesBox.clientWidth;
       $('pv-status').textContent = 'Loading the pages…';
@@ -235,8 +247,8 @@ import Base from '../../layouts/Base.astro';
   function showIssues() {
     const box = $('issues');
     box.innerHTML = '';
-    const issues = state!.issues.filter((i) => i.kind !== 'doc');
-    const docs = state!.issues.filter((i) => i.kind === 'doc');
+    const issues = state!.issues.filter((i) => !isDoc(i));
+    const docs = state!.issues.filter(isDoc);
     const groups: { title: string; list: typeof issues }[] = [...new Set(issues.map((i) => i.id.slice(0, 4)))].map((y) => ({
       title: y,
       list: issues.filter((i) => i.id.startsWith(y)),
