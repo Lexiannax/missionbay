@@ -51,7 +51,6 @@ Storms can bring flash floods, strong winds and power outages that last several 
 
 - [Cal OES storm season safety](https://news.caloes.ca.gov/stormseason/)
 - [California Department of Water Resources: flood preparedness](https://water.ca.gov/What-We-Do/Flood-Preparedness)
-- The park's own [2010 plan](/emergency-plans/emergency-plan-2010/#floods) also has a flood section.
 
 ---
 

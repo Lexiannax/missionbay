@@ -13,20 +13,9 @@ For official alerts, shelters, warming and cooling centers, and training, see th
 
 <ul class="resource-list">
 <li>
-<strong>Emergency Evacuation Routes map</strong>
-<p>Which way to go out of the park. Wicks Boulevard is the auto evacuation route and pedestrian walkway. From the 2010 plan.</p>
-<p><a href="/uploads/emergency-evacuation-routes.jpg" target="_blank" rel="noopener">Open the map</a></p>
-</li>
-<li>
 <strong>VIEU Earthquake Brochure (Second Edition, 2023)</strong>
 <p>From the Mission Bay Volunteer In-Park Emergency Unit. What to do before, during and after an earthquake, what goes in your kit, and how to be pet ready.</p>
 <p><a href="/emergency-plans/vieu-earthquake-brochure/">Read it online</a> · <a href="/uploads/vieu-earthquake-brochure.pdf?v=3" target="_blank" rel="noopener">Open the PDF</a></p>
-</li>
-<li>
-<strong>Emergency Preparedness and Evacuation Plan (adopted 2010)</strong>
-<p>The Mission Bay Mobilehome Community plan: contacts, checklist, earthquake, fire, flood, tornado, first aid, supply kit, pets and agencies.</p>
-<p><a href="/emergency-plans/emergency-plan-2010/">Read it online</a> · <a href="/uploads/mission-bay-emergency-plan-2010.pdf" target="_blank" rel="noopener">Open the PDF</a> · <a href="/uploads/mission-bay-emergency-plan-2010-original-photos.pdf" target="_blank" rel="noopener">See the original photos</a></p>
-<p>Source: clubhouse copy, photographed by Deborah Acosta, Mission Bay Residents Association.</p>
 </li>
 <li>
 <strong>Cal OES: Emergency Plans for Mobilehome and Special Occupancy Parks (October 2026)</strong>
