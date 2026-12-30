@@ -99,7 +99,7 @@ Before the rain returned, sandbags were stacked behind the perimeter wall near t
 
 Look at the park map. Our homes are laid out in blocks, and every route in or out of the park runs to one place: Wicks Boulevard. That is the only vehicle exit on the map. The pedestrian gate at the Heron Bay shoreline is locked and has no vehicle access. Residents describe it as an emergency exit. We have not yet confirmed that status with the Fire Department.
 
-Residents who have walked the gates describe the rest of the picture. The vehicle gates are locked with large chains and need a key to open. Residents say that, without a key, a hammer would be needed to break the locks, and that the locks cannot be opened quickly.
+Residents who have walked the gates describe the rest of the picture. The vehicle gates are locked with large chains and need a key to open. Residents say the locks cannot be opened quickly without a key.
 
 ![A locked wooden double gate at the park](/images/flood-2026-12-29/gate-wooden-double-gate.jpg)
 
