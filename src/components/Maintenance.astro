@@ -8,17 +8,22 @@
     <meta name="robots" content="noindex" />
     <title>Under Construction | Mission Bay Community News</title>
     <style is:inline>
-      body { font-family: system-ui, -apple-system, sans-serif; display: flex; align-items: center; justify-content: center; min-height: 100vh; margin: 0; background-color: #0c1a24; color: #f4efe6; text-align: center; padding: 1.5rem; }
-      .card { max-width: 520px; border: 1px solid #d4af37; padding: 2.5rem 2rem; border-radius: 8px; background: rgba(255, 255, 255, 0.03); }
-      h1 { font-size: 1.8rem; margin-bottom: 0.75rem; color: #d4af37; }
-      p { line-height: 1.6; color: #cbd5e1; }
-      a { color: #d4af37; }
+      html body.uc { font-family: system-ui, -apple-system, sans-serif; display: flex; align-items: center; justify-content: center; min-height: 100vh; margin: 0; box-sizing: border-box; background: #0c1a24; color: #f4efe6; text-align: center; padding: 1.5rem; }
+      html body.uc .card { max-width: 520px; border: 1px solid #d4af37; padding: 2rem 1.5rem; border-radius: 8px; background: #13242f; box-shadow: none; }
+      html body.uc .card, html body.uc .card * { opacity: 1; animation: none; transform: none; }
+      html body.uc h1 { font-family: inherit; font-size: 1.8rem; margin: 0 0 0.75rem; color: #d4af37; }
+      html body.uc p { font-family: inherit; font-size: 1.15rem; line-height: 1.6; color: #f4efe6; margin: 0.9rem 0; }
+      html body.uc a { color: #f0cf62; text-decoration: underline; }
     </style>
   </head>
-  <body>
+  <body class="uc">
     <div class="card">
       <h1>Site Under Construction</h1>
       <p>Mission Bay Community News is undergoing updates. Please check back soon!</p>
+      <p><strong>In an emergency, call 911.</strong></p>
+      <p><a href="/articles/flooding-santa-ynez-track-heron-bay/">Flood update</a></p>
+      <p><a href="/emergency-plans/">Emergency plans</a></p>
+      <p><a href="/resources/">Phone numbers for help</a></p>
       <p>Questions? <a href="/contact/">Contact the editor</a></p>
     </div>
   </body>
