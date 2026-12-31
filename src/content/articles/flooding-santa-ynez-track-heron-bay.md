@@ -77,7 +77,7 @@ Before the rain returned, sandbags were stacked behind the perimeter wall near t
 
 - **One vehicle exit.** Wicks Boulevard is the only vehicle exit on the park map.
 - **A locked pedestrian gate.** The pedestrian gate at the Heron Bay shoreline is locked and has no vehicle access. Residents describe it as an emergency exit. We have not yet confirmed that status with the Fire Department.
-- **On the record.** At the November 15 preparedness meeting, the north and south emergency vehicle gates were described as padlocked, and who holds the keys was left open. [Source: the November 15 preparedness meeting article on this site.] On November 9, Deputy Chief Paige Bowie of Alameda County Fire wrote that the Fire Department supports Knox Boxes (secure key boxes) at both park gates. [Source: the November 8 meeting follow-up article on this site.] We are asking the park owner to install them, and to tell residents how they will get access.
+- **On the record.** At the November 15 preparedness meeting, the north and south emergency vehicle gates were described as padlocked, and who holds the keys was left open. Source: the November 15 preparedness meeting article on this site. On November 9, Deputy Chief Paige Bowie of Alameda County Fire wrote that the Fire Department supports Knox Boxes (secure key boxes) at both park gates. Source: the November 8 meeting follow-up article on this site. We are asking the park owner to install them, and to tell residents how they will get access.
 
 A gate that only the owners can open, and a single road out, is not a plan. It is a bottleneck. We need the gates opened for emergencies before the next flood, not after.
 
