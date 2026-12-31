@@ -39,7 +39,7 @@ Residents did not expect to have to call the county for help, and we are publish
 
 ## What the City's reporting system recorded
 
-The City's My-SL reporting system (SeeClickFix) logged the flooding that night. At 9:39:29 PM on December 29, a report titled "Urgent: Marsh Inundation & Flooding on Santa Ynez / Near Track (No Answer by Phone)" was filed for 503 Santa Ynez. It is report number 23521735. It describes active flooding from the marsh, flooding near the track, and the Heron Bay retention pond "equally high with floodwater." The report says the writer tried calling the City and "no one is answering the phone." The City assigned it to a staff member the same minute. It was still listed as open in the screenshots we have.
+The City's My-SL reporting system (SeeClickFix) logged the flooding that night. At 9:39:29 PM on December 29, a report titled "Urgent: Marsh Inundation & Flooding on Santa Ynez / Near Track (No Answer by Phone)" was filed for a house on Santa Ynez. It is report number 23521735. It describes active flooding from the marsh, flooding near the track, and the Heron Bay retention pond "equally high with floodwater." The report says the writer tried calling the City and "no one is answering the phone." The City assigned it to a staff member the same minute. It was still listed as open in the screenshots we have.
 
 Other reports from that evening show flooding elsewhere in San Leandro. A report at 7:49 PM described significant flooding again at Haas and Lee, with a photo. A report at 8:52 PM described flooded streets and clogged storm drains on Quebec Avenue, and the City assigned it to Public Works Maintenance Division.
 
@@ -51,7 +51,7 @@ These accounts are second-hand, reported from a neighborhood group chat. We have
 
 ## What the official flood maps show
 
-The official flood map for 503 Santa Ynez places the location in a **1% annual chance flood hazard area**, which means a 1-in-100 chance of flooding in any given year. Source: MyHazards 2.0 lookup for 503 Santa Ynez. We are confirming that this address matches the park.
+The official flood map for a house on Santa Ynez places the location in a **1% annual chance flood hazard area**, which means a 1-in-100 chance of flooding in any given year. Source: MyHazards 2.0 lookup for a house on Santa Ynez. We are confirming that this address matches the park.
 
 FEMA's National Flood Hazard Layer also places the park in a Special Flood Hazard Area labeled **Zone AE, base flood elevation 10 feet**, on effective map panel 06001C0266H (December 21, 2018). Source: [FEMA Flood Map Service Center](https://msc.fema.gov/portal/home). We are also checking whether FEMA has issued a newer panel.
 
