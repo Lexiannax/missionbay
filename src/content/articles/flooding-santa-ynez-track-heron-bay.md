@@ -19,49 +19,13 @@ Many of our neighbors are seniors, live alone, use a walker or wheelchair, or de
 
 ## Background: the earlier flooding, December 11 to 26, 2026
 
-This was not the first time water has come up in the park this month. Neighbors photographed the earlier flooding on December 11 and December 26.
-
-![Standing water across the park, with buildings and their reflections, December 11](/images/flood-2026-12-29/earlier-dec-11-park-water.jpg)
-
-*Standing water across the park, with the buildings reflected in it. Photo by a resident, December 11.*
-
-![Water on the Santa Ynez Street sign area, December 11](/images/flood-2026-12-29/earlier-dec-11-santa-ynez-sign.jpg)
-
-*Water on Santa Ynez Street by the sign for homes 501 to 541. Photo by a resident, December 11.*
-
-![Flooded marsh beyond the perimeter wall, December 26](/images/flood-2026-12-29/earlier-dec-26-marsh-wall.jpg)
-
-*Flooded marsh beyond the perimeter wall, with the wall in front. Photo by a resident, December 26.*
+This was not the first time water has come up in the park this month. Neighbors reported the earlier flooding on December 11 and December 26.
 
 Water reached the same low ground twice in less than three weeks. That is the reason the flooding on December 29 matters: the park is being hit again before the last rain has been dealt with.
 
-## What residents saw
-
-The photos below were taken on the night of December 29 and shared with us by neighbors.
-
-![Water along the street, with homes and lights on in the windows](/images/flood-2026-12-29/resident-street-homes-night.jpg)
-
-*Water along the street, beside the homes. Photo by a resident, night of December 29.*
-
-![Standing water at the pond edge in front of a park building](/images/flood-2026-12-29/resident-pond-edge-night.jpg)
-
-*Standing water at the pond edge. Photo by a resident, night of December 29.*
-
-![Two people in high-visibility gear walk through standing water beside a home](/images/flood-2026-12-29/fire-crew-street-9-56-pm.jpg)
-
-*Two emergency crew members in standing water on the park street, about 9:56 PM. Photo by a resident.*
-
-![A crew member wades through the flooded street beside a fire truck](/images/flood-2026-12-29/fire-crew-walking-9-56-pm.jpg)
-
-*A crew member wades through the flooded street, with a fire truck on the far side, about 9:56 PM. Photo by a resident.*
-
-![A fire truck on the flooded street, seen from a home's covered porch](/images/flood-2026-12-29/fire-truck-from-porch-9-56-pm.jpg)
-
-*The fire truck on the flooded street, seen from a home's porch, about 9:56 PM. Photo by a resident.*
-
 ## The firefighters came, but residents had to make the call
 
-A resident called the Alameda County Fire Department between 9:39 and 9:49 PM. A fire truck was dispatched to the park, and firefighters were on scene by 9:49 PM. The fire department logged the call as Incident # 342650398. Crews waded through standing water to check homes along the flooded street, with flashlights and headlamps in the dark. The photos above show them at work.
+A resident called the Alameda County Fire Department between 9:39 and 9:49 PM. A fire truck was dispatched to the park, and firefighters were on scene by 9:49 PM. The fire department logged the call as Incident # 342650398. Crews waded through standing water to check homes along the flooded street, with flashlights and headlamps in the dark.
 
 Residents thank them. But the residents of this park should not have been the ones who had to make that call, and the firefighters should not have been the only ones we could count on. When park management did not answer, the fire department was who came.
 
@@ -114,10 +78,6 @@ Before the rain returned, sandbags were stacked behind the perimeter wall near t
 - **One vehicle exit.** Wicks Boulevard is the only vehicle exit on the park map.
 - **A locked pedestrian gate.** The pedestrian gate at the Heron Bay shoreline is locked and has no vehicle access. Residents describe it as an emergency exit. We have not yet confirmed that status with the Fire Department.
 - **On the record.** At the November 15 preparedness meeting, the north and south emergency vehicle gates were described as padlocked, and who holds the keys was left open. [Source: the November 15 preparedness meeting article on this site.] On November 9, Deputy Chief Paige Bowie of Alameda County Fire wrote that the Fire Department supports Knox Boxes (secure key boxes) at both park gates. [Source: the November 8 meeting follow-up article on this site.] We are asking the park owner to install them, and to tell residents how they will get access.
-
-![A locked wooden double gate at the park](/images/flood-2026-12-29/gate-wooden-double-gate.jpg)
-
-*A locked wooden gate at the park. Photo by a resident.*
 
 A gate that only the owners can open, and a single road out, is not a plan. It is a bottleneck. We need the gates opened for emergencies before the next flood, not after.
 
